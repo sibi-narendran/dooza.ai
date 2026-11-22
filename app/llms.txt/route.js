@@ -18,6 +18,11 @@ const staticPages = [
         description: 'Done-for-you AI sales team that researches verified B2B decision-makers, verifies emails, writes personalized outreach, and books meetings on your calendar while you approve every step in chat.',
     },
     {
+        title: 'Dooza Custom AI Models: open-weight training, post-training & VPC serving',
+        url: `${SITE_URL}/custom-models`,
+        description: 'Custom open-weight AI model post-training (RL, self-distillation, SFT), unified routing, A/B testing, observability, and serverless or private VPC serving for workflows and tool-using agents. Free 30-min architecture call; 14-day refundable pilot.',
+    },
+    {
         title: 'Dooza Accountant: GST return filing in India for Rs 499 a month',
         url: `${SITE_URL}/accountant/gst-filing`,
         description: 'Monthly GST return filing (GSTR-1 + GSTR-3B) for Rs 499 a month up to 50 sales invoices, Rs 999 up to 200, Rs 4,999 yearly; tax included, no setup fee; Rs 0 today, paid each month after the return is filed. Bills are sent on WhatsApp; nothing is filed without the owner\'s OTP. Start on WhatsApp: https://wa.me/917305065161. Plain-text copy for agents: https://www.dooza.ai/accountant/gst-filing.md',

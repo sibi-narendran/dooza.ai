@@ -62,6 +62,10 @@ function CrewMenu() {
                 <span className="block text-[15px] font-semibold text-[#14213D]">Software Factory</span>
                 <span className="block text-sm text-[#4B5567]">Custom software built with AI agents</span>
             </Link>
+            <Link href="/custom-models" data-source="crew-nav-custom-models" className={ITEM}>
+                <span className="block text-[15px] font-semibold text-[#14213D]">Custom AI Models</span>
+                <span className="block text-sm text-[#4B5567]">Post-train &amp; serve open-weight models</span>
+            </Link>
         </>
     );
 }
