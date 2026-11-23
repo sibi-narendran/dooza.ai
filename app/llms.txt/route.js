@@ -145,7 +145,7 @@ const staticPages = [
     {
         title: 'AI employees for truck dispatchers',
         url: `${SITE_URL}/truck-dispatchers`,
-        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan.',
+        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan. Plain-text copy for agents: ${SITE_URL}/insurance-agents.md',
     },
     {
         title: 'AI agents for accountants',
@@ -295,6 +295,11 @@ const staticPages = [
         title: 'Brand Resources',
         url: `${SITE_URL}/brand`,
         description: 'Official logos, colors, boilerplate copy, and company details for proposals, decks, and press.',
+    },
+    {
+        title: 'Construction Takeoff Automation',
+        url: `${SITE_URL}/takeoff`,
+        description: 'Dooza Crew for general contractors, drywall and roofing estimators: AI agents that organize plan sets, draft scope sheets and follow up on bids with your approval. Plain-text copy for agents: ${SITE_URL}/takeoff.md',
     },
 ];
 
