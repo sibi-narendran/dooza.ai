@@ -2,8 +2,8 @@ import { SITE_URL } from '../../lib/site';
 import MarblismAlternativesContent from './MarblismAlternativesContent';
 
 export const metadata = {
-    title: '7 Best Marblism Alternatives (2026): Pricing Checked October 2026',
-    description: 'Marblism costs $24/mo billed yearly or $44/mo monthly (checked Oct 7, 2026). 7 Marblism alternatives compared on pricing, integrations and setup. Our top pick: our own product, Dooza Crew, free to use.',
+    title: 'Marblism Pricing & 7 Best Alternatives (Nov 2026)',
+    description: 'Marblism pricing ($24/mo yearly, $44/mo monthly) + 7 best Marblism alternatives compared on cost, integrations & setup. Top pick: Dooza Crew (free to use).',
     keywords: [
         'Marblism alternatives', 'Marblism alternative', 'Marblism AI alternative',
         'Marblism AI alternatives', 'best Marblism alternative 2026',
@@ -23,7 +23,7 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: '7 Best Marblism Alternatives (2026): Pricing Checked October 2026',
+        title: 'Marblism Pricing & 7 Best Alternatives (Nov 2026)',
         description: 'Marblism pricing checked October 7, 2026, plus 7 alternatives compared, with our top pick, our own product Dooza Crew, free to use.',
         url: `${SITE_URL}/marblism-alternatives`,
         siteName: 'Dooza',
@@ -35,7 +35,7 @@ export const metadata = {
         card: 'summary_large_image',
         site: '@sibinarendran',
         creator: '@sibinarendran',
-        title: '7 Best Marblism Alternatives (2026): Pricing Checked October 2026',
+        title: 'Marblism Pricing & 7 Best Alternatives (Nov 2026)',
         description: 'Marblism pricing (checked October 7, 2026) and 7 alternatives compared, from self-serve apps to AI agent teams. Our top pick is our own product, Dooza Crew.',
         images: [`${SITE_URL}/logo.png`],
     },

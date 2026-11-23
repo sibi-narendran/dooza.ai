@@ -95,7 +95,7 @@ const staticPages = [
     {
         title: 'Profound Alternatives',
         url: `${SITE_URL}/profound-alternatives`,
-        description: 'Best Profound alternatives for AI visibility, AEO, and GEO in 2026.',
+        description: 'Best Profound alternatives for AI visibility, AEO, and GEO in 2026. Plain-text copy for agents: ${SITE_URL}/profound-alternatives.md',
     },
     {
         title: 'Customer Service Outsourcing Guide',
@@ -130,7 +130,7 @@ const staticPages = [
     {
         title: 'Gorgias Alternatives',
         url: `${SITE_URL}/gorgias-alternatives`,
-        description: 'Eight Gorgias alternatives compared on September 2026 pricing and AI fees.',
+        description: 'Eleven Gorgias alternatives compared on verified pricing and AI fees. Plain-text copy for agents: ${SITE_URL}/gorgias-alternatives.md',
     },
     {
         title: 'Sintra Alternatives',
@@ -140,12 +140,12 @@ const staticPages = [
     {
         title: 'Marblism Alternatives',
         url: `${SITE_URL}/marblism-alternatives`,
-        description: 'Marblism pricing ($24/mo billed yearly or $44/mo monthly for all 7 AI employees, checked 2026-10) and 7 alternatives compared on pricing, integrations and setup: Dooza Crew (our own product and top pick, free to use), Sintra AI, Motion, NoimosAI, Lindy AI, Relevance AI and Cubeo AI.',
+        description: 'Marblism pricing ($24/mo billed yearly or $44/mo monthly for all 7 AI employees, checked 2026-10) and 7 alternatives compared on pricing, integrations and setup: Dooza Crew (our own product and top pick, free to use), Sintra AI, Motion, NoimosAI, Lindy AI, Relevance AI and Cubeo AI. Plain-text copy for agents: ${SITE_URL}/marblism-alternatives.md',
     },
     {
         title: 'AI employees for truck dispatchers',
         url: `${SITE_URL}/truck-dispatchers`,
-        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan. Plain-text copy for agents: ${SITE_URL}/insurance-agents.md',
+        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan.',
     },
     {
         title: 'AI agents for accountants',
@@ -320,7 +320,7 @@ const servicePages = [
     {
         title: 'AI Answering Service for Small Business',
         url: `${SITE_URL}/ai-receptionist`,
-        description: 'Phone answering is now part of Dooza Crew: Crew agents take phone calls too, included in your Crew plan (free to use), so there is no separate phone service to buy. This page compares AI and human answering options.',
+        description: 'Phone answering is now part of Dooza Crew: Crew agents take phone calls too, included in your Crew plan (free to use), so there is no separate phone service to buy. This page compares AI and human answering options. Plain-text copy for agents: ${SITE_URL}/ai-receptionist.md',
     },
     {
         title: 'HVAC Answering Service',

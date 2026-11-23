@@ -178,6 +178,16 @@ const internalLinks = [
         description: 'Guides on AI employees, automation, and running a business with AI.',
         href: '/blog',
     },
+    {
+        title: 'Best AI Receptionist (2026)',
+        description: '20 AI answering services & virtual receptionists compared on real prices.',
+        href: '/blog/best-ai-receptionist',
+    },
+    {
+        title: 'Marblism Pricing & Alternatives',
+        description: 'Compare Marblism ($24/mo) vs 7 AI employee platforms including Dooza Crew.',
+        href: '/marblism-alternatives',
+    },
 ];
 
 export default function AiSlopCheckerPage() {
