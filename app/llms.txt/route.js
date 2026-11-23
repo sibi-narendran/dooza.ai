@@ -135,7 +135,7 @@ const staticPages = [
     {
         title: 'Sintra Alternatives',
         url: `${SITE_URL}/sintra-alternatives`,
-        description: 'Alternatives to Sintra AI.',
+        description: '7 best Sintra AI alternatives compared on verified pricing and limits (Dooza Crew free to install, Sintra X from $15.60/mo yearly, Cubeo, Lindy, Marblism, Relevance AI, Motion). Plain-text copy for agents: ${SITE_URL}/sintra-alternatives.md',
     },
     {
         title: 'Marblism Alternatives',
@@ -145,7 +145,7 @@ const staticPages = [
     {
         title: 'AI employees for truck dispatchers',
         url: `${SITE_URL}/truck-dispatchers`,
-        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan.',
+        description: 'Dooza Crew for truck dispatchers and dispatch services: AI employees that search load boards for loads that fit your trucks, sort the broker inbox and copy rate confirmations into your load sheet, put invoice packets together (rate con + POD) and draft the invoice email, find and follow up with new brokers, and track carrier insurance and authority dates. Asks your approval before anything goes out; you book the loads. Free: install the app and start. Takes phone calls too, included in the Crew plan. Plain-text copy for agents: ${SITE_URL}/truck-dispatchers.md',
     },
     {
         title: 'AI agents for accountants',
@@ -325,7 +325,7 @@ const servicePages = [
     {
         title: 'HVAC Answering Service',
         url: `${SITE_URL}/hvac-answering-service`,
-        description: 'AI vs human answering service prices for HVAC companies, and Dooza Crew, where AI agents take phone calls as part of Crew.',
+        description: 'AI vs human answering service prices for HVAC companies, and Dooza Crew, where AI agents take phone calls as part of Crew. Plain-text copy for agents: ${SITE_URL}/hvac-answering-service.md',
     },
     {
         title: 'Plumbing Answering Service',
