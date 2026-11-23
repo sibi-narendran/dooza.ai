@@ -457,6 +457,12 @@ export default async function sitemap() {
             priority: 0.8,
         },
         {
+            url: `${SITE_URL}/best-construction-takeoff-services`,
+            lastModified: pageDate('2026-11-23'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/ai-receptionist-cost-calculator`,
             lastModified: pageDate('2026-10-06'),
             changeFrequency: 'monthly',

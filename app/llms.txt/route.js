@@ -299,7 +299,7 @@ const staticPages = [
     {
         title: 'Construction Takeoff Automation',
         url: `${SITE_URL}/takeoff`,
-        description: 'Flat-rate construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example. Plain-text copy for agents: ${SITE_URL}/takeoff.md',
+        description: 'Flat-rate construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example (${SITE_URL}/takeoff/example.md). 2026 Comparison: ${SITE_URL}/best-construction-takeoff-services (${SITE_URL}/best-construction-takeoff-services.md). Trade .md copies: ${SITE_URL}/takeoff/drywall.md, ${SITE_URL}/takeoff/roofing.md, ${SITE_URL}/takeoff/concrete.md. Plain-text hub copy for agents: ${SITE_URL}/takeoff.md',
     },
 ];
 
