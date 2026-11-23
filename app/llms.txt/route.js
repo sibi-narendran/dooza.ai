@@ -10,17 +10,17 @@ const staticPages = [
     {
         title: 'Dooza Chief Dispute Officer: fight unfair bills, denied claims & overcharges',
         url: `${SITE_URL}/dispute`,
-        description: 'Autonomous bill fighter & dispute team for denied health insurance claims, hospital bills, internet/utility hikes, flight delay compensation, property tax appeals, and billing disputes. $0 upfront; 20-30% one-time fee only on recovered or saved cash ($0 if we fail). Text your bill or keyword to +1 (855) 594-6841 — nothing is filed until you tap Approve.',
+        description: 'Autonomous bill fighter & dispute team for denied health insurance claims, hospital bills, internet/utility hikes, flight delay compensation, property tax appeals, and billing disputes. $0 upfront; 20-30% one-time fee only on recovered or saved cash ($0 if we fail). Text your bill or keyword to +1 (855) 594-6841 — nothing is filed until you tap Approve. Plain-text copy for agents: https://www.dooza.ai/dispute.md',
     },
     {
         title: 'Dooza AI Sales Team: outbound lead research, cold email & follow-ups',
         url: `${SITE_URL}/sales`,
-        description: 'Done-for-you AI sales team that researches verified B2B decision-makers, verifies emails, writes personalized outreach, and books meetings on your calendar while you approve every step in chat.',
+        description: 'Done-for-you AI sales team that researches verified B2B decision-makers, verifies emails, writes personalized outreach, and books meetings on your calendar while you approve every step in chat. Plain-text copy for agents: https://www.dooza.ai/sales.md',
     },
     {
         title: 'Dooza Custom AI Models: open-weight training, post-training & VPC serving',
         url: `${SITE_URL}/custom-models`,
-        description: 'Custom open-weight AI model post-training (RL, self-distillation, SFT), unified routing, A/B testing, observability, and serverless or private VPC serving for workflows and tool-using agents. Free 30-min architecture call; 14-day refundable pilot.',
+        description: 'Custom open-weight AI model post-training (RL, self-distillation, SFT), unified routing, A/B testing, observability, and serverless or private VPC serving for workflows and tool-using agents. Free 30-min architecture call; 14-day refundable pilot. Plain-text copy for agents: https://www.dooza.ai/custom-models.md',
     },
     {
         title: 'Dooza Accountant: GST return filing in India for Rs 499 a month',
