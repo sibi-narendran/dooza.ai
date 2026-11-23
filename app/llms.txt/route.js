@@ -100,7 +100,7 @@ const staticPages = [
     {
         title: 'Customer Service Outsourcing Guide',
         url: `${SITE_URL}/customer-service-outsourcing`,
-        description: 'Customer service and customer support outsourcing in 2026: the four models, costs per hour and per ticket, pros and cons, and how to start.',
+        description: 'Customer service and customer support outsourcing in 2026: the four models, costs per hour and per ticket, pros and cons, and how to start. Plain-text copy for agents: https://www.dooza.ai/customer-service-outsourcing.md',
     },
     {
         title: 'Customer Service Outsourcing for Small Business',
@@ -170,7 +170,7 @@ const staticPages = [
     {
         title: 'AI agents for law firms',
         url: `${SITE_URL}/ai-agents-for-law-firms`,
-        description: 'Dooza Crew for small law firms and solo attorneys: AI agents that reply to new web inquiries with intake questions and a booking link, draft client status updates from matter notes, chase clients for missing documents and signatures, fill records request letters and follow up with providers, check court portals for new docket entries, and follow up on unpaid invoices. A person approves every message; no legal advice, signatures or court filing. Free: install the app and start. Takes phone calls too, included in the Crew plan.',
+        description: 'Dooza Crew for small law firms and solo attorneys: AI agents that reply to new web inquiries with intake questions and a booking link, draft client status updates from matter notes, chase clients for missing documents and signatures, fill records request letters and follow up with providers, check court portals for new docket entries, and follow up on unpaid invoices. A person approves every message; no legal advice, signatures or court filing. Free: install the app and start. Takes phone calls too, included in the Crew plan. Plain-text copy for agents: https://www.dooza.ai/ai-agents-for-law-firms.md',
     },
     {
         title: 'AI agents for in-house medical billing',
@@ -423,7 +423,7 @@ const researchPages = [
     {
         title: 'New trucking companies per month (FMCSA data)',
         url: `${SITE_URL}/new-trucking-companies`,
-        description: 'Monthly count of new interstate for-hire carriers since 2021, by state and fleet size, and the share of each quarterly class that is inactive today. From the FMCSA Company Census, refreshed monthly, free to cite.',
+        description: 'Monthly count of new interstate for-hire carriers since 2021, by state and fleet size, and the share of each quarterly class that is inactive today. From the FMCSA Company Census, refreshed monthly, free to cite. Plain-text copy for agents: https://www.dooza.ai/new-trucking-companies.md',
     },    {
         title: 'AI receptionist pricing comparison (23 services, checked October 6–9, 2026)',
         url: `${SITE_URL}/blog/ai-receptionist-pricing`,
