@@ -22,6 +22,7 @@ const rows = [
     ['Pro Estimating Services', 'Quote per project', 'Custom quote (not published)', '24–48 hours stated', 'https://proestimatingservices.com/construction-takeoff-services/'],
     ['Takeofix', 'Quote per project', 'Custom quote (not published)', 'By project', 'https://www.takeofix.com/'],
     ['Total Takeoffs', 'Quote per project', 'Custom quote (not published)', 'By project', 'https://totaltakeoffs.com/'],
+    ['AmpCount (electrical software)', 'Flat monthly (electrical PDFs)', '$149/mo (no sheet limits, 14-day refund)', 'Self-serve minutes', 'https://ampcount.com/'],
 ];
 
 const faqs = [
@@ -111,6 +112,12 @@ export default function BestConstructionTakeoffServicesPage() {
                         For broader context on AI and machine learning in construction preconstruction and estimating, see{' '}
                         <a href="https://www.aecplustech.com/blog/how-machine-learning-is-used-in-the-building-industy-today" target="_blank" rel="noopener noreferrer" className="underline">
                             AEC+Tech&apos;s overview of machine learning in the building industry
+                        </a>,{' '}
+                        <a href="https://rankite.com/blog/best-ai-construction-takeoff-software" target="_blank" rel="noopener noreferrer" className="underline">
+                            Rankite&apos;s 2026 AI construction takeoff software comparison
+                        </a>, and{' '}
+                        <a href="https://ampcount.com/construction-takeoff-software" target="_blank" rel="noopener noreferrer" className="underline">
+                            AmpCount&apos;s 14-tool construction takeoff software guide
                         </a>.
                     </p>
                 </section>
