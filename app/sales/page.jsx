@@ -4,8 +4,8 @@ import SalesCrew, { salesFaq } from '@/components/sales/SalesCrew';
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/sales`;
-const TITLE = 'Dooza for Sales — AI Sales Crew for LinkedIn & Email | Dooza';
-const DESC = 'AI sales employees that operate LinkedIn, email, lead research, and follow-ups on their own computer and browser, asking your approval before every send. Text +1 (855) 594-6841 (no sign-up).';
+const TITLE = 'AI Sales Crew for LinkedIn & Email (Free) | Dooza';
+const DESC = 'AI sales employees run LinkedIn, email, lead research & follow-ups in isolated browsers, asking your approval before every send. Text +1 855-594-6841.';
 
 export const metadata = {
     title: { absolute: TITLE },
