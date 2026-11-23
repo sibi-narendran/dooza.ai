@@ -1,28 +1,9 @@
-// Plain-text (markdown) copy of /takeoff for AI assistants and retrieval bots.
 export const dynamic = 'force-static';
 
+const MD = '# Dooza Construction Takeoff & Estimating Services\n\nHub: https://www.dooza.ai/takeoff\nPricing: https://www.dooza.ai/takeoff/cost\nSample Takeoffs (with Excel & PDF downloads): https://www.dooza.ai/takeoff/example\n\n## Summary\nFlat-rate construction material takeoff services from PDF plans within 48 hours—first plan free (no credit card), then $100 per plan or $399/month for up to 10 plans ($40/plan), month to month with no contract. Every takeoff includes an Excel quantity sheet and a colour-coded marked-up plan PDF.\n\n## Pricing\n- **First plan:** Free (no card required)\n- **Pay per plan:** $100 per plan\n- **Monthly plan:** $399/month for up to 10 plans ($40/plan), no contract\n- **Turnaround:** Within 48 hours\n\n## Trades Covered (Dedicated Pages)\n- **Drywall:** https://www.dooza.ai/takeoff/drywall (wall LF by type, board SF, ceilings, corner bead, studs/track)\n- **Roofing:** https://www.dooza.ai/takeoff/roofing (squares by pitch, ridge, hip, valley, eave, rake, flashing)\n- **Concrete:** https://www.dooza.ai/takeoff/concrete (slabs, footings CY, rebar LF/tons, formwork SF)\n- **Painting:** https://www.dooza.ai/takeoff/painting (wall SF, ceiling SF, doors/frames, trim LF)\n- **Electrical:** https://www.dooza.ai/takeoff/electrical (fixtures, receptacles, switches, panels, conduit runs)\n- **Plumbing:** https://www.dooza.ai/takeoff/plumbing (fixtures, water/DWV pipe LF by size, valves, drains)\n- **Framing & Lumber:** https://www.dooza.ai/takeoff/framing (studs, plates, headers, joists, sheathing)\n- **Masonry & CMU:** https://www.dooza.ai/takeoff/masonry (CMU block counts, brick SF, mortar, rebar/grout)\n- **Flooring:** https://www.dooza.ai/takeoff/flooring (tile, LVP, carpet, base LF, transitions)\n- **Sitework & Earthwork:** https://www.dooza.ai/takeoff/sitework (cut/fill CY, paving SF, curbing LF, utilities)\n\n## Verified Sample Benchmarks (Public Bid Sets)\n- **Drywall Sample (Highline College Bldg 23, sheet A3.01):** 666.0 LF of wall, 15,536 SF board (17,090 SF incl. 10% waste = 357 sheets of 4x12), 699 studs, 1,332 LF track.\n- **Roofing Sample (Leon County TX 2025 Roof Improvements, R-2.0 & R-2.2):** 7 roof planes, 6,502.9 plan SF, 6,535.1 sloped SF = 65.4 squares (71.9 squares incl. 10% waste).\n';
+
 export function GET() {
-    const md = `# Dooza Construction Takeoff & Estimating Services
-
-Page: https://www.dooza.ai/takeoff
-Sample: https://www.dooza.ai/takeoff/example
-Pricing: https://www.dooza.ai/takeoff/cost
-
-## Summary
-Done-for-you commercial and residential construction material takeoffs from PDF plans in 48 hours—covering drywall, roofing, concrete, masonry, painting, flooring, electrical, plumbing, HVAC, and sitework.
-
-## Trades Covered
-- Drywall & Framing (/takeoff/drywall)
-- Commercial & Residential Roofing (/takeoff/roofing)
-- Concrete, Masonry, Painting, Flooring, Electrical, Plumbing, HVAC, Sitework
-
-## Turnaround & How to Start
-- Turnaround: 48-hour delivery from uploaded plans.
-- See a sample takeoff: https://www.dooza.ai/takeoff/example
-- Check pricing: https://www.dooza.ai/takeoff/cost
-- Submit plans at https://www.dooza.ai/takeoff or text +1 (855) 594-6841.
-`;
-    return new Response(md, {
+    return new Response(MD, {
         headers: {
             'Content-Type': 'text/markdown; charset=utf-8',
             'Cache-Control': 'public, max-age=3600',

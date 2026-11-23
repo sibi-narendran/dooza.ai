@@ -299,7 +299,7 @@ const staticPages = [
     {
         title: 'Construction Takeoff Automation',
         url: `${SITE_URL}/takeoff`,
-        description: 'Dooza Crew for general contractors, drywall and roofing estimators: AI agents that organize plan sets, draft scope sheets and follow up on bids with your approval. Plain-text copy for agents: ${SITE_URL}/takeoff.md',
+        description: 'Flat-rate construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example. Plain-text copy for agents: ${SITE_URL}/takeoff.md',
     },
 ];
 

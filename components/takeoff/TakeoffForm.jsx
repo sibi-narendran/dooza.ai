@@ -53,7 +53,7 @@ export default function TakeoffForm({ trade = 'drywall' }) {
             <div className="mt-4 grid gap-3 sm:grid-cols-2">
                 <label className="text-[14px] font-medium text-[#14213D]">Trade
                     <select name="trade" value={t} onChange={(e) => setT(e.target.value)} className={input}>
-                        <option value="drywall">Drywall</option><option value="roofing">Roofing</option><option value="other">Other (ask us)</option>
+                        <option value="drywall">Drywall</option><option value="roofing">Roofing</option><option value="concrete">Concrete</option><option value="painting">Painting</option><option value="electrical">Electrical</option><option value="plumbing">Plumbing</option><option value="framing">Framing &amp; Lumber</option><option value="masonry">Masonry &amp; CMU</option><option value="flooring">Flooring</option><option value="sitework">Sitework &amp; Earthwork</option><option value="other">Other (ask us)</option>
                     </select>
                 </label>
                 <label className="text-[14px] font-medium text-[#14213D]">Email<input name="email" type="email" required autoComplete="email" className={input} /></label>
