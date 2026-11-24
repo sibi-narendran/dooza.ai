@@ -25,7 +25,13 @@ export default function TakeoffPage({ pageKey }) {
                 <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
                 <p className="mt-4 text-lg text-[#4B5567]">{p.lead}</p>
                 <ul className="mt-6 space-y-2 text-[16px] text-[#334155]">{p.bullets.map((d) => <li key={d} className="flex gap-2">{ck}{d}</li>)}</ul>
-                <div className="mt-8"><TakeoffForm trade={p.trade} /></div>
+                <div className="mt-6 flex flex-wrap items-center gap-3 rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-[15px]">
+                    <span className="font-semibold text-[#14213D]">Skip the form:</span>
+                    <a href={`sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I need a free ${p.trade} takeoff.`)}`} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex items-center rounded-lg bg-[#14213D] px-3.5 py-2 text-[14px] font-semibold text-white hover:bg-[#0F766E]">Text +1 (855) 594-6841</a>
+                    <a href={`mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free ${p.trade} takeoff plan`)}`} data-offer="takeoff-email" data-source={pageKey} className="inline-flex items-center rounded-lg border border-[#CBD5E1] px-3.5 py-2 text-[14px] font-semibold text-[#14213D] hover:border-[#0F766E]">Email odysseus@dooza.org</a>
+                    <span className="text-[13px] text-[#64748B]">Send your PDF or plan link directly</span>
+                </div>
+                <div className="mt-6"><TakeoffForm trade={p.trade} /></div>
 
                 <section className="mt-14">
                     <h2 className="text-2xl font-bold">How it works</h2>
