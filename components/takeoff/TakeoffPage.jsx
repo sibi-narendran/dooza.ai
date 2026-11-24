@@ -1,4 +1,3 @@
-import TakeoffForm from '@/components/takeoff/TakeoffForm';
 import { TAKEOFF_PAGES, TAKEOFF_PRICE } from '@/lib/takeoffPages';
 
 const URL = 'https://www.dooza.ai';
@@ -26,18 +25,19 @@ export default function TakeoffPage({ pageKey }) {
                 <p className="mt-4 text-lg text-[#4B5567]">{p.lead}</p>
                 <p className="mt-2 text-sm font-semibold text-[#0F766E]">Trusted by 100+ paying customers · First plan free (no card) · AI + human-expert QA in 48 hours</p>
                 <ul className="mt-6 space-y-2 text-[16px] text-[#334155]">{p.bullets.map((d) => <li key={d} className="flex gap-2">{ck}{d}</li>)}</ul>
-                <div className="mt-6 flex flex-wrap items-center gap-3 rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-[15px]">
-                    <span className="font-semibold text-[#14213D]">Skip the form:</span>
-                    <a href={`sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I need a free ${p.trade} takeoff.`)}`} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex items-center rounded-lg bg-[#14213D] px-3.5 py-2 text-[14px] font-semibold text-white hover:bg-[#0F766E]">Text +1 (855) 594-6841</a>
-                    <a href={`mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free ${p.trade} takeoff plan`)}`} data-offer="takeoff-email" data-source={pageKey} className="inline-flex items-center rounded-lg border border-[#CBD5E1] px-3.5 py-2 text-[14px] font-semibold text-[#14213D] hover:border-[#0F766E]">Email odysseus@dooza.org</a>
-                    <span className="text-[13px] text-[#64748B]">Send your PDF or plan link directly</span>
+                <div className="mt-6 rounded-2xl border border-[#CBD5E1] bg-white p-6">
+                    <p className="text-lg font-bold text-[#14213D]">Get your first takeoff free — just text or email your plan</p>
+                    <p className="mt-1 text-[15px] text-[#4B5567]">Send your PDF or plan link. Get finished Excel quantities + marked-up PDF in 48 hours. First plan free, no card.</p>
+                    <div className="mt-4 flex flex-wrap items-center gap-3">
+                        <a href={`sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I need a free ${p.trade} takeoff.`)}`} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex items-center rounded-lg bg-[#14213D] px-5 py-3 text-[15px] font-semibold text-white hover:bg-[#0F766E]">Text +1 (855) 594-6841</a>
+                        <a href={`mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free ${p.trade} takeoff plan`)}`} data-offer="takeoff-email" data-source={pageKey} className="inline-flex items-center rounded-lg border border-[#14213D] px-5 py-3 text-[15px] font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email odysseus@dooza.org</a>
+                    </div>
                 </div>
-                <div className="mt-6"><TakeoffForm trade={p.trade} /></div>
 
                 <section className="mt-14">
                     <h2 className="text-2xl font-bold">How it works</h2>
                     <ol className="mt-4 space-y-3 text-[16px] text-[#334155]">
-                        <li><strong>1. Upload your plan.</strong> PDF or a link to the set. Say what you need counted and when the bid is due.</li>
+                        <li><strong>1. Text or email your plan.</strong> Text +1 (855) 594-6841 or email odysseus@dooza.org with your PDF or plan link. Say what you need counted and when the bid is due.</li>
                         <li><strong>2. We do the takeoff.</strong> Every quantity is measured from the drawings and tied to a marked area on the plan.</li>
                         <li><strong>3. Get it back within 48 hours.</strong> Excel quantities + marked-up PDF by email. Price it your way and send the bid.</li>
                     </ol>
