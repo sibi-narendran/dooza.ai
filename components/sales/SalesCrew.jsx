@@ -106,7 +106,7 @@ export default function SalesCrew() {
                                 <p className={`max-w-[36rem] text-lg leading-relaxed md:text-xl ${MUTED}`}>
                                     Text Dooza Crew at <a href="sms:+18555946841" data-offer="crew-sms" data-source="sales-hero-copy" className={LINK}>+1 (855) 594-6841</a>—no sign-up needed—and watch your sales crew research prospects, operate LinkedIn and email in its own browser, and ask your approval before sending anything.
                                 </p>
-                                <div className="mt-7 flex flex-wrap items-center gap-4">
+                                <div className="mt-7 flex flex-wrap items-center gap-3">
                                     <a
                                         href="sms:+18555946841"
                                         data-offer="crew-sms"
@@ -115,10 +115,11 @@ export default function SalesCrew() {
                                     >
                                         Text Dooza Crew (+1 855-594-6841)
                                     </a>
-                                    <Link href="/book" data-source="sales-hero-book" className={LINK}>
-                                        Book a 30-min call
-                                    </Link>
+                                    <SmsCopyButton />
                                 </div>
+                                <p className={`mt-3 text-xs ${MUTED}`}>
+                                    Free to try &middot; No card required &middot; Approve before every send &middot; <Link href="/book" data-source="sales-hero-book" className={LINK}>or book a 30-min call</Link>
+                                </p>
                                 <div className="mt-8 grid gap-4 sm:grid-cols-3">
                                     {SAFEGUARDS.map((s) => (
                                         <div key={s.title} className="rounded-2xl border border-[#14213D]/10 bg-[#FAF9F7] p-4">
@@ -129,6 +130,11 @@ export default function SalesCrew() {
                                 </div>
                             </div>
                             <div className="rounded-3xl border border-[#CBD5E1] bg-[#EEF3F1]/70 p-5 sm:p-7">
+                                <div className="mb-4 rounded-2xl border border-[#14213D]/10 bg-white p-4">
+                                    <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Example Sales Crew output</p>
+                                    <p className="mt-1 text-sm font-semibold text-[#14213D]">You text: &ldquo;Find 30 Texas trucking brokers and draft day-1 outreach emails.&rdquo;</p>
+                                    <p className={`mt-1 text-sm leading-relaxed ${MUTED}`}>Crew returns a 30-row sheet with public company contacts + 3-line personalized drafts tied to real signals, then pauses in chat for <strong>Approve, Edit, or Reject</strong> before any email or LinkedIn DM sends.</p>
+                                </div>
                                 <p className="mb-3 text-base font-bold text-[#14213D]">Give your sales crew its first job right now</p>
                                 <CrewPrompt placement="sales-hero" tone="light" examples={EXAMPLES} />
                             </div>

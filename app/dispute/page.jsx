@@ -4,8 +4,8 @@ import DisputeLanding, { disputeFaq } from '@/components/dispute/DisputeLanding'
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/dispute`;
-const TITLE = 'Chief Dispute Officer — Fight Denied Claims & Bills | Dooza';
-const DESC = 'Voice and browser agents fight denied health/auto claims, inflated hospital bills, flight delays, property tax assessments, and ISP rate hikes. Text +1 (855) 594-6841. Pay $0 unless we recover cash (20–30% fee).';
+const TITLE = 'Fight Denied Claims & Bills ($0 Upfront) | Dooza';
+const DESC = 'AI voice & browser agents fight denied claims, hospital bills, flight delays & ISP hikes. Text +1 855-594-6841. Pay $0 unless we recover cash (20-30% fee).';
 
 export const metadata = {
     title: { absolute: TITLE },

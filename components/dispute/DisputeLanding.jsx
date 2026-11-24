@@ -84,6 +84,10 @@ export const disputeFaq = [
         question: 'How do I start right now?',
         answer: 'Text +1 (855) 594-6841 directly with the bill, denial reason, or rate hike you want fought—no sign-up needed.',
     },
+    {
+        question: 'Can an AI service negotiate my hospital bill or appeal a denied health insurance claim on contingency with zero upfront fee?',
+        answer: 'Yes. Dooza Chief Dispute Officer charges $0 upfront and no subscription. Text +1 (855) 594-6841 with your bill or denial, our agents draft the itemized audit or regulatory appeal and ask your Approve, Edit, or Reject before sending, and you only pay 20–30% of cash actually recovered or saved.',
+    },
 ];
 
 export default function DisputeLanding() {
@@ -129,6 +133,11 @@ export default function DisputeLanding() {
                                 </p>
                             </div>
                             <div className="rounded-3xl border border-[#CBD5E1] bg-[#EEF3F1]/70 p-5 sm:p-7">
+                                <div className="mb-4 rounded-2xl border border-[#14213D]/10 bg-white p-4">
+                                    <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Example dispute output (before anything is sent)</p>
+                                    <p className="mt-1 text-sm font-semibold text-[#14213D]">You text: &ldquo;Hospital billed me $4,200 with a duplicate ER facility fee.&rdquo;</p>
+                                    <p className={`mt-1 text-sm leading-relaxed ${MUTED}`}>Agent flags the duplicate CPT line, drafts an itemized-bill audit + formal No Surprises Act dispute letter, and pauses for your <strong>Approve, Edit, or Reject</strong> before calling or sending.</p>
+                                </div>
                                 <p className="mb-3 text-base font-bold text-[#14213D]">Tell us what bill or claim to fight</p>
                                 <CrewPrompt placement="dispute-hero" tone="light" examples={EXAMPLES} />
                             </div>
@@ -250,7 +259,7 @@ export default function DisputeLanding() {
                         <p className="mt-3 max-w-2xl text-lg text-slate-300">
                             Text +1 (855) 594-6841 right now (no sign-up needed). 20–30% only of what we recover or save.
                         </p>
-                        <div className="mt-7 flex flex-wrap items-center gap-4">
+                        <div className="mt-7 flex flex-wrap items-center gap-3">
                             <a
                                 href="sms:+18555946841"
                                 data-offer="crew-sms"
@@ -259,10 +268,9 @@ export default function DisputeLanding() {
                             >
                                 Text +1 (855) 594-6841
                             </a>
-                            <Link href="/book" data-source="dispute-bottom-book" className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-white/35 px-6 py-3 text-base font-semibold text-white hover:bg-white/10">
-                                Book a 15-min call
-                            </Link>
+                            <SmsCopyButton />
                         </div>
+                        <p className="mt-3 text-xs text-slate-300">Pay $0 unless we win &middot; Approve every appeal before it goes out.</p>
                     </div>
                 </section>
             </main>

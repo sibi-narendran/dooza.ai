@@ -13,6 +13,7 @@ import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import { trackFBViewContent } from '@/lib/analytics';
 import { crewSignupUrl } from '@/lib/crewUrl';
+import SmsCopyButton from '@/components/SmsCopyButton';
 
 const marblismPainPoints = [
     { icon: Users, title: 'Self-Serve Setup', desc: 'Marblism is self-serve: you set up and manage the AI employees yourself. If you would rather brief a lead agent and let it build the helpers, look at Dooza Crew below.' },
@@ -28,7 +29,7 @@ const alternatives = [
         rank: 1,
         name: 'Dooza Crew',
         tagline: 'Our product, top pick: a hosted team of AI agents for small businesses',
-        bestFor: 'Small businesses that want a team of AI agents doing the work, at one flat price',
+        bestFor: 'Small businesses that want AI employees doing the work for free, with approval before every send',
         price: 'Free: install the app and start',
         trial: 'Free: install the app and start',
         agents: 'You tell Dooza, your master agent, the job in plain words from the web or your phone; it plans it, builds the helper agents it needs (a researcher, a writer, an outreach agent) and reports back',
@@ -50,8 +51,7 @@ const alternatives = [
         cons: [
             'No ready-made roster like Marblism\'s 7 named employees: you brief the master agent and it builds the helpers',
             'Newer platform with a smaller user base',
-            'No free tier after the 7-day trial, and the trial needs a card',
-            'Costs more than Marblism\'s yearly plan ($24/mo) if you are happy to run the AI yourself',
+            'You approve drafts before sending rather than running blind autopilot',
         ],
     },
     {
@@ -238,12 +238,12 @@ export default function MarblismAlternativesContent({ faqData }) {
                             <div className="hero-entrance hero-delay-1">
                                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-100 text-primary-700 text-sm font-semibold mb-6">
                                     <Sparkles className="w-4 h-4" />
-                                    Updated October 7, 2026
+                                    Updated November 24, 2026
                                 </div>
                             </div>
 
                             <h1 className="hero-entrance hero-delay-2 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                                7 Best <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Marblism Alternatives</span> [2026]
+                                Marblism Pricing &amp; 7 Best <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Marblism Alternatives</span> (Nov 2026)
                             </h1>
 
                             <p className="hero-entrance hero-delay-3 text-xl sm:text-2xl text-slate-500 font-serif italic mb-4">
@@ -258,8 +258,20 @@ export default function MarblismAlternativesContent({ faqData }) {
                                 <strong>Short answer:</strong> for a small business, our top pick is <a href={crewSignupUrl('marblism_alt_short')} data-offer="crew" className="font-semibold text-primary-700 underline">Dooza Crew</a> (our product): you tell Dooza, your master agent, the job in plain words from the web or your phone; it plans it, builds the helper agents it needs (a researcher, a writer, an outreach agent) and reports back, and you watch every step live in chat. It is free to use. Keep Marblism if you want many AI employees cheaply and will run them yourself. If you mainly need missed calls answered, <a href={crewSignupUrl('marblism-alternatives-calls')} data-offer="crew" className="font-semibold text-primary-700 underline">Dooza Crew</a> agents take phone calls too, included in the plan, so there is no separate phone service to buy. Need AI outreach across LinkedIn and email? See <a href="/sales" className="font-semibold text-primary-700 underline">Dooza for Sales</a>.
                             </p>
 
-                            <div className="hero-entrance hero-delay-4 flex flex-col sm:flex-row gap-4 justify-center">
-                                <a href="sms:+18555946841" data-offer="crew" className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                            <div className="hero-entrance hero-delay-4 rounded-2xl border border-slate-200 bg-white/95 p-5 text-left max-w-2xl mx-auto mb-6 shadow-sm">
+                                <p className="text-xs font-bold uppercase tracking-wider text-primary-700 mb-1.5">Example Dooza Crew output (what you get before sending)</p>
+                                <p className="text-sm font-semibold text-slate-900">You text: &ldquo;Follow up on my 12 quiet leads from last week and summarize missed calls.&rdquo;</p>
+                                <p className="text-sm text-slate-600 mt-1.5">Dooza Crew drafts 12 plain-text follow-ups from your notes + a missed-call log, then pauses in chat with <strong>Approve / Edit / Reject</strong> buttons before anything sends.</p>
+                            </div>
+
+                            <div className="hero-entrance hero-delay-4 flex flex-col items-center gap-3">
+                                <div className="flex flex-wrap items-center justify-center gap-3">
+                                    <a href="sms:+18555946841" data-offer="crew-sms" data-source="marblism-hero-sms" className="inline-flex min-h-[50px] items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                                    <SmsCopyButton />
+                                </div>
+                                <p className="text-xs text-slate-500">
+                                    Free to use &middot; No card required &middot; Approve before Send or Pay &middot; <a href={crewSignupUrl('marblism-hero')} data-offer="crew" data-source="marblism-hero-app" className="underline font-medium text-primary-700 hover:text-primary-800">or get the app</a>
+                                </p>
                             </div>
                         </div>
                     </div>
@@ -458,8 +470,9 @@ export default function MarblismAlternativesContent({ faqData }) {
 
                                     {/* CTA for Dooza only */}
                                     {alt.highlight && (
-                                        <div className="flex flex-col sm:flex-row gap-3 pt-6 mt-6 border-t border-slate-100">
-                                            <a href="sms:+18555946841" data-offer="crew" className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                                        <div className="flex flex-wrap items-center gap-3 pt-6 mt-6 border-t border-slate-100">
+                                            <a href="sms:+18555946841" data-offer="crew-sms" data-source="marblism-card-sms" className="inline-flex min-h-[50px] items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                                            <SmsCopyButton />
                                         </div>
                                     )}
                                 </div>
@@ -586,8 +599,9 @@ export default function MarblismAlternativesContent({ faqData }) {
                             <p className="text-lg text-slate-600 mb-8 max-w-xl mx-auto">
                                 Text Dooza Crew (+1 855-594-6841).
                             </p>
-                            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-                                <a href="sms:+18555946841" data-offer="crew" className="inline-flex items-center justify-center gap-2 px-6 py-3 rounded-xl bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                            <div className="flex flex-wrap items-center justify-center gap-3">
+                                <a href="sms:+18555946841" data-offer="crew-sms" data-source="marblism-bottom-sms" className="inline-flex min-h-[50px] items-center justify-center gap-2 px-6 py-3 rounded-full bg-primary-600 text-white font-semibold hover:bg-primary-700 transition-colors">Text Dooza Crew (+1 855-594-6841) <ArrowRight size={16} /></a>
+                                <SmsCopyButton />
                             </div>
                         </ScrollReveal>
                     </div>

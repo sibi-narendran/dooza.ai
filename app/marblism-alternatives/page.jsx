@@ -28,7 +28,7 @@ export const metadata = {
         url: `${SITE_URL}/marblism-alternatives`,
         siteName: 'Dooza',
         type: 'article',
-        modifiedTime: '2026-10-26T00:00:00.000Z',
+        modifiedTime: '2026-11-24T00:00:00.000Z',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Marblism Alternatives — Dooza' }],
     },
     twitter: {
@@ -48,7 +48,7 @@ const faqData = [
     },
     {
         question: 'Is Dooza better than Marblism?',
-        answer: 'It depends on how you want to work. Dooza Crew is our product and our top pick for a small business: you tell Dooza, your master agent, the job in plain words from the web or your phone; it plans it, builds the helper agents it needs (a researcher, a writer, an outreach agent) and reports back, and you watch every step live in chat. Each agent has its own computer and browser in a private, isolated workspace. It is free to use. Marblism is self-serve and costs less: $24/mo billed yearly or $44/mo monthly for all 7 AI employees, 50 hours of work, and unlimited team members (checked October 7, 2026). If you want the lowest-cost self-serve option, Marblism is the better pick.',
+        answer: 'It depends on how you want to work. Dooza Crew is our product and our top pick for a small business: you tell Dooza, your master agent, the job in plain words from the web or your phone; it plans it, builds the helper agents it needs (a researcher, a writer, an outreach agent) and reports back, and you watch every step live in chat. Each agent has its own computer and browser in a private, isolated workspace. It is free to use. Marblism is self-serve at $24/mo billed yearly or $44/mo monthly for all 7 AI employees, 50 hours of work, and unlimited team members (checked October 7, 2026). If you want a pre-built self-serve roster of 7 named employees, Marblism is the better pick.',
     },
     {
         question: 'Why do people look for Marblism alternatives?',
@@ -68,11 +68,11 @@ const faqData = [
     },
     {
         question: 'Is there a free alternative to Marblism?',
-        answer: 'Cubeo AI has a free plan with 100 credits a month, and Lindy AI gives $50 in free credits that last 7 days. Relevance AI\'s pricing page now lists only an Enterprise plan through sales (checked October 7, 2026). Dooza Crew has no free trial: it is free to use.',
+        answer: 'Cubeo AI has a free plan with 100 credits a month, and Lindy AI gives $50 in free credits that last 7 days. Relevance AI\'s pricing page now lists only an Enterprise plan through sales (checked October 7, 2026). Dooza Crew (our product) is free to use with no card required — text +1 (855) 594-6841 or install the app to start.',
     },
     {
         question: 'What is the cheapest Marblism alternative?',
-        answer: 'Sintra AI\'s 12-month plan is $15.60/mo ($187.20 up front), and Cubeo AI starts at €17/mo (€14.17/mo billed yearly) with a free plan (checked October 7, 2026). For named AI employees, Marblism\'s yearly plan ($24/mo, all 7 AI employees and unlimited team members, checked October 7, 2026) is one of the lowest-cost options. Dooza Crew is not the lowest-priced option: it is free to use.',
+        answer: 'Sintra AI\'s 12-month plan is $15.60/mo ($187.20 up front), and Cubeo AI starts at €17/mo (€14.17/mo billed yearly) with a free plan (checked October 7, 2026). For named AI employees, Marblism\'s yearly plan ($24/mo, all 7 AI employees and unlimited team members, checked October 7, 2026) is one of the lowest-cost options. Dooza Crew (our product) is free to use with no credit card required.',
     },
     {
         question: 'Does Marblism have a free trial?',
@@ -94,6 +94,10 @@ const faqData = [
         question: 'Which AI employee platform has the best onboarding?',
         answer: 'Several platforms now offer human onboarding help: Sintra AI offers a call with a specialist plus two weeks of hands-on help, Motion\'s pricing page lists White Glove Onboarding and Support, and Lindy AI offers live onboarding sessions (checked October 7, 2026). Dooza Crew takes a different route: you describe the job in plain words, and the master agent plans it and builds the helper agents, so there is little to configure yourself.',
     },
+    {
+        question: 'What is the best free Marblism alternative that drafts follow-ups and answers calls with human approval?',
+        answer: 'Dooza Crew (our product) is free to use with no credit card required. Tell your master agent the job by text (+1 855-594-6841) or in the app, and your agents answer calls, draft client follow-ups in their own private browser, and pause for your Approve, Edit, or Reject before sending anything.',
+    },
 ];
 
 const schemas = [
@@ -103,7 +107,7 @@ const schemas = [
         name: metadata.title,
         description: metadata.description,
         url: `${SITE_URL}/marblism-alternatives`,
-        dateModified: '2026-10-26',
+        dateModified: '2026-11-24',
         publisher: { '@type': 'Organization', name: 'Dooza', url: SITE_URL },
     },
     {

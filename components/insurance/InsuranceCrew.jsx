@@ -12,6 +12,7 @@ import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
 import FAQAccordion from '@/components/FAQAccordion';
 import CrewPrompt from '@/components/crew/CrewPrompt';
 import { crewSignupUrl } from '@/lib/crewUrl';
+import SmsCopyButton from '@/components/SmsCopyButton';
 import InsuranceRoom from '@/components/insurance/InsuranceRoom';
 import NightShift from '@/components/insurance/NightShift';
 
@@ -94,6 +95,7 @@ export const insuranceFaq = [
     { question: 'How much does it cost?', answer: 'It is free: install the app and start.' },
     { question: 'Can my CSRs and producers use it?', answer: 'Yes. Users are unlimited. Add your team to the same chat and everyone can hand out jobs and see the work.' },
     { question: 'What is the best AI answering service for insurance agents?', answer: 'Dooza Crew (our product) includes a 24/7 AI answering service for independent insurance agents at $0 to start (install the app and start). It answers after-hours quote and service calls, works inside carrier portals and fillable ACORD PDFs, and asks your approval before sending any email.' },
+    { question: 'Can an AI employee pull dec pages and draft COI replies for an independent insurance agency without an AMS migration?', answer: 'Yes. Each Dooza Crew AI employee runs in its own private browser, so you sign in once to your carrier portals and agency webmail without migrating your AMS. It saves COI PDFs and dec pages to Files, drafts the client email, and pauses for your Approve, Edit, or Reject before sending.' },
 ];
 
 export default function InsuranceCrew() {
@@ -107,15 +109,19 @@ export default function InsuranceCrew() {
                     <div className="relative mx-auto grid max-w-7xl items-start gap-12 px-4 pb-20 pt-10 md:px-8 lg:grid-cols-[6fr_5fr] lg:gap-16 lg:pb-28 lg:pt-16">
                         <div>
                             <h1 className={`${D} text-[44px] font-extrabold leading-[0.97] tracking-[-0.045em] sm:text-[60px] lg:text-[80px]`}>
-                                We know the agency grind. Our AI employees do it.
+                                AI Employees for Insurance Agents — Free to Start.
                             </h1>
                             <p className={`mt-7 max-w-[36rem] text-lg leading-relaxed md:text-xl ${MUTED}`}>
                                 Dooza for independent insurance agents: one AI employee for each job that buries your service team. Carrier portals, the inbox, certificates, renewals, lead follow-up. Each one sets itself up like a new hire, works around the clock, and passes work to the others like a real team.
                             </p>
-                            <div className="mt-8 max-w-[38rem]">
+                            <div className="mt-6 max-w-[38rem] rounded-2xl border border-[#14213D]/15 bg-[#FAF9F7] p-4">
+                                <p className="text-xs font-bold uppercase tracking-wider text-[#0F766E]">Example agency output</p>
+                                <p className={`mt-1 text-sm leading-relaxed ${INK}`}>9:47 PM COI email arrives &rarr; Service agent prepares the certificate in your portal, saves <code className="font-semibold">coastal-builders-cert.pdf</code> to Files, and drafts the client reply. Nothing sends until you tap <strong>Approve, Edit, or Reject</strong>.</p>
+                            </div>
+                            <div className="mt-6 max-w-[38rem]">
                                 <CrewPrompt placement="ins-hero" tone="light" examples={EXAMPLES} />
-                                <p className={`mt-5 text-[15px] ${MUTED}`}>
-                                    Rather talk first? <Link href="/book" data-source="ins-hero-book" className={LINK}>Book a 30-minute call</Link>.
+                                <p className={`mt-4 text-xs ${MUTED}`}>
+                                    Free to use &middot; No card required &middot; Approve before Send or Pay &middot; <Link href="/book" data-source="ins-hero-book" className={LINK}>or book a 30-minute call</Link>
                                 </p>
                             </div>
                         </div>
@@ -205,15 +211,16 @@ export default function InsuranceCrew() {
                 <section id="price" aria-labelledby="price-title" className="scroll-mt-24 bg-[#14213D] px-4 py-20 text-white md:px-8 md:py-28">
                     <div className="mx-auto grid max-w-7xl items-center gap-10 lg:grid-cols-[7fr_5fr]">
                         <div>
-                            <h2 id="price-title" className={`${H2} text-white`}>Less than a day of a CSR&apos;s pay. For the month.</h2>
+                            <h2 id="price-title" className={`${H2} text-white`}>Free to start. No per-seat fees.</h2>
                             <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/80">
-                                Free: install the app and start.
+                                Install the app or text +1 (855) 594-6841 to start your agency crew free &mdash; unlimited CSRs, producers, and agents.
                             </p>
                         </div>
-                        <div className="lg:text-right">
-                            <a href="sms:+18555946841" data-offer="crew" data-source="ins-price" className="inline-block rounded-xl bg-white px-7 py-4 text-lg font-semibold text-[#14213D] hover:bg-[#EEF3F1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
+                        <div className="flex flex-wrap items-center gap-3 lg:justify-end">
+                            <a href="sms:+18555946841" data-offer="crew-sms" data-source="ins-price" className="inline-flex min-h-[50px] items-center justify-center rounded-full bg-white px-7 py-3.5 text-base font-semibold text-[#14213D] hover:bg-[#EEF3F1] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white">
                                 Text Dooza Crew (+1 855-594-6841)
                             </a>
+                            <SmsCopyButton />
                         </div>
                     </div>
                 </section>
@@ -224,9 +231,17 @@ export default function InsuranceCrew() {
                         <div className="mt-10">
                             <FAQAccordion items={insuranceFaq} />
                         </div>
-                        <div className="mt-10 flex flex-col items-start gap-4 rounded-2xl border border-[#14213D]/15 bg-[#EEF3F1] p-6 sm:flex-row sm:items-center sm:justify-between">
-                            <p className="text-lg font-semibold">Still have a doubt? Ask a person.</p>
-                            <Link href="/book" data-source="ins-faq-book" className="rounded-full bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white hover:bg-[#0F766E] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#14213D]">Book a 30-minute call</Link>
+                        <div className="mt-10 rounded-2xl border border-[#14213D]/15 bg-[#EEF3F1] p-6">
+                            <div className="flex flex-col items-start gap-4 sm:flex-row sm:items-center sm:justify-between">
+                                <p className="text-lg font-semibold">Try your first agency task free — no card required.</p>
+                                <div className="flex flex-wrap items-center gap-3">
+                                    <a href="sms:+18555946841" data-offer="crew-sms" data-source="ins-faq-sms" className="inline-flex min-h-[50px] items-center justify-center rounded-full bg-[#0F766E] px-6 py-3 text-[15px] font-semibold text-white hover:bg-[#14213D]">Text Dooza Crew (+1 855-594-6841)</a>
+                                    <SmsCopyButton />
+                                </div>
+                            </div>
+                            <p className={`mt-3 text-sm ${MUTED}`}>
+                                Rather talk first? <Link href="/book" data-source="ins-faq-book" className={LINK}>Book a 30-minute call</Link>.
+                            </p>
                         </div>
                     </div>
                 </section>
