@@ -78,6 +78,11 @@ const staticPages = [
         description: 'Comparisons between Dooza and other AI/business automation tools.',
     },
     {
+        title: 'Beam AI (ibeam.ai) Alternatives',
+        url: `${SITE_URL}/blog/beam-ai-alternatives`,
+        description: 'Comparison of Beam AI (ibeam.ai, $8K/yr DIY / $25K/yr Done For You) vs Dooza Crew (free) and Dooza Takeoff (1st plan free, $100/plan or $399/mo).',
+    },
+    {
         title: 'Dooza vs Sintra',
         url: `${SITE_URL}/dooza-vs-sintra`,
         description: 'Comparison of Dooza and Sintra AI.',
