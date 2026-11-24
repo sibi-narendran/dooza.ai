@@ -1,14 +1,14 @@
 import { SITE_URL, SITE_NAME } from '../../lib/site';
 
 export const metadata = {
-    title: 'AI Employee Alternatives (Nov 2026): Pricing',
+    title: 'AI Employee Alternatives (2026): Pricing & Limits',
     description: 'Compare AI employee alternatives (Sintra, Marblism, Accio Work, Lindy) on real pricing & limits—plus Dooza Crew (free to try, no card).',
     keywords: ['Sintra AI alternative', 'Marblism alternative', 'Motion App alternative', 'AI employees comparison', 'AI automation comparison'],
     alternates: {
         canonical: `${SITE_URL}/alternatives`,
     },
     openGraph: {
-        title: 'AI Employee Alternatives (Nov 2026): Pricing',
+        title: 'AI Employee Alternatives (2026): Pricing & Limits',
         description: 'Compare AI employee alternatives (Sintra, Marblism, Accio Work, Lindy) on real pricing & limits—plus Dooza Crew (free to try, no card).',
         url: `${SITE_URL}/alternatives`,
         siteName: SITE_NAME,
@@ -24,7 +24,7 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'AI Employee Alternatives (Nov 2026): Pricing',
+        title: 'AI Employee Alternatives (2026): Pricing & Limits',
         description: 'Compare AI employee alternatives (Sintra, Marblism, Accio Work, Lindy) on real pricing & limits—plus Dooza Crew (free to try, no card).',
         images: [`${SITE_URL}/logo.png`],
     },

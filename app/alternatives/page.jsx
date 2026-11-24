@@ -20,14 +20,14 @@ export default function AlternativesPage() {
             slug: null,
             directLink: '/sintra-alternatives',
             tagline: '7 alternatives compared — pricing, features, pros & cons',
-            doozaAdvantage: 'Done for you: engineer-led setup, no credits, refundable pilot'
+            doozaAdvantage: 'Done for you: Dooza Crew free to use, no card; Managed 7-day free trial'
         },
         {
             name: 'Marblism Alternatives',
             slug: null,
             directLink: '/marblism-alternatives',
             tagline: '7 alternatives compared — pricing, integrations, setup',
-            doozaAdvantage: 'Done for you: engineer-led setup, custom agents, refundable pilot'
+            doozaAdvantage: 'Done for you: Dooza Crew free to use, no card; Managed 7-day free trial'
         },
         {
             name: 'Profound Alternatives',
@@ -62,7 +62,7 @@ export default function AlternativesPage() {
             slug: null,
             directLink: '/relevance-ai-alternatives',
             tagline: '9 alternatives compared — Relevance AI lists no public price, alternatives with listed prices',
-            doozaAdvantage: 'Done for you: engineer-led setup, custom agents, refundable pilot'
+            doozaAdvantage: 'Done for you: Dooza Crew free to use, no card; Managed 7-day free trial'
         },
         {
             name: 'Lindy Alternatives',
@@ -138,7 +138,7 @@ export default function AlternativesPage() {
             name: 'Motion App',
             slug: 'better-than-motion',
             tagline: 'Pro AI from $19/seat/mo yearly or $29/seat/mo monthly (checked October 7, 2026)',
-            doozaAdvantage: 'Full AI employees, starting with a refundable pilot'
+            doozaAdvantage: 'Dooza Crew free to use, no card; Managed 7-day free trial'
         },
         {
             name: 'Surfer SEO vs Ahrefs',
@@ -157,11 +157,10 @@ export default function AlternativesPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center max-w-4xl mx-auto">
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight">
-                            Dooza <span className="text-primary-600">Alternatives</span> & Comparisons
+                            AI Employee <span className="text-primary-600">Alternatives</span> & Comparisons (2026)
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
-                            See how Dooza compares to other AI tools and marketing platforms.
-                            Dooza is an AI-native company that builds AI products and services for small businesses. Custom Dooza agents start with a refundable pilot — 100% refund within 14 days.
+                            See how Dooza compares to other AI employee and automation platforms. Dooza Crew gives you isolated AI employees—free to use, no card required—while Dooza Managed ($200/mo, first 7 days free) handles custom setup for you.
                         </p>
                         <div className="flex flex-wrap justify-center gap-4 mb-8">
                             <div className="flex items-center gap-2 bg-green-50 text-green-700 px-4 py-2 rounded-full">
@@ -170,7 +169,7 @@ export default function AlternativesPage() {
                             </div>
                             <div className="flex items-center gap-2 bg-blue-50 text-blue-700 px-4 py-2 rounded-full">
                                 <DollarSign className="w-5 h-5" />
-                                <span className="font-medium">Refundable pilot</span>
+                                <span className="font-medium">Free to use, no card</span>
                             </div>
                             <div className="flex items-center gap-2 bg-purple-50 text-purple-700 px-4 py-2 rounded-full">
                                 <Zap className="w-5 h-5" />
