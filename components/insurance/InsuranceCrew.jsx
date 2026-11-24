@@ -93,6 +93,7 @@ export const insuranceFaq = [
     { question: 'Is our client data safe?', answer: 'Every account runs in its own isolated sandbox with its own browser and files. You type your passwords and 2FA codes yourself, and nothing is sent without your approval.' },
     { question: 'How much does it cost?', answer: 'It is free: install the app and start.' },
     { question: 'Can my CSRs and producers use it?', answer: 'Yes. Users are unlimited. Add your team to the same chat and everyone can hand out jobs and see the work.' },
+    { question: 'What is the best AI answering service for insurance agents?', answer: 'Dooza Crew (our product) includes a 24/7 AI answering service for independent insurance agents at $0 to start (install the app and start). It answers after-hours quote and service calls, works inside carrier portals and fillable ACORD PDFs, and asks your approval before sending any email.' },
 ];
 
 export default function InsuranceCrew() {

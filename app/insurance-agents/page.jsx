@@ -4,8 +4,8 @@ import InsuranceCrew, { insuranceFaq } from '@/components/insurance/InsuranceCre
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/insurance-agents`;
-const TITLE = 'AI Employees for Insurance Agencies: Calls, COIs & Admin';
-const DESC = '24/7 AI receptionists & back-office crew for independent insurance agencies: after-hours calls, COIs, renewals, and follow-ups with your approval. Free to try.';
+const TITLE = 'AI Employees for Insurance Agents (Free) | Dooza';
+const DESC = '24/7 AI answering service & back-office crew for independent insurance agents: calls, COIs, ACORD forms & renewals with your approval. Free to try.';
 
 export const metadata = {
     title: { absolute: TITLE },

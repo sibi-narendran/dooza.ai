@@ -76,6 +76,14 @@ export const salesFaq = [
         question: 'Can my whole sales team share the same crew?',
         answer: 'Yes. One $49/month organization plan covers your entire team in one shared chat—founders, AEs, and SDRs can all assign research, LinkedIn drafts, and follow-ups.',
     },
+    {
+        question: 'Can I use Dooza as an AI sales agent for real estate or insurance lead follow-up?',
+        answer: 'Yes. Your sales crew replies to inbound website or quote requests within minutes via email, SMS, or phone, researches the prospect, and runs day-3 and day-7 follow-ups—pausing in chat for your Approve, Edit, or Reject before every outbound message.',
+    },
+    {
+        question: 'How does Dooza Crew prevent LinkedIn or email outreach mistakes?',
+        answer: 'Each sales agent runs inside its own isolated browser with human-paced limits you set, never shares rate limits across your team, and always asks for your approval in chat before sending any LinkedIn DM, connection note, or email.',
+    },
 ];
 
 export default function SalesCrew() {
