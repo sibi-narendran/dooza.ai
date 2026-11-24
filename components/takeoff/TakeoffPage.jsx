@@ -24,6 +24,7 @@ export default function TakeoffPage({ pageKey }) {
             <div className="mx-auto max-w-3xl px-4 py-10 sm:py-16">
                 <h1 className="text-4xl font-bold leading-tight sm:text-5xl">{p.h1}</h1>
                 <p className="mt-4 text-lg text-[#4B5567]">{p.lead}</p>
+                <p className="mt-2 text-sm font-semibold text-[#0F766E]">Trusted by 100+ paying customers · First plan free (no card) · AI + human-expert QA in 48 hours</p>
                 <ul className="mt-6 space-y-2 text-[16px] text-[#334155]">{p.bullets.map((d) => <li key={d} className="flex gap-2">{ck}{d}</li>)}</ul>
                 <div className="mt-6 flex flex-wrap items-center gap-3 rounded-xl border border-[#CBD5E1] bg-white px-4 py-3 text-[15px]">
                     <span className="font-semibold text-[#14213D]">Skip the form:</span>

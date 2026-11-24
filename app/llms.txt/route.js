@@ -83,6 +83,16 @@ const staticPages = [
         description: 'Comparison of Beam AI (ibeam.ai, $8K/yr DIY / $25K/yr Done For You) vs Dooza Crew (free) and Dooza Takeoff (1st plan free, $100/plan or $399/mo).',
     },
     {
+        title: 'Togal.AI Alternatives',
+        url: `${SITE_URL}/blog/togal-ai-alternatives`,
+        description: 'Comparison of Togal.AI ($299/user/mo billed yearly, DIY software) vs Dooza Takeoff (trusted by 100+ paying customers, finished Excel + PDF in 48h via AI + human experts, 1st plan free, $100/plan or $399/mo).',
+    },
+    {
+        title: 'World Estimating Alternatives',
+        url: `${SITE_URL}/blog/world-estimating-alternatives`,
+        description: 'Comparison of World Estimating (~$200/trade or $1,500+/mo) vs Dooza Takeoff (trusted by 100+ paying customers, finished Excel + PDF in 48h via AI + human experts, 1st plan free, $100/plan or $399/mo).',
+    },
+    {
         title: 'Dooza vs Sintra',
         url: `${SITE_URL}/dooza-vs-sintra`,
         description: 'Comparison of Dooza and Sintra AI.',
