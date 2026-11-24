@@ -142,7 +142,7 @@ export default function RevidAlternativeContent() {
                             <span>AI Video Tool Comparison</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            Best <span className="text-primary-600">Revid AI Alternatives</span>: Video Tools vs a Done-for-You AI Workforce
+                            Best <span className="text-primary-600">Revid AI Alternatives</span> (Nov 2026): Video &amp; AI Employees
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             Revid AI is a strong AI video generator that also auto-publishes. Here is how it compares with other video tools, and when Dooza, a done-for-you AI workforce, is the better fit.

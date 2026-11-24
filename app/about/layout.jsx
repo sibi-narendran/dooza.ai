@@ -1,15 +1,15 @@
 import { SITE_URL, SITE_NAME } from '../../lib/site';
 
 export const metadata = {
-    title: 'About Us - Dooza | Adam Laboratory Inc.',
-    description: 'Dooza is an AI-native company, built by Adam Laboratory Inc. (Delaware C-Corp), making AI products and services for small businesses: Dooza Crew, Dooza Managed and Dooza Custom AI Agents.',
+    title: 'About Dooza — Adam Laboratory Inc.',
+    description: 'Dooza (Adam Laboratory Inc., Delaware C-Corp) builds AI employees for small businesses: Dooza Crew (free), Dooza Managed ($200/mo), and custom AI agents.',
     keywords: ['about Dooza', 'Adam Laboratory Inc', 'AI company', 'AI-native company', 'Delaware corporation'],
     alternates: {
         canonical: `${SITE_URL}/about`,
     },
     openGraph: {
-        title: 'About Us - Dooza | Adam Laboratory Inc.',
-        description: 'Dooza is an AI-native company, built by Adam Laboratory Inc., that makes AI products and services for small businesses. Custom Dooza agents start with a refundable pilot.',
+        title: 'About Dooza — Adam Laboratory Inc.',
+        description: 'Dooza (Adam Laboratory Inc., Delaware C-Corp) builds AI employees for small businesses: Dooza Crew (free), Dooza Managed ($200/mo), and custom AI agents.',
         url: `${SITE_URL}/about`,
         siteName: SITE_NAME,
         type: 'website',
@@ -24,8 +24,8 @@ export const metadata = {
     },
     twitter: {
         card: 'summary',
-        title: 'About Us - Dooza | Adam Laboratory Inc.',
-        description: 'Dooza is an AI-native company, built by Adam Laboratory Inc. Custom Dooza agents start with a refundable pilot.',
+        title: 'About Dooza — Adam Laboratory Inc.',
+        description: 'Dooza (Adam Laboratory Inc., Delaware C-Corp) builds AI employees for small businesses: Dooza Crew (free), Dooza Managed ($200/mo), and custom AI agents.',
         images: [`${SITE_URL}/logo.png`],
     },
 };

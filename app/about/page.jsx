@@ -59,7 +59,7 @@ export default function AboutPage() {
                 {/* Header */}
                 <div className="mb-16">
                     <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-slate-900 mb-6">
-                        About Us
+                        About Dooza (Adam Laboratory Inc.)
                     </h1>
                     <p className="text-xl text-slate-600 leading-relaxed max-w-3xl">
                         Dooza is an AI-native company that builds AI products and services for small businesses. Dooza.ai is built and operated by <strong>Adam Laboratory Inc.</strong>, a Delaware C-Corporation.

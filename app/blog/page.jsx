@@ -12,23 +12,23 @@ import Footer from '@/components/Footer';
 export const revalidate = 3600; // was 60s: regenerating the 1.5 MB blog index every minute burned Vercel Fast Origin Transfer (2026-10-07)
 
 export const metadata = {
-    title: 'Dooza Blog — Proven AI Automation Strategies [2026]',
-    description: 'Actionable guides on AI employees, business automation, SEO, support, and scaling with AI. Real examples and updated strategies.',
+    title: 'AI Employees & Automation Guides (Nov 2026)',
+    description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
     keywords: ['AI employees blog', 'business automation insights', 'AI agents tips', 'productivity automation', 'AI automation guide', 'Sintra AI comparison', 'Marblism alternative'],
     alternates: {
         canonical: `${SITE_URL}/blog`,
     },
     openGraph: {
-        title: 'Dooza Blog — Proven AI Automation Strategies [2026]',
-        description: 'Actionable guides on AI employees, business automation, and scaling with AI. Real results, not theory.',
+        title: 'AI Employees & Automation Guides (Nov 2026)',
+        description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
         url: `${SITE_URL}/blog`,
         type: 'website',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Dooza Blog' }],
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Dooza Blog — Proven AI Automation Strategies [2026]',
-        description: 'Actionable guides on AI employees, business automation, and scaling with AI. Real results, not theory.',
+        title: 'AI Employees & Automation Guides (Nov 2026)',
+        description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
         images: [`${SITE_URL}/logo.png`],
     },
 };
