@@ -1,3 +1,4 @@
+import TakeoffTurbine from '@/components/takeoff/TakeoffTurbine';
 import { TAKEOFF_PAGES, TAKEOFF_PRICE } from '@/lib/takeoffPages';
 
 const URL = 'https://www.dooza.ai';
@@ -34,7 +35,9 @@ export default function TakeoffPage({ pageKey }) {
                     </div>
                 </div>
 
-                <section className="mt-14">
+                <TakeoffTurbine trade={p.trade} />
+
+                <section className="mt-12">
                     <h2 className="text-2xl font-bold">How it works</h2>
                     <ol className="mt-4 space-y-3 text-[16px] text-[#334155]">
                         <li><strong>1. Text or email your plan.</strong> Text +1 (855) 594-6841 or email odysseus@dooza.org with your PDF or plan link. Say what you need counted and when the bid is due.</li>
