@@ -339,7 +339,7 @@ export default function BestAiReceptionistContent() {
                                 {[
                                     { need: 'Under 30 calls a month', pick: 'Upfirst Starter ($24.95, 30 calls) or Dialzara Plan 1 ($29, 60 minutes).' },
                                     { need: 'Lots of short calls', pick: 'A per-minute plan (Marlie, Trillet, My AI Front Desk) usually beats a per-call plan.' },
-                                    { need: 'Few but long calls', pick: 'A per-call plan (Quo Sona, OnCrew, Upfirst) usually beats a per-minute plan.' },
+                                    { need: 'Few but long calls', pick: 'A per-call plan (Quo Sona, Upfirst) usually beats a per-minute plan.' },
                                     { need: 'You want one fixed bill', pick: 'NextPhone Pro ($199 flat, unlimited calls) or Rosie (no overage; you move up a plan).' },
                                     { need: 'You want a person to answer', pick: 'PATLive ($99 for 50 minutes) or MAP Communications ($179 for 125 minutes); expect several times the AI price per minute.' },
                                     { need: 'You want phone calls handled by AI agents you also chat with', pick: 'Dooza Crew: agents take phone calls too, included in the plan, free to use.' },
