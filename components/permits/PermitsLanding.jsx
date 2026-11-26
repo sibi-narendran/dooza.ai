@@ -168,6 +168,7 @@ export default function PermitsLanding() {
                 <section aria-labelledby="permits-steps" className="border-y border-[#E2E8F0] bg-[#FAF9F7] px-4 py-14 md:px-8 md:py-20">
                     <div className="mx-auto max-w-7xl">
                         <h2 id="permits-steps" className={H2}>From project PDF to ready-to-submit packet.</h2>
+                        <p className={`mt-3 max-w-3xl text-base ${MUTED}`}>Municipalities adopting digital review are already moving faster—<a href="https://www.claritisoftware.com/resources/permit-software-buyers-guide" target="_blank" rel="noopener noreferrer" className={LINK}>Clariti&apos;s 2026 Permitting Software Buyer&apos;s Guide</a> notes Do&ntilde;a Ana County cut commercial permit processing time by 50% and Athens-Clarke County maintains a 2-day turnaround. Dooza helps contractors match that pace on the applicant side.</p>
                         <div className="mt-10 grid gap-6 md:grid-cols-3">
                             {STEPS.map((s) => (
                                 <div key={s.num} className="rounded-2xl border border-[#14213D]/10 bg-white p-6">
