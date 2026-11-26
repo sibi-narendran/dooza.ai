@@ -64,6 +64,7 @@ export default function TakeoffPage({ pageKey }) {
                     <nav aria-label="Takeoff navigation" className="flex items-center gap-4 text-[14px]">
                         <Link href="/takeoff/example" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Sample takeoffs</Link>
                         <Link href="/takeoff/cost" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Pricing</Link>
+                        <Link href="/permits" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Permits</Link>
                         <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-nav`} className="inline-flex min-h-[44px] items-center rounded-lg bg-[#14213D] px-4 py-2 font-semibold text-white transition-colors hover:bg-[#0F766E]">Text +1 (855) 594-6841</a>
                     </nav>
                 </div>
@@ -253,6 +254,7 @@ export default function TakeoffPage({ pageKey }) {
                         <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
                     </div>
                     <p className="mt-6 border-t border-white/15 pt-4 text-[14px] text-[#CBD5E1]">Trades: {others.map(([k, o], i) => <span key={k}>{i ? ', ' : ''}<Link href={o.path} className="underline hover:text-white">{o.h1.replace(/\. First Plan Free\./, '')}</Link></span>)}</p>
+                    <p className="mt-2 text-[14px] text-[#CBD5E1]">Permitting: <Link href="/permits" className="underline hover:text-white">Construction Permitting Desk (First Permit Free)</Link>, <Link href="/permitflow-alternatives" className="underline hover:text-white">PermitFlow Alternatives</Link></p>
                 </section>
 
                 <footer className="mt-12 text-[13px] text-[#64748B]">
