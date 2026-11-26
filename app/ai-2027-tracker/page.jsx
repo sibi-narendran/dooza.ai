@@ -12,7 +12,7 @@ const fmt = (d) =>
     new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
 const mon = (d) => new Date(`${d}T12:00:00Z`).toLocaleDateString('en-US', { month: 'short', year: 'numeric', timeZone: 'UTC' });
 
-const TITLE = 'AI 2027 vs Reality: Live Tracker';
+const TITLE = `AI 2027 Tracker (${mon(checked)}): ${stats[0][0]} Calls True`;
 const DESC = `Every dated AI 2027 prediction next to what really happened, with sources. ${stats[0][0]} of the calls already due came true. Checked ${fmt(checked)}.`;
 
 export const metadata = {
