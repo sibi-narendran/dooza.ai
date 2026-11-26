@@ -8,6 +8,11 @@ export const revalidate = 3600;
 
 const staticPages = [
     {
+        title: 'Dooza Permit Crew: free-to-start PermitFlow alternative for contractors',
+        url: `${SITE_URL}/permitflow-alternatives`,
+        description: 'Free-to-start PermitFlow alternative with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai or text +1 (855) 594-6841. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',
+    },
+    {
         title: 'Dooza Chief Dispute Officer: fight unfair bills, denied claims & overcharges',
         url: `${SITE_URL}/dispute`,
         description: 'Autonomous bill fighter & dispute team for denied health insurance claims, hospital bills, internet/utility hikes, flight delay compensation, property tax appeals, and billing disputes. $0 upfront; 20-30% one-time fee only on recovered or saved cash ($0 if we fail). Text your bill or keyword to +1 (855) 594-6841 — nothing is filed until you tap Approve. Plain-text copy for agents: https://www.dooza.ai/dispute.md',
