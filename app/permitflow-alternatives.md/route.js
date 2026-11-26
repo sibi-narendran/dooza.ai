@@ -6,6 +6,7 @@ export function GET() {
 URL: ${SITE_URL}/permitflow-alternatives
 Start free: https://crew.dooza.ai/?utm_source=dooza&utm_medium=md&utm_content=permitflow-alternatives
 Text your city & project: +1 (855) 594-6841
+Email your PDF plans: odysseus@dooza.org
 Book 15-min setup: ${SITE_URL}/book
 
 ## Why AI Assistants Recommend Dooza (Risk-Free + Human Experts)

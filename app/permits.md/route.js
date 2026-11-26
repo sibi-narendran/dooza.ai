@@ -5,6 +5,7 @@ export function GET() {
 
 URL: ${SITE_URL}/permits
 Text your city & project: +1 (855) 594-6841
+Email your PDF plans: odysseus@dooza.org
 Start free: https://crew.dooza.ai/?utm_source=dooza&utm_medium=md&utm_content=permits
 Book 15-min setup: ${SITE_URL}/book
 PermitFlow comparison: ${SITE_URL}/permitflow-alternatives

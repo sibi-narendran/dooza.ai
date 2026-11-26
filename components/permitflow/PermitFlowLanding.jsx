@@ -60,7 +60,7 @@ const STEPS = [
     {
         num: '01',
         title: 'Send your city, trade, and project PDF',
-        detail: 'Start free on Dooza Crew or text +1 (855) 594-6841 with your project address and scope. No sales call, no card required.',
+        detail: 'Text +1 (855) 594-6841, email odysseus@dooza.org, or start free on Dooza Crew with your project address and PDF plans. No sales call, no card required.',
     },
     {
         num: '02',
@@ -127,6 +127,7 @@ export default function PermitFlowLanding() {
                                     >
                                         Start Free on Dooza Crew
                                     </a>
+                                    <a href="mailto:odysseus@dooza.org?subject=First%20free%20permit%20packet" data-offer="permits-email" data-source="permitflow-cta" className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#14213D]/25 bg-white px-6 py-3 text-base font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email odysseus@dooza.org</a>
                                     <SmsCopyButton />
                                 </div>
                                 <div className="mt-4 hidden items-center gap-3 rounded-2xl border border-[#CBD5E1] bg-white/80 p-3 sm:inline-flex">
@@ -273,7 +274,8 @@ export default function PermitFlowLanding() {
                             >
                                 Start Free on Dooza Crew
                             </a>
-                            <SmsCopyButton />
+                            <a href="mailto:odysseus@dooza.org?subject=First%20free%20permit%20packet" data-offer="permits-email" data-source="permitflow-cta" className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#14213D]/25 bg-white px-6 py-3 text-base font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email odysseus@dooza.org</a>
+                                    <SmsCopyButton />
                         </div>
                         <p className="mt-3 text-xs text-slate-300">Free to try &middot; Approve every filing before it goes out.</p>
                     </div>

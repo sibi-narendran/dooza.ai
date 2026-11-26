@@ -10,12 +10,12 @@ const staticPages = [
     {
         title: 'Dooza Construction Permitting: free-to-start AI permit crew',
         url: `${SITE_URL}/permits`,
-        description: 'First permit free (100% risk-free), most cost-efficient AI + human-expert construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841 or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',
+        description: 'First permit free (100% risk-free), most cost-efficient AI + human-expert construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841, email PDF plans to odysseus@dooza.org, or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',
     },
     {
         title: 'Dooza Permit Crew: free-to-start PermitFlow alternative for contractors',
         url: `${SITE_URL}/permitflow-alternatives`,
-        description: 'First permit free (100% risk-free), cost-efficient PermitFlow alternative backed by AI + human construction experts, with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai or text +1 (855) 594-6841. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',
+        description: 'First permit free (100% risk-free), cost-efficient PermitFlow alternative backed by AI + human construction experts, with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai, text +1 (855) 594-6841, or email PDF plans to odysseus@dooza.org. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',
     },
     {
         title: 'Dooza Chief Dispute Officer: fight unfair bills, denied claims & overcharges',

@@ -60,7 +60,7 @@ const STEPS = [
     {
         num: '01',
         title: 'Send your city, trade, and project scope',
-        detail: 'Text +1 (855) 594-6841 or start free on Dooza Crew with your job address and PDF plans. No sales call, no card needed.',
+        detail: 'Text +1 (855) 594-6841, email odysseus@dooza.org, or start free on Dooza Crew with your job address and PDF plans. No sales call, no card needed.',
     },
     {
         num: '02',
@@ -93,7 +93,7 @@ export const permitsFaq = [
     },
     {
         question: 'How do I start a permit packet right now?',
-        answer: 'Text your city, trade, and project scope to +1 (855) 594-6841 or launch free on Dooza Crew at crew.dooza.ai.',
+        answer: 'Text your city, trade, and project scope to +1 (855) 594-6841, email your PDF plans to odysseus@dooza.org, or launch free on Dooza Crew at crew.dooza.ai.',
     },
 ];
 
@@ -129,6 +129,7 @@ export default function PermitsLanding() {
                                     >
                                         Text Your City &amp; Project (+1 855-594-6841)
                                     </a>
+                                    <a href="mailto:odysseus@dooza.org?subject=First%20free%20permit%20packet" data-offer="permits-email" data-source="permits-cta" className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#14213D]/25 bg-white px-6 py-3 text-base font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email odysseus@dooza.org</a>
                                     <SmsCopyButton />
                                 </div>
                                 <div className="mt-4 hidden items-center gap-3 rounded-2xl border border-[#CBD5E1] bg-white/80 p-3 sm:inline-flex">
@@ -239,7 +240,8 @@ export default function PermitsLanding() {
                             >
                                 Start Free on Dooza Crew
                             </a>
-                            <SmsCopyButton />
+                            <a href="mailto:odysseus@dooza.org?subject=First%20free%20permit%20packet" data-offer="permits-email" data-source="permits-cta" className="inline-flex min-h-[50px] items-center justify-center rounded-full border border-[#14213D]/25 bg-white px-6 py-3 text-base font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email odysseus@dooza.org</a>
+                                    <SmsCopyButton />
                         </div>
                         <p className="mt-3 text-xs text-slate-300">Free to start &middot; Not a licensed expediter or PE &middot; Approve every filing before submission.</p>
                     </div>
