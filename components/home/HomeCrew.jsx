@@ -130,8 +130,8 @@ export default function HomeCrew() {
                                     <Seat kind="human" /> You and your staff watch
                                 </div>
                             </div>
-                            <ul className="relative mt-8 grid gap-px overflow-hidden rounded-2xl border border-[#14213D]/15 bg-[#14213D]/15 md:grid-cols-2 lg:mt-8 lg:grid-cols-5 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:pt-10">
-                                <span aria-hidden="true" className="absolute left-[10%] right-[10%] top-0 hidden h-10 border-x-2 border-t-2 border-[#14213D]/30 lg:block" />
+                            <ul className="relative mt-8 grid gap-px overflow-hidden rounded-2xl border border-[#14213D]/15 bg-[#14213D]/15 md:grid-cols-2 lg:mt-8 lg:grid-cols-6 lg:overflow-visible lg:rounded-none lg:border-0 lg:bg-transparent lg:pt-10">
+                                <span aria-hidden="true" className="absolute left-[8.3333%] right-[8.3333%] top-0 hidden h-10 border-x-2 border-t-2 border-[#14213D]/30 lg:block" />
                                 <span aria-hidden="true" className="absolute left-1/2 top-[-2rem] hidden h-8 w-0.5 bg-[#14213D]/30 lg:block" />
                                 {departments.map((d) => (
                                     <li key={d.name} className="relative bg-white lg:mx-2 lg:rounded-2xl lg:border lg:border-[#14213D]/15 lg:hover:border-[#0F766E]">
