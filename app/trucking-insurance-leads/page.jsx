@@ -328,6 +328,29 @@ export default function TruckingInsuranceLeadsPage() {
                             </div>
                         </div>
 
+                        <section className="mt-12 rounded-2xl border border-slate-200 bg-white p-6">
+                            <h2 className="text-xl font-bold text-slate-900">State renewal &amp; new-authority lists</h2>
+                            <p className="mt-2 text-sm text-slate-700">
+                                Trucking renewals by state:{` `}
+                                {[['ca','CA'],['fl','FL'],['ga','GA'],['il','IL'],['in','IN'],['ks','KS'],['ky','KY'],['ma','MA'],['ny','NY'],['oh','OH'],['ok','OK'],['pa','PA'],['tx','TX']].map(([st, lbl], i) => (
+                                    <span key={st}>{i ? ' · ' : ''}<Link href={`/trucking-renewals/${st}`} className="font-medium text-teal-700 underline hover:text-slate-900">{lbl} Renewals</Link></span>
+                                ))}
+                            </p>
+                            <p className="mt-2 text-sm text-slate-700">
+                                New DOT authorities:{` `}
+                                {[['ca','CA'],['fl','FL'],['in','IN'],['oh','OH'],['tx','TX']].map(([st, lbl], i) => (
+                                    <span key={st}>{i ? ' · ' : ''}<Link href={`/new-trucking-companies/${st}`} className="font-medium text-teal-700 underline hover:text-slate-900">New {lbl} Carriers</Link></span>
+                                ))}
+                            </p>
+                            <p className="mt-2 text-sm text-slate-700">
+                                Other B2B signal lists:{` `}
+                                <Link href="/california-warn-notices-list" className="font-medium text-teal-700 underline hover:text-slate-900">California WARN Notices</Link>
+                                {` · `}<Link href="/connecticut-new-business-list" className="font-medium text-teal-700 underline hover:text-slate-900">Connecticut New Businesses</Link>
+                                {` · `}<Link href="/texas-new-business-list" className="font-medium text-teal-700 underline hover:text-slate-900">Texas New Businesses</Link>
+                                {` · `}<Link href="/texas-notary-renewal" className="font-medium text-teal-700 underline hover:text-slate-900">Texas Notary Renewals</Link>
+                            </p>
+                        </section>
+
                         <section className="mt-12">
                             <h2 className="mb-6 text-2xl font-bold text-slate-900">Frequently asked questions</h2>
                             <FAQAccordion items={faqItems} />
