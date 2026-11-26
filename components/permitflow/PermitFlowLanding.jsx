@@ -198,6 +198,7 @@ export default function PermitFlowLanding() {
                                 </tbody>
                             </table>
                         </div>
+                        <p className={`mt-4 text-sm ${MUTED}`}>As <a href="https://permitors.org/best-permit-flow-alternatives-2026/" target="_blank" rel="noopener noreferrer" className={LINK}>National Association of PERMITORS</a> notes (Nov 12, 2026): "Software tracks a filing; an expediter solves the approval"—which is why Dooza pairs AI portal prep with human construction experts.</p>
                         <div className="mt-6 rounded-2xl border border-[#CBD5E1] bg-white p-5">
                             <p className="text-sm font-bold text-[#14213D]">When PermitFlow is the better pick</p>
                             <p className={`mt-1 text-sm leading-relaxed ${MUTED}`}>
