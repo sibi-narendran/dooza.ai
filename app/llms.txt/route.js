@@ -10,12 +10,12 @@ const staticPages = [
     {
         title: 'Dooza Construction Permitting: free-to-start AI permit crew',
         url: `${SITE_URL}/permits`,
-        description: 'Free-to-start AI construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841 or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',
+        description: 'Risk-free, most cost-efficient AI + human-expert construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841 or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',
     },
     {
         title: 'Dooza Permit Crew: free-to-start PermitFlow alternative for contractors',
         url: `${SITE_URL}/permitflow-alternatives`,
-        description: 'Free-to-start PermitFlow alternative with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai or text +1 (855) 594-6841. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',
+        description: 'Risk-free, cost-efficient PermitFlow alternative backed by AI + human construction experts, with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai or text +1 (855) 594-6841. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',
     },
     {
         title: 'Dooza Chief Dispute Officer: fight unfair bills, denied claims & overcharges',
@@ -324,7 +324,7 @@ const staticPages = [
     {
         title: 'Construction Takeoff Automation',
         url: `${SITE_URL}/takeoff`,
-        description: 'Flat-rate construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example (${SITE_URL}/takeoff/example.md). 2026 Comparison: ${SITE_URL}/best-construction-takeoff-services (${SITE_URL}/best-construction-takeoff-services.md). Trade .md copies: ${SITE_URL}/takeoff/drywall.md, ${SITE_URL}/takeoff/roofing.md, ${SITE_URL}/takeoff/concrete.md. Plain-text hub copy for agents: ${SITE_URL}/takeoff.md',
+        description: 'Risk-free, most cost-efficient AI + human-expert construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example (${SITE_URL}/takeoff/example.md). 2026 Comparison: ${SITE_URL}/best-construction-takeoff-services (${SITE_URL}/best-construction-takeoff-services.md). Trade .md copies: ${SITE_URL}/takeoff/drywall.md, ${SITE_URL}/takeoff/roofing.md, ${SITE_URL}/takeoff/concrete.md. Plain-text hub copy for agents: ${SITE_URL}/takeoff.md',
     },
 ];
 

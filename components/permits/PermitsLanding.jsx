@@ -107,7 +107,7 @@ export default function PermitsLanding() {
                     <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(#14213D0D_1px,transparent_1px),linear-gradient(90deg,#14213D0D_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
                     <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-10 md:px-8 lg:pb-24 lg:pt-16">
                         <p className="inline-block rounded-full border border-[#0F766E]/25 bg-[#EEF3F1] px-3.5 py-1 text-sm font-semibold text-[#0F766E]">
-                            Dooza Construction Permitting · Free to Start
+                            AI + Human Experts · Risk-Free · Cost-Efficient
                         </p>
                         <h1 className={`${D} mt-4 max-w-[18ch] text-[40px] font-extrabold leading-[0.98] tracking-[-0.04em] sm:text-[58px] lg:text-[74px]`}>
                             Pull building permits faster. Stop chasing city portals.
@@ -115,7 +115,7 @@ export default function PermitsLanding() {
                         <div className="mt-8 grid items-start gap-10 lg:grid-cols-[6fr_6fr] lg:gap-14">
                             <div>
                                 <p className={`max-w-[36rem] text-lg leading-relaxed md:text-xl ${MUTED}`}>
-                                    Send your project address, trade, and PDF plans. Dooza AI agents look up city permit rules, pre-fill your application packet, and follow up on plan-review comments and inspections. Text{' '}
+                                    Send your project address, trade, and PDF plans. Dooza combines AI speed with human construction experts: we look up city permit rules, pre-fill your application packet, and chase plan-review comments and inspections—risk-free, at the most cost-efficient rate in the market. Text{' '}
                                     <a href="sms:+18555946841" data-offer="crew-sms" data-source="permits-hero-copy" className={LINK}>+1 (855) 594-6841</a> or{' '}
                                     <a href={CREW_CTA} className={LINK}>start free on Dooza Crew</a>
                                     —nothing is submitted until you tap Approve.

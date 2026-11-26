@@ -107,7 +107,7 @@ export default function PermitFlowLanding() {
                     <div aria-hidden="true" className="pointer-events-none absolute inset-0 bg-[linear-gradient(#14213D0D_1px,transparent_1px),linear-gradient(90deg,#14213D0D_1px,transparent_1px)] bg-[size:48px_48px] [mask-image:linear-gradient(to_bottom,black,transparent_85%)]" />
                     <div className="relative mx-auto max-w-7xl px-4 pb-16 pt-10 md:px-8 lg:pb-24 lg:pt-16">
                         <p className="inline-block rounded-full border border-[#0F766E]/25 bg-[#EEF3F1] px-3.5 py-1 text-sm font-semibold text-[#0F766E]">
-                            PermitFlow Alternative · Checked Nov 26, 2026
+                            AI + Human Experts · Risk-Free · Cost-Efficient (Checked Nov 26, 2026)
                         </p>
                         <h1 className={`${D} mt-4 max-w-[20ch] text-[40px] font-extrabold leading-[0.98] tracking-[-0.04em] sm:text-[58px] lg:text-[74px]`}>
                             A PermitFlow alternative without enterprise contracts or demo gates.
@@ -115,7 +115,7 @@ export default function PermitFlowLanding() {
                         <div className="mt-8 grid items-start gap-10 lg:grid-cols-[6fr_6fr] lg:gap-14">
                             <div>
                                 <p className={`max-w-[36rem] text-lg leading-relaxed md:text-xl ${MUTED}`}>
-                                    Dooza AI agents check city and county permit offices (AHJs), pre-fill permit forms from your PDFs, and chase plan-review comments and inspections. Start free on{' '}
+                                    Dooza pairs AI agents with human construction experts to check city and county permit offices (AHJs), pre-fill permit forms from your PDFs, and chase plan-review comments—risk-free and cost-efficient without enterprise contracts. Start free on{' '}
                                     <a href={CREW_CTA} className={LINK}>Dooza Crew</a> or text{' '}
                                     <a href="sms:+18555946841" data-offer="crew-sms" data-source="permitflow-hero-copy" className={LINK}>+1 (855) 594-6841</a>
                                     —nothing is submitted or sent until you tap Approve.
