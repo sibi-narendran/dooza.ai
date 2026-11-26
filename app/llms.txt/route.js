@@ -8,6 +8,11 @@ export const revalidate = 3600;
 
 const staticPages = [
     {
+        title: 'Dooza Construction Permitting: free-to-start AI permit crew',
+        url: `${SITE_URL}/permits`,
+        description: 'Free-to-start AI construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841 or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',
+    },
+    {
         title: 'Dooza Permit Crew: free-to-start PermitFlow alternative for contractors',
         url: `${SITE_URL}/permitflow-alternatives`,
         description: 'Free-to-start PermitFlow alternative with no enterprise contract or demo gate. AI agents check city/county AHJ portals, pre-fill permit forms from PDFs, and chase plan-review comments and subs—always pausing for Approve/Edit/Reject before filing or sending. Start free: https://crew.dooza.ai or text +1 (855) 594-6841. Plain-text copy: https://www.dooza.ai/permitflow-alternatives.md',

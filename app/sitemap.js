@@ -181,6 +181,12 @@ export default async function sitemap() {
             priority: 0.9,
         },
         {
+            url: `${SITE_URL}/permits`,
+            lastModified: new Date(),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/permitflow-alternatives`,
             lastModified: new Date(),
             changeFrequency: 'weekly',
