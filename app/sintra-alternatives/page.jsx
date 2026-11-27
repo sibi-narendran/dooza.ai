@@ -2,8 +2,8 @@ import { SITE_URL } from '../../lib/site';
 import SintraAlternativesContent from './SintraAlternativesContent';
 
 export const metadata = {
-    title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
-    description: 'Compare 7 Sintra AI alternatives on real pricing & limits (Nov 2026). Top pick: Dooza Crew—isolated AI agents, free to try, no card required.',
+    title: '7 Best Sintra AI Alternatives (2026): Free & Paid',
+    description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
     keywords: [
         'sintra ai alternatives', 'best sintra alternative 2026', 'sintra ai competitors',
         'sintra alternative', 'sintra ai replacement', 'AI employee platforms',
@@ -23,8 +23,8 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
-        description: 'Compare 7 Sintra AI alternatives on real pricing & limits (Nov 2026). Top pick: Dooza Crew—isolated AI agents, free to try, no card required.',
+        title: '7 Best Sintra AI Alternatives (2026): Free & Paid',
+        description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
         url: `${SITE_URL}/sintra-alternatives`,
         siteName: 'Dooza',
         type: 'article',
