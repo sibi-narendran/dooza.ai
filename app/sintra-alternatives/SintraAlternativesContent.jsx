@@ -577,6 +577,13 @@ export default function SintraAlternativesContent({ faqData }) {
                                     </div>
                                 ))}
                             </div>
+                            <p className="text-slate-400 text-sm text-center mt-8 max-w-2xl mx-auto">
+                                In its October 28, 2026{' '}
+                                <a href="https://lunacal.ai/blogs/sintra-ai-alternatives" target="_blank" rel="noopener noreferrer" className="underline text-primary-300 hover:text-primary-200">
+                                    Sintra AI alternatives guide
+                                </a>
+                                , Lunacal notes that while 58% of small businesses used generative AI (U.S. Chamber of Commerce, Aug 2025), only 6% of AI-using small-business workers primarily automate processes with minimal human involvement—which is why approve-first workflows matter.
+                            </p>
                         </ScrollReveal>
                     </div>
                 </section>
