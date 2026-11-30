@@ -10,9 +10,9 @@ import { SITE_URL } from '@/lib/site';
 
 const PATH = '/done-for-you-ai-agents';
 const SOURCE = 'dfy_ai_agents';
-const TITLE = 'Done-for-You AI Agents for Small Business';
-const DESCRIPTION = 'Done-for-you AI agents for small business: we build, run and fix them for you. Compare n8n, Make, Zapier and Lindy on cost, upkeep and skills needed.';
-const UPDATED_LABEL = 'October 21, 2026';
+const TITLE = 'Done-for-You AI Agents (2026): Cost & Setup';
+const DESCRIPTION = 'Done-for-you AI agents for small business ($200/mo Managed, 7-day free trial) vs DIY n8n, Make, Zapier, and Lindy ($9-$49.99/mo). We build and run them.';
+const UPDATED_LABEL = 'November 30, 2026';
 const BOOK = `/book?utm_source=website&utm_medium=page&utm_content=${SOURCE}`;
 const MANAGED_PAY = tagPay(MANAGED_PAY_URL, SOURCE);
 const A = 'font-semibold text-primary-700 underline';
@@ -131,7 +131,7 @@ export default function DoneForYouAiAgentsPage() {
                 <main>
                     <section className="pt-32 pb-10 md:pt-40">
                         <div className="mx-auto max-w-3xl px-4">
-                            <h1 className="font-serif text-4xl font-bold leading-tight text-slate-900 md:text-5xl">Done-for-You AI Agents for Small Business</h1>
+                            <h1 className="font-serif text-4xl font-bold leading-tight text-slate-900 md:text-5xl">Done-for-You AI Agents (2026): Cost &amp; Setup</h1>
                             <p className="mt-6 text-lg leading-relaxed text-slate-700">
                                 <strong>Done-for-you AI agents means someone else builds the agent, connects it to your tools, runs it and fixes it when it goes wrong. You describe the job and approve anything sensitive.</strong> It is for small business owners who want the work done, not a new tool to learn.
                             </p>

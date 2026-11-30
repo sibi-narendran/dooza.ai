@@ -234,8 +234,8 @@ export default function AiToolsForSolopreneursContent() {
                             <span>Small Business</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            7 Best AI Tools for Solopreneurs in 2026{' '}
-                            <span className="text-primary-600">(Our Top Pick: Dooza Crew)</span>
+                            7 Best AI Tools for Solopreneurs{' '}
+                            <span className="text-primary-600">(2026)</span>
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-2xl mx-auto mb-8">
                             <strong>Our top pick for solopreneurs is Dooza Crew</strong> (our own product, disclosed):

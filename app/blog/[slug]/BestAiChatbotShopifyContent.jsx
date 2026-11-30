@@ -80,7 +80,7 @@ export default function BestAiChatbotShopifyContent() {
                             <span>Shopify Chatbot</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            Best AI Chatbot for Shopify: <span className="text-primary-600">Automate Support & Boost Conversions</span>
+                            Best AI Chatbot for Shopify <span className="text-primary-600">(2026)</span>
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             Discover the best AI chatbot for Shopify stores. Automate customer service, deliver smart product recommendations, and recover abandoned carts on autopilot — 24/7.

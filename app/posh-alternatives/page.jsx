@@ -9,8 +9,8 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/posh-alternatives';
 const PAY_URL = crewSignupUrl('posh-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Posh Receptionist Alternatives: 8 Options, 2026 Prices';
-const DESCRIPTION = 'Posh Virtual Receptionist plans run from $65 a month plus $2.30 a minute to $975 for 500 minutes. Compare 8 alternatives, priced from each vendor’s page.';
+const TITLE = 'Posh Virtual Receptionist Alternatives (2026)';
+const DESCRIPTION = 'Posh Virtual Receptionist costs $65/mo + $2.30/min up to $975 for 500 min. Compare 8 alternatives in 2026, including free-to-use Dooza Crew.';
 
 export const metadata = {
     title: { absolute: TITLE },
@@ -23,7 +23,7 @@ export const metadata = {
         url: `${SITE_URL}${PATH}`,
         siteName: 'Dooza',
         type: 'article',
-        modifiedTime: '2026-10-21T00:00:00.000Z',
+        modifiedTime: '2026-11-30T00:00:00.000Z',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Posh Virtual Receptionist alternatives compared' }],
     },
     twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [`${SITE_URL}/logo.png`] },
@@ -319,7 +319,7 @@ export default function PoshAlternativesPage() {
                         </nav>
 
                         <section className="text-center">
-                            <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl">Posh Virtual Receptionist Alternatives (2026 Prices)</h1>
+                            <h1 className="text-4xl font-extrabold tracking-tight text-slate-950 sm:text-5xl">Posh Virtual Receptionist Alternatives (2026)</h1>
                             <p className="mx-auto mt-5 max-w-2xl text-lg text-slate-700">
                                 <strong>The best Posh alternative depends on whether callers must reach a live receptionist or you just need every call answered. Posh Virtual Receptionist’s pricing page lists live receptionist plans from $65 a month plus $2.30 a minute up to $975 for 500 minutes. Dooza Crew is free to use, and Crew agents take phone calls too. Prices checked {CHECKED} on each vendor’s own page.</strong>
                             </p>
