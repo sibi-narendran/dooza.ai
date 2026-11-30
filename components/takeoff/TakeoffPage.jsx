@@ -49,7 +49,7 @@ export default function TakeoffPage({ pageKey }) {
     const schema = [
         { '@context': 'https://schema.org', '@type': 'Service', name: p.h1.replace(/\. First Plan Free\./, ''), serviceType: 'Construction quantity takeoff', url: `${URL}${p.path}`, description: p.description, areaServed: { '@type': 'Country', name: 'United States' },
             provider: { '@type': 'Organization', name: 'Dooza', url: URL },
-            offers: [{ '@type': 'Offer', name: 'First plan', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Per plan', price: '100', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Monthly, up to 10 plans', price: '399', priceCurrency: 'USD' }] },
+            offers: [{ '@type': 'Offer', name: 'Free 1-Tender Commercial Takeoff in 24h', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Paid custom pilot (100% credited)', price: '99', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Light Plan (month-to-month)', price: '249', priceCurrency: 'USD' }] },
         { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ];
     const others = Object.entries(TAKEOFF_PAGES).filter(([k]) => k !== pageKey);
@@ -76,7 +76,7 @@ export default function TakeoffPage({ pageKey }) {
                         <div className="lg:col-span-6">
                             <p className="inline-flex items-center gap-2 text-[14px] font-semibold text-[#0F766E]">
                                 <span className="h-2 w-2 rounded-full bg-[#F2B53A]" aria-hidden="true" />
-                                First plan free · 48-hour delivery · No card required
+                                Free 1-Tender Commercial Takeoff in 24h · $0, no card / no auto-bill
                             </p>
                             <h1 className={`mt-3 text-4xl font-extrabold leading-[1.06] tracking-tight text-[#14213D] sm:text-5xl ${D}`}>{p.h1}</h1>
                             <p className="mt-4 max-w-[54ch] text-[18px] leading-relaxed text-[#334155]">{p.lead}</p>
@@ -93,8 +93,8 @@ export default function TakeoffPage({ pageKey }) {
                                     <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Excel + Marked-Up PDF</dd>
                                 </div>
                                 <div>
-                                    <dt className="text-[13px] font-medium text-[#64748B]">Flat Pricing</dt>
-                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D] tabular-nums">$100/plan or $399/mo</dd>
+                                    <dt className="text-[13px] font-medium text-[#64748B]">Light Plan (USD)</dt>
+                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D] tabular-nums">$249/mo USD · no lock-in</dd>
                                 </div>
                                 <div>
                                     <dt className="text-[13px] font-medium text-[#64748B]">Quality Check</dt>
@@ -248,7 +248,7 @@ export default function TakeoffPage({ pageKey }) {
 
                 <section className="mt-14 rounded-xl bg-[#14213D] p-6 text-white sm:p-8">
                     <h2 className={`text-2xl font-bold text-white sm:text-3xl ${D}`}>Ready to stop measuring?</h2>
-                    <p className="mt-2 max-w-[58ch] text-[16px] text-[#CBD5E1]">Text or email your blueprint PDF or plan link. Get your first takeoff free within 48 hours — no card, no annual contract.</p>
+                    <p className="mt-2 max-w-[58ch] text-[16px] text-[#CBD5E1]">Text or email your blueprint PDF or plan link. Free 1-Tender Commercial Takeoff in 24h ($0, no card / no auto-bill) -> $249/mo USD Light Plan (month-to-month, cancel anytime, no $25k/yr annual lock-in).</p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                         <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Text +1 (855) 594-6841</a>
                         <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
