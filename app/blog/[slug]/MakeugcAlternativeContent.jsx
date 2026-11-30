@@ -144,14 +144,14 @@ export default function MakeugcAlternativeContent() {
                             <span>AI UGC Tool Comparison</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            Best <span className="text-primary-600">MakeUGC Alternatives</span>: UGC Ad Tools vs a Done-for-You AI Workforce
+                            <span className="text-primary-600">MakeUGC Alternatives</span> (Nov 2026): Free &amp; Paid
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             MakeUGC is a strong AI UGC ad generator. Here is how it compares with other UGC tools, and when Dooza, a done-for-you AI workforce, is the better fit.
                         </p>
                         <div className="flex flex-wrap items-center justify-center gap-6 text-sm text-slate-500">
                             <div className="flex items-center gap-2"><Clock className="w-4 h-4" /><span>14 min read</span></div>
-                            <div className="flex items-center gap-2"><Calendar className="w-4 h-4" /><span>Updated October 7, 2026</span></div>
+                            <div className="flex items-center gap-2"><Calendar className="w-4 h-4" /><span>Updated November 30, 2026</span></div>
                         </div>
 
                         <div className="mt-10 max-w-3xl mx-auto">
