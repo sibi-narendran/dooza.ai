@@ -44,6 +44,10 @@ const faqItems = [
         answer: 'Yes. Crew agents take phone calls too. It is included in your Crew plan, so there is no separate phone service to buy. Crew agents are AI agents you chat with on web or phone; they browse the web and write files in their own workspace, and before an agent sends or pays it asks you in chat (Approve / Edit / Reject).',
     },
     {
+        question: 'What is the best AI answering service for plumbers and HVAC companies?',
+        answer: 'For plumbers and HVAC companies, Upfirst ($24.95/mo for 30 calls) and Rosie ($49/mo for 250 minutes) fit standalone call answering, Goodcall ($79/mo) fits repeat callers, and Dooza Crew is free to use with phone calls included alongside your AI employee team (no separate phone service to buy).',
+    },
+    {
         question: 'How much does Dooza Crew cost?',
         answer: 'Free: install the app and start.',
     },
