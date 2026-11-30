@@ -505,7 +505,7 @@ export default function LindyAlternativesPage() {
                                     Prices checked {CHECKED} on each platform&apos;s pricing page. Visit each platform for current rates. Green check = flat plan / has named agents. Red X = metered by credits, activities, executions or hours / no named agents.
                                 </p>
                                 <p className="text-sm text-slate-500 mt-2 text-center">
-                                    We sell one of the services on this page (Dooza). Honest pros and cons for each platform. Yes, including ours.
+                                    We sell one of the services on this page (Dooza). Honest pros and cons for each platform. Yes, including ours. For another independent breakdown of credit vs. execution pricing across Gumloop ($37/mo + 8% orchestration fee) and n8n (€20/mo annual Starter), see <a href="https://www.getmacha.com/blog/best-lindy-ai-alternatives" target="_blank" rel="noopener noreferrer" className="text-primary-600 underline hover:text-primary-800">Macha&apos;s 2026 Lindy AI alternatives guide</a>.
                                 </p>
                             </ScrollReveal>
                         </div>
