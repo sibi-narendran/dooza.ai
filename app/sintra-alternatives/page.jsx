@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import SintraAlternativesContent from './SintraAlternativesContent';
 
 export const metadata = {
-    title: '7 Best Sintra AI Alternatives (2026): Free & Paid',
+    title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
     description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
     keywords: [
         'sintra ai alternatives', 'best sintra alternative 2026', 'sintra ai competitors',
@@ -23,12 +23,12 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: '7 Best Sintra AI Alternatives (2026): Free & Paid',
+        title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
         description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
         url: `${SITE_URL}/sintra-alternatives`,
         siteName: 'Dooza',
         type: 'article',
-        modifiedTime: '2026-11-24T00:00:00.000Z',
+        modifiedTime: '2026-11-30T00:00:00.000Z',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Sintra AI Alternatives — Dooza' }],
     },
     twitter: {
