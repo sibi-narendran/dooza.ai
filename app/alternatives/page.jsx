@@ -157,7 +157,7 @@ export default function AlternativesPage() {
                 <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
                     <div className="text-center max-w-4xl mx-auto">
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight">
-                            AI Employee <span className="text-primary-600">Alternatives</span> & Comparisons (2026)
+                            AI Employee &amp; Accio <span className="text-primary-600">Alternatives</span> (Nov 2026): Pricing
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             See how Dooza compares to other AI employee and automation platforms. Dooza Crew gives you isolated AI employees—free to use, no card required—while Dooza Managed ($200/mo, first 7 days free) handles custom setup for you.
