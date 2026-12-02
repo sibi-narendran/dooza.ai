@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
 import { TAKEOFF_PAGES, TAKEOFF_PRICE } from '@/lib/takeoffPages';
+import TakeoffQuoteCalculator from './TakeoffQuoteCalculator';
 
 const display = Bricolage_Grotesque({ subsets: ['latin'], weight: ['600', '700', '800'], display: 'swap' });
 const body = Instrument_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap' });
@@ -69,6 +70,8 @@ export default function TakeoffPage({ pageKey }) {
                     </nav>
                 </div>
             </header>
+
+            <TakeoffQuoteCalculator defaultTrade={p.trade} />
 
             <section className="relative overflow-hidden border-b border-[#E2E8F0]" style={{ backgroundImage: 'linear-gradient(to right, rgba(20,33,61,0.035) 1px, transparent 1px), linear-gradient(to bottom, rgba(20,33,61,0.035) 1px, transparent 1px)', backgroundSize: '32px 32px' }}>
                 <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-16">
