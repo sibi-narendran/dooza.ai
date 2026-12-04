@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import SintraAlternativesContent from './SintraAlternativesContent';
 
 export const metadata = {
-    title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
+    title: 'Sintra AI Alternatives (Dec 2026): 7 Free & Paid',
     description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
     keywords: [
         'sintra ai alternatives', 'best sintra alternative 2026', 'sintra ai competitors',
@@ -23,7 +23,7 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: 'Sintra AI Alternatives (Nov 2026): 7 Free & Paid',
+        title: 'Sintra AI Alternatives (Dec 2026): 7 Free & Paid',
         description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
         url: `${SITE_URL}/sintra-alternatives`,
         siteName: 'Dooza',
@@ -95,7 +95,7 @@ const schemas = [
         name: '7 Best Sintra AI Alternatives in 2026',
         description: metadata.description,
         url: `${SITE_URL}/sintra-alternatives`,
-        dateModified: '2026-10-07',
+        dateModified: '2026-12-04',
         publisher: { '@type': 'Organization', name: 'Dooza', url: SITE_URL },
     },
     {
