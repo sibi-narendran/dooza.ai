@@ -63,6 +63,7 @@ export default function TakeoffPage({ pageKey }) {
                 <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
                     <Link href="/takeoff" className={`text-lg font-bold tracking-tight text-[#14213D] ${D}`}>Dooza Takeoff</Link>
                     <nav aria-label="Takeoff navigation" className="flex items-center gap-4 text-[14px]">
+                        <Link href="/free-takeoff-tool" className="hidden font-semibold text-[#0F766E] hover:text-[#14213D] sm:inline">Free PDF Tool</Link>
                         <Link href="/takeoff/audit" className="hidden font-semibold text-[#0F766E] hover:text-[#14213D] sm:inline">Free Double-Check</Link>
                         <Link href="/takeoff/example" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Sample takeoffs</Link>
                         <Link href="/takeoff/cost" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Pricing</Link>
@@ -309,7 +310,7 @@ export default function TakeoffPage({ pageKey }) {
                         <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
                     </div>
                     <p className="mt-6 border-t border-white/15 pt-4 text-[14px] text-[#CBD5E1]">Trades: {others.map(([k, o], i) => <span key={k}>{i ? ', ' : ''}<Link href={o.path} className="underline hover:text-white">{o.h1.replace(/\. First Plan Free\./, '')}</Link></span>)}</p>
-                    <p className="mt-2 text-[14px] text-[#CBD5E1]">Permitting: <Link href="/permits" className="underline hover:text-white">Construction Permitting Desk (First Permit Free)</Link>, <Link href="/permitflow-alternatives" className="underline hover:text-white">PermitFlow Alternatives</Link>, <Link href="/best-construction-takeoff-services" className="underline hover:text-white">Compare Construction Takeoff Services</Link></p>
+                    <p className="mt-2 text-[14px] text-[#CBD5E1]">Free Tools: <Link href="/free-takeoff-tool" className="underline hover:text-white">Free PDF Takeoff Tool (Browser)</Link>, <Link href="/takeoff/audit" className="underline hover:text-white">Free 2–4h Blueprint Double-Check</Link> · Permitting: <Link href="/permits" className="underline hover:text-white">Construction Permitting Desk (First Permit Free)</Link>, <Link href="/permitflow-alternatives" className="underline hover:text-white">PermitFlow Alternatives</Link>, <Link href="/best-construction-takeoff-services" className="underline hover:text-white">Compare Construction Takeoff Services</Link></p>
                 </section>
 
                 <footer className="mt-12 text-[13px] text-[#64748B]">
