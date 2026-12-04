@@ -59,7 +59,7 @@ export default function PermitFlowAlternativesPage() {
                 <h2 className="text-base font-semibold text-slate-900">Industry Research &amp; Sources</h2>
                 <p className="mt-1">
                     For a broader look at construction permit software options, see{' '}
-                    <a href="https://permitio.ai/blog/best-permit-automation-software" target="_blank" rel="noopener noreferrer" className="underline">
+                    <a href="https://permitio.ai" target="_blank" rel="noopener noreferrer" className="underline">
                         Permitio
                     </a>{' '}
                     (an AI-native permit expeditor heading toward pure AI automation) and their{' '}
