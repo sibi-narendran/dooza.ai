@@ -3,16 +3,13 @@
 import { useState } from 'react';
 
 const TRADES = [
-    { id: 'drywall', label: 'Drywall & Framing' },
-    { id: 'roofing', label: 'Roofing' },
-    { id: 'plastering', label: 'Plastering / Stucco' },
-    { id: 'concrete', label: 'Concrete' },
-    { id: 'painting', label: 'Painting' },
-    { id: 'flooring', label: 'Flooring' },
+    { id: 'electrical', label: 'Commercial Electrical (Div 26)' },
+    { id: 'drywall', label: 'Drywall, Framing & Plastering (Div 9)' },
+    { id: 'roofing', label: 'Commercial Roofing (Div 7)' },
+    { id: 'painting', label: 'Commercial Painting & Flooring (Div 9)' },
+    { id: 'concrete', label: 'Concrete & Masonry (Div 3 & 4)' },
     { id: 'plumbing', label: 'Plumbing' },
-    { id: 'electrical', label: 'Electrical' },
     { id: 'sitework', label: 'Sitework / Earthwork' },
-    { id: 'masonry', label: 'Masonry' },
 ];
 
 const SIZES = [
@@ -29,9 +26,9 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
 
     const tradeLabel = TRADES.find((t) => t.id === trade)?.label || 'Construction';
     const sizeObj = SIZES.find((s) => s.id === size) || SIZES[0];
-    const turnaround = rush ? 'Same-day rush' : '24h standard';
+    const turnaround = rush ? 'Same-day rush' : '24–48h standard';
     const smsBody = encodeURIComponent(
-        `Hi Dooza, I need a free ${tradeLabel} takeoff (${sizeObj.label}, ${turnaround}).`
+        `Hi Dooza, I want a Free Zero-Risk Shadow Test for ${tradeLabel} (${sizeObj.label}, ${turnaround}).`
     );
     const smsHref = `sms:+18555946841?&body=${smsBody}`;
 
@@ -44,7 +41,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                             Instant Takeoff Quote Calculator
                         </h2>
                         <span className="rounded-full bg-[#ECFDF5] px-3 py-1 text-xs font-semibold text-[#0F766E]">
-                            First 1-Tender Plan: $0 (No Card)
+                            Free Zero-Risk Shadow Test: $0 (48h)
                         </span>
                     </div>
                     <p className="mt-1 text-sm text-[#4B5567]">
@@ -97,7 +94,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                                         : 'border-[#CBD5E1] bg-white text-[#14213D]'
                                 }`}
                             >
-                                {rush ? '⚡ Same-day rush' : '24h standard'}
+                                {rush ? '⚡ Same-day rush' : '24–48h standard'}
                             </button>
                         </div>
                     </div>
@@ -111,7 +108,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                                 First Plan: $0 <span className="text-sm font-normal text-slate-300">→ {sizeObj.plan} (no contract)</span>
                             </div>
                             <div className="mt-0.5 text-xs text-slate-300">
-                                Includes Excel quantity sheet + marked-up plan PDF. {sizeObj.pilot}.
+                                Includes color-coded markup PDF + Excel quantity sheet + 1-page Spec/RFI Flag Sheet. {sizeObj.pilot}.
                             </div>
                         </div>
                         <a
@@ -119,7 +116,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                             data-offer="takeoff-calc-sms"
                             className="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#F2B53A] px-5 py-3 text-sm font-bold text-[#14213D] transition-colors hover:bg-[#fbbf24]"
                         >
-                            Text +1 (855) 594-6841 →
+                            Start Free Shadow Test →
                         </a>
                     </div>
                 </div>
