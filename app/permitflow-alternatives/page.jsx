@@ -55,6 +55,15 @@ export default function PermitFlowAlternativesPage() {
                 <script key={i} type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(s) }} />
             ))}
             <PermitFlowLanding />
+            <section className="mx-auto max-w-4xl px-4 pb-12 text-sm text-slate-600">
+                <h2 className="text-base font-semibold text-slate-900">Industry Research &amp; Sources</h2>
+                <p className="mt-1">
+                    For a broader look at construction permit software options, see{' '}
+                    <a href="https://permitio.ai/blog/best-permit-automation-software" target="_blank" rel="noopener noreferrer" className="underline">
+                        Permitio&apos;s guide to permit automation software
+                    </a>.
+                </p>
+            </section>
             <Footer />
         </BookingModalProvider>
     );

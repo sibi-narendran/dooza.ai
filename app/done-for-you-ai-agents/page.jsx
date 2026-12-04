@@ -109,6 +109,7 @@ const ROWS = [
 ];
 
 const SOURCES = [
+    { label: 'Davydov Consulting — Zapier & AI website integration guide', href: 'https://davydovconsulting.com/ai-implementation/zapier-ai-website-integration' },
     { label: 'n8n pricing (Starter "20€ /mo, billed annually", 2.5K executions; Community Edition self-hosted)', href: 'https://n8n.io/pricing/' },
     { label: 'Make pricing (Free "$0/mo", 1,000 credits; Core "$9/mo" at 10,000 credits/mo; page offers "Save 15%" on annual billing)', href: 'https://www.make.com/pricing' },
     { label: 'Zapier pricing (Free "$0/month", 100 tasks; Professional "Starting from $19.99/month"; "Pay yearly (Save 33%)" toggle)', href: 'https://zapier.com/pricing' },

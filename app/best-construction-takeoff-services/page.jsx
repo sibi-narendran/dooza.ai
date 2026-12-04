@@ -118,6 +118,9 @@ export default function BestConstructionTakeoffServicesPage() {
                         </a>, and{' '}
                         <a href="https://ampcount.com/construction-takeoff-software" target="_blank" rel="noopener noreferrer" className="underline">
                             AmpCount&apos;s 14-tool construction takeoff software guide
+                        </a>, and{' '}
+                        <a href="https://konstruction.ca/construction-takeoff-toronto" target="_blank" rel="noopener noreferrer" className="underline">
+                            Konstruction Group&apos;s commercial construction takeoff overview
                         </a>.
                     </p>
                 </section>
