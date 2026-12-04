@@ -3,11 +3,11 @@
 import { useState } from 'react';
 
 const TRADES = [
-    { id: 'electrical', label: 'Commercial Electrical (Div 26)' },
-    { id: 'drywall', label: 'Drywall, Framing & Plastering (Div 9)' },
-    { id: 'roofing', label: 'Commercial Roofing (Div 7)' },
-    { id: 'painting', label: 'Commercial Painting & Flooring (Div 9)' },
-    { id: 'concrete', label: 'Concrete & Masonry (Div 3 & 4)' },
+    { id: 'electrical', label: 'Electrical' },
+    { id: 'drywall', label: 'Drywall, Framing & Plastering' },
+    { id: 'roofing', label: 'Roofing' },
+    { id: 'painting', label: 'Painting & Flooring' },
+    { id: 'concrete', label: 'Concrete & Masonry' },
     { id: 'plumbing', label: 'Plumbing' },
     { id: 'sitework', label: 'Sitework / Earthwork' },
 ];
@@ -41,7 +41,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                             Instant Takeoff Quote Calculator
                         </h2>
                         <span className="rounded-full bg-[#ECFDF5] px-3 py-1 text-xs font-semibold text-[#0F766E]">
-                            Free Zero-Risk Shadow Test: $0 (48h)
+                            First Old Job Test: $0 (48h)
                         </span>
                     </div>
                     <p className="mt-1 text-sm text-[#4B5567]">
@@ -108,7 +108,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                                 First Plan: $0 <span className="text-sm font-normal text-slate-300">→ {sizeObj.plan} (no contract)</span>
                             </div>
                             <div className="mt-0.5 text-xs text-slate-300">
-                                Includes color-coded markup PDF + Excel quantity sheet + 1-page Spec/RFI Flag Sheet. {sizeObj.pilot}.
+                                Includes color-marked plans + Excel count sheet + 1-page missing-detail list. {sizeObj.pilot}.
                             </div>
                         </div>
                         <a
@@ -116,7 +116,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                             data-offer="takeoff-calc-sms"
                             className="inline-flex shrink-0 items-center justify-center rounded-lg bg-[#F2B53A] px-5 py-3 text-sm font-bold text-[#14213D] transition-colors hover:bg-[#fbbf24]"
                         >
-                            Start Free Shadow Test →
+                            Try Free Test →
                         </a>
                     </div>
                 </div>

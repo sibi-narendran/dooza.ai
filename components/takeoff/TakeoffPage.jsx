@@ -63,10 +63,11 @@ export default function TakeoffPage({ pageKey }) {
                 <div className="mx-auto flex max-w-6xl items-center justify-between gap-3 px-4 py-3 sm:px-6">
                     <Link href="/takeoff" className={`text-lg font-bold tracking-tight text-[#14213D] ${D}`}>Dooza Takeoff</Link>
                     <nav aria-label="Takeoff navigation" className="flex items-center gap-4 text-[14px]">
+                        <Link href="/takeoff/audit" className="hidden font-semibold text-[#0F766E] hover:text-[#14213D] sm:inline">Free Double-Check</Link>
                         <Link href="/takeoff/example" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Sample takeoffs</Link>
                         <Link href="/takeoff/cost" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Pricing</Link>
                         <Link href="/permits" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Permits</Link>
-                        <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-nav`} className="inline-flex min-h-[44px] items-center rounded-lg bg-[#14213D] px-4 py-2 font-semibold text-white transition-colors hover:bg-[#0F766E]">Free Shadow Test · Text Now</a>
+                        <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-nav`} className="inline-flex min-h-[44px] items-center rounded-lg bg-[#14213D] px-4 py-2 font-semibold text-white transition-colors hover:bg-[#0F766E]">Free Test · Text Now</a>
                     </nav>
                 </div>
             </header>
@@ -77,34 +78,34 @@ export default function TakeoffPage({ pageKey }) {
                         <div className="lg:col-span-6">
                             <p className="inline-flex items-center gap-2 text-[14px] font-semibold text-[#0F766E]">
                                 <span className="h-2 w-2 rounded-full bg-[#F2B53A]" aria-hidden="true" />
-                                Commercial Trade Specialist · Trusted by Empire Plastering Corp &amp; Apollo Electrotech
+                                Trusted by Empire Plastering Corp &amp; Apollo Electrotech
                             </p>
                             <h1 className={`mt-3 text-4xl font-extrabold leading-[1.06] tracking-tight text-[#14213D] sm:text-5xl ${D}`}>{p.h1}</h1>
                             <p className="mt-4 max-w-[54ch] text-[18px] leading-relaxed text-[#334155]">{p.lead}</p>
 
                             <div className="mt-6 rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-4">
-                                <p className="text-[13px] font-bold uppercase tracking-wide text-[#0F766E]">Free Zero-Risk Shadow Test ($0 · 48h)</p>
+                                <p className="text-[13px] font-bold uppercase tracking-wide text-[#0F766E]">Try Us Free on 1 Old Job ($0 · 48 Hours)</p>
                                 <p className="mt-1 text-[15px] leading-relaxed text-[#14213D]">
-                                    Send us 1 old plan set you already priced last month — we&apos;ll return the color-coded markup PDF + Excel quantity sheet + Spec/RFI flags in 48 hours free so you can stack our numbers against yours. Zero commitment.
+                                    Send us 1 old set of plans you already priced last month. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — free. Compare our numbers to yours with zero risk.
                                 </p>
                                 <div className="mt-4 flex flex-wrap items-center gap-3">
-                                    <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Start Free Shadow Test (Text)</a>
-                                    <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email 1 Past Plan Set</a>
+                                    <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Try Free Test (Text)</a>
+                                    <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email 1 Old Plan</a>
                                 </div>
                             </div>
 
                             <dl className="mt-7 grid grid-cols-1 gap-4 border-t border-[#CBD5E1] pt-6 sm:grid-cols-3">
                                 <div>
-                                    <dt className="text-[13px] font-medium text-[#64748B]">3 Auditable Files</dt>
-                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Markup PDF + Excel + RFI Sheet</dd>
+                                    <dt className="text-[13px] font-medium text-[#64748B]">What You Get</dt>
+                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Marked Plans + Excel + Notes</dd>
                                 </div>
                                 <div>
                                     <dt className="text-[13px] font-medium text-[#64748B]">Turnaround</dt>
-                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">24–48h Commercial Bids</dd>
+                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">24–48 Hours</dd>
                                 </div>
                                 <div>
-                                    <dt className="text-[13px] font-medium text-[#64748B]">Pricing Control</dt>
-                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Quantities-only · You price</dd>
+                                    <dt className="text-[13px] font-medium text-[#64748B]">Your Prices</dt>
+                                    <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">We count · You price</dd>
                                 </div>
                             </dl>
                         </div>
@@ -140,32 +141,47 @@ export default function TakeoffPage({ pageKey }) {
                 </div>
             </section>
 
+            <section aria-label="Free Takeoff Audit service" className="border-b border-[#CBD5E1] bg-[#ECFDF5]">
+                <div className="mx-auto flex max-w-6xl flex-col justify-between gap-4 px-4 py-6 sm:flex-row sm:items-center sm:px-6">
+                    <div>
+                        <p className="text-[12px] font-bold uppercase tracking-wider text-[#0F766E]">Separate Service · 2–4 Hour Turnaround</p>
+                        <h2 className={`mt-0.5 text-xl font-bold text-[#14213D] ${D}`}>Already counted your plans? Get a Free 2–4 Hour Double-Check.</h2>
+                        <p className="mt-1 max-w-[68ch] text-[14px] text-[#334155]">
+                            Remove your prices first — send only your count sheet and plans. In 2–4 hours, we double-check for missed pages, plan changes, and hidden traps before you send your bid.
+                        </p>
+                    </div>
+                    <Link href="/takeoff/audit" className="inline-flex min-h-[44px] shrink-0 items-center justify-center rounded-lg bg-[#0F766E] px-5 py-2.5 text-[14px] font-bold text-white transition-colors hover:bg-[#14213D]">
+                        Free Double-Check →
+                    </Link>
+                </div>
+            </section>
+
             <section aria-label="Verified commercial subcontractor customers" className="border-b border-[#E2E8F0] bg-white">
                 <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
                     <div className="flex flex-wrap items-baseline justify-between gap-2">
-                        <h2 className={`text-2xl font-bold text-[#14213D] ${D}`}>Verified commercial subcontractor proof</h2>
-                        <span className="text-[13px] font-semibold text-[#0F766E]">Real paid commercial trade deliveries</span>
+                        <h2 className={`text-2xl font-bold text-[#14213D] ${D}`}>Real customers we count for</h2>
+                        <span className="text-[13px] font-semibold text-[#0F766E]">Paid commercial jobs</span>
                     </div>
                     <div className="mt-5 grid gap-5 md:grid-cols-2">
                         <div className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-5">
                             <div className="flex items-center justify-between gap-2">
                                 <h3 className={`text-lg font-bold text-[#14213D] ${D}`}>Empire Plastering Corp</h3>
-                                <span className="rounded-full bg-[#ECFDF5] px-2.5 py-0.5 text-[12px] font-semibold text-[#0F766E]">Drywall &amp; Plastering · Active Retainer</span>
+                                <span className="rounded-full bg-[#ECFDF5] px-2.5 py-0.5 text-[12px] font-semibold text-[#0F766E]">Drywall &amp; Plastering · Monthly Client</span>
                             </div>
                             <p className="mt-2 text-[15px] leading-relaxed text-[#334155]">
-                                Massachusetts drywall and blueboard plastering contractor on a monthly Dooza Takeoff retainer (5+ plan sets delivered, including a 3-project Blueboard takeoff totaling <strong>27,761 Net SF / 609 sheets</strong> plus 14-sheet commercial sets).
+                                Massachusetts drywall and plastering company on our monthly plan. We have counted 5+ jobs for them, including a 3-building job totaling <strong>27,761 sq ft / 609 boards</strong> plus 14-page commercial plans.
                             </p>
-                            <p className="mt-2 text-[13px] font-medium text-[#4B5567]">Deliverables: Color-coded marked-up blueprint PDFs + organized Excel quantity sheets + Spec/RFI flags.</p>
+                            <p className="mt-2 text-[13px] font-medium text-[#4B5567]">Sent: Color-marked blueprint PDFs + Excel count sheets + missing-detail notes.</p>
                         </div>
                         <div className="rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-5">
                             <div className="flex items-center justify-between gap-2">
                                 <h3 className={`text-lg font-bold text-[#14213D] ${D}`}>Apollo Electrotech</h3>
-                                <span className="rounded-full bg-[#ECFDF5] px-2.5 py-0.5 text-[12px] font-semibold text-[#0F766E]">Commercial Electrical · Paid Client</span>
+                                <span className="rounded-full bg-[#ECFDF5] px-2.5 py-0.5 text-[12px] font-semibold text-[#0F766E]">Electrical · Paid Client</span>
                             </div>
                             <p className="mt-2 text-[15px] leading-relaxed text-[#334155]">
-                                Commercial electrical, lighting, and security subcontractor. Delivered a full <strong>34-sheet Camco Factory M</strong> electrical, lighting, and security-split takeoff pack audited to commercial trade standards.
+                                Commercial electrical and lighting contractor. We counted their full <strong>34-page Camco Factory M</strong> job (electrical, lighting, and security) with an 8-tab Excel sheet and color-marked plans.
                             </p>
-                            <p className="mt-2 text-[13px] font-medium text-[#4B5567]">Deliverables: 8-tab Excel quantity workbook + color-coded visual audit markup PDF + Spec/RFI flags.</p>
+                            <p className="mt-2 text-[13px] font-medium text-[#4B5567]">Sent: 8-tab Excel count sheet + color-marked blueprint PDF + missing-detail notes.</p>
                         </div>
                     </div>
                 </div>
@@ -177,16 +193,16 @@ export default function TakeoffPage({ pageKey }) {
                 <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
                     <div className="grid gap-8 sm:grid-cols-3 sm:divide-x sm:divide-[#CBD5E1]">
                         <div className="sm:pr-6">
-                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>1. Send 1 past plan set ($0)</p>
-                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email odysseus@dooza.org one old bid you already priced — no contract, no card.</p>
+                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>1. Send 1 old plan ($0)</p>
+                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email odysseus@dooza.org one old job you already priced. No card, no contract.</p>
                         </div>
                         <div className="sm:px-6">
-                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>2. Trade count + Spec/RFI review</p>
-                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">We build color-coded blueprint markups, an organized Excel quantity sheet, and a 1-page Spec/RFI Flag Sheet catching addenda and scope traps.</p>
+                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>2. We count &amp; check for traps</p>
+                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">We mark up your plans in color, build a clean Excel count sheet, and write a 1-page list of any missing details or plan changes.</p>
                         </div>
                         <div className="sm:pl-6">
-                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>3. Audit in 5–10 min &amp; plug your rates</p>
-                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Stack our numbers against yours in 48 hours. Keep your own labor/material pricing and markups — use us for overflow or monthly capacity.</p>
+                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>3. Check in 5 min &amp; add prices</p>
+                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Compare our numbers to yours in 48 hours. Add your own prices and use us whenever you get busy.</p>
                         </div>
                     </div>
                 </div>
@@ -265,7 +281,7 @@ export default function TakeoffPage({ pageKey }) {
                 ))}
 
                 <section className="mt-14">
-                    <h2 className={`text-2xl font-bold text-[#14213D] ${D}`}>How commercial subs start and expand</h2>
+                    <h2 className={`text-2xl font-bold text-[#14213D] ${D}`}>How it works and what it costs</h2>
                     <div className="mt-4 overflow-hidden rounded-xl border border-[#CBD5E1] bg-white">
                         <table className="w-full text-left text-[16px] tabular-nums"><tbody>
                             {TAKEOFF_PRICE.map(([a, b], i) => <tr key={a} className={i < TAKEOFF_PRICE.length - 1 ? 'border-b border-[#E2E8F0]' : ''}><td className="p-4 text-[#334155]">{a}</td><td className="p-4 font-bold text-[#14213D]">{b}</td></tr>)}
@@ -286,10 +302,10 @@ export default function TakeoffPage({ pageKey }) {
                 </section>
 
                 <section className="mt-14 rounded-xl bg-[#14213D] p-6 text-white sm:p-8">
-                    <h2 className={`text-2xl font-bold text-white sm:text-3xl ${D}`}>Test us on 1 old plan set — zero risk</h2>
-                    <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Send us 1 old plan set you already priced last month — we&apos;ll return the color-coded markup PDF + Excel quantity sheet + 1-page Spec/RFI Flag Sheet in 48 hours free so you can stack our numbers against yours. Zero commitment.</p>
+                    <h2 className={`text-2xl font-bold text-white sm:text-3xl ${D}`}>Test us free on 1 old job</h2>
+                    <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Send us 1 old set of plans you already priced last month. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — free.</p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
-                        <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Start Free Shadow Test (Text)</a>
+                        <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Try Free Test (Text)</a>
                         <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
                     </div>
                     <p className="mt-6 border-t border-white/15 pt-4 text-[14px] text-[#CBD5E1]">Trades: {others.map(([k, o], i) => <span key={k}>{i ? ', ' : ''}<Link href={o.path} className="underline hover:text-white">{o.h1.replace(/\. First Plan Free\./, '')}</Link></span>)}</p>
