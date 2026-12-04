@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Bricolage_Grotesque, Instrument_Sans } from 'next/font/google';
+import TakeoffForm from '../../components/takeoff/TakeoffForm';
 
 const display = Bricolage_Grotesque({ subsets: ['latin'], weight: ['600', '700', '800'], display: 'swap' });
 const body = Instrument_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700'], display: 'swap' });
@@ -7,15 +8,15 @@ const D = display.className;
 
 const URL = 'https://www.dooza.ai';
 const PAGE_URL = `${URL}/free-takeoff-tool`;
-const TOOL_URL = 'https://demo.dooza.ai/takeoff/';
+const TOOL_URL = 'https://takeoff.dooza.ai/';
 
 export const metadata = {
     title: 'Free PDF Takeoff Tool | Alternative to STACK, Togal & Beam AI | Dooza',
-    description: 'Free browser PDF takeoff tool for US contractors. Skip $1,500–$10,000+/yr SaaS like STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff. Measure, count, export to Excel for $0.',
+    description: 'Free browser PDF takeoff tool for US contractors. Skip $1,500–$10,000+/yr SaaS like STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff. Count it yourself for $0 or upload 1 plan for a free done-for-you takeoff.',
     alternates: { canonical: PAGE_URL },
     openGraph: {
         title: 'Free PDF Takeoff Tool | Alternative to STACK, Togal & Beam AI | Dooza',
-        description: 'Open your blueprint PDF in your browser, set the scale, measure lengths and areas, count items, and export to Excel — 100% free.',
+        description: 'Open your blueprint PDF in your browser, set the scale, measure lengths and areas, count items, and export to Excel — 100% free. Or upload 1 plan and let our team count it free in 48h.',
         url: PAGE_URL,
         type: 'website',
     },
@@ -32,17 +33,14 @@ const SAAS_COMPARISON = [
 ];
 
 const FAQ = [
-    ['Is this PDF takeoff tool really free?', 'Yes. Open your blueprint PDF in your browser, set the scale, measure lengths and areas, count items, and export your numbers to Excel for $0. No download and no credit card.'],
+    ['Is this PDF takeoff tool really free?', 'Yes. Open your blueprint PDF at takeoff.dooza.ai, set the scale, measure lengths and areas, count items, and export your numbers to Excel for $0. No download and no credit card.'],
     ['How does Dooza compare to STACK, Togal.AI, Kreo, Beam AI, and Autodesk Takeoff?', 'STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500–$3,000/yr), and Autodesk Takeoff / ProEst (enterprise) lock you into annual software seats. Dooza gives you a $0 browser PDF takeoff tool when you want to count yourself, and a month-to-month done-for-you service (first old job free) as a flexible alternative to Beam AI (~$10k+/yr).'],
     ['What trades can use this free online construction takeoff tool?', 'Electrical, Drywall & Plastering, Roofing, Painting & Flooring, Concrete & Masonry, Plumbing, and General Contractors.'],
-    ['What if I have a huge 100-page plan set and no time to count it myself?', 'Send it to our done-for-you team at dooza.ai/takeoff. We count your blueprints in 24–48 hours and send back color-marked plans, a clean Excel sheet, and a 1-page list of missing details. Your first old job test is free.'],
-    ['Are my blueprint PDFs kept private?', 'Yes. Your plans stay in your browser and are never shared with anyone.'],
+    ['What if I have a huge 100-page plan set and no time to count it myself?', 'Upload your plan right in the form on this page (or at dooza.ai/takeoff). Our commercial takeoff team counts your blueprints in 24–48 hours and sends back color-marked plans, a clean Excel sheet, and a 1-page list of missing details. Your first old job test is free.'],
+    ['Are my blueprint PDFs kept private?', 'Yes. Your plans stay private in your browser when using the free tool, and any plans you upload for our done-for-you service are used only for your takeoff and deleted on request.'],
 ];
 
 export default function FreeTakeoffToolPage() {
-    const smsHref = `sms:+18555946841?&body=${encodeURIComponent('Hi Dooza, I tried the free PDF takeoff tool and want a free done-for-you takeoff on 1 plan.')}`;
-    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent('Free done-for-you takeoff (from free PDF takeoff tool)')}`;
-
     const schema = [
         {
             '@context': 'https://schema.org',
@@ -50,7 +48,7 @@ export default function FreeTakeoffToolPage() {
             name: 'Dooza Free PDF Takeoff Tool',
             applicationCategory: 'BusinessApplication',
             operatingSystem: 'Web Browser',
-            url: PAGE_URL,
+            url: TOOL_URL,
             description: metadata.description,
             offers: { '@type': 'Offer', price: '0', priceCurrency: 'USD' },
             publisher: { '@type': 'Organization', name: 'Dooza', url: URL },
@@ -71,7 +69,8 @@ export default function FreeTakeoffToolPage() {
                     <Link href="/takeoff" className={`text-lg font-bold tracking-tight text-[#14213D] ${D}`}>Dooza Takeoff</Link>
                     <nav aria-label="Free takeoff tool navigation" className="flex items-center gap-4 text-[14px]">
                         <Link href="/takeoff" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Done-For-You Counts</Link>
-                        <Link href="/takeoff/audit" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Free 2–4h Check</Link>
+                        <Link href="/book" className="hidden font-medium text-[#4B5567] hover:text-[#14213D] sm:inline">Book a Call</Link>
+                        <a href="#done-for-you" className="hidden rounded-lg border border-[#14213D] px-3 py-2 font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E] md:inline-flex">Free Done-For-You Plan</a>
                         <a href={TOOL_URL} className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0F766E] px-4 py-2 font-semibold text-white transition-colors hover:bg-[#14213D]">Open Free Tool →</a>
                     </nav>
                 </div>
@@ -87,29 +86,57 @@ export default function FreeTakeoffToolPage() {
                         Free PDF Takeoff Tool in Your Browser. Skip $3,000–$10,000/yr Takeoff SaaS.
                     </h1>
                     <p className="mt-4 max-w-[66ch] text-[18px] leading-relaxed text-[#334155]">
-                        Built for US contractors tired of paying annual seat fees for STACK, Togal.AI, Kreo, Beam AI, or Autodesk Takeoff. Drop in any blueprint PDF, set your scale in 5 seconds, measure walls, roofs, and floors, auto-count symbols, and export to Excel — for <strong>$0</strong>.
+                        Built for US contractors tired of paying annual seat fees for STACK, Togal.AI, Kreo, Beam AI, or Autodesk Takeoff. Count plans yourself for <strong>$0</strong> at <strong>takeoff.dooza.ai</strong> — or upload 1 plan below and let our commercial team do the entire takeoff for you free in 48 hours.
                     </p>
 
                     <div className="mt-7 flex flex-wrap items-center gap-3">
                         <a href={TOOL_URL} data-offer="free-takeoff-tool-launch" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#0F766E] px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-[#14213D]">Launch Free PDF Takeoff Tool →</a>
-                        <Link href="/takeoff" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Or Let Us Count It For You (First Plan Free)</Link>
+                        <a href="#done-for-you" data-offer="free-tool-jump-dfy" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-bold text-white transition-colors hover:bg-[#0F766E]">Upload 1 Plan — We Count It Free (48h)</a>
+                        <Link href="/book" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-5 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Book a 15-Min Call</Link>
                     </div>
                     <p className="mt-2.5 text-[14px] text-[#4B5567]">No signup, no credit card, no annual contract. Works on Mac, Windows, and tablets.</p>
 
                     <dl className="mt-8 grid grid-cols-1 gap-4 border-t border-[#CBD5E1] pt-6 sm:grid-cols-3">
                         <div>
-                            <dt className="text-[13px] font-medium text-[#64748B]">Price</dt>
-                            <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">$0 Forever · No Seat Fees</dd>
+                            <dt className="text-[13px] font-medium text-[#64748B]">DIY Browser Tool</dt>
+                            <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">$0 Forever at takeoff.dooza.ai</dd>
                         </div>
                         <div>
-                            <dt className="text-[13px] font-medium text-[#64748B]">What You Can Measure</dt>
-                            <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Lengths, Areas &amp; Item Counts</dd>
+                            <dt className="text-[13px] font-medium text-[#64748B]">Done-For-You Service</dt>
+                            <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">First Plan Free · 24–48h Delivery</dd>
                         </div>
                         <div>
-                            <dt className="text-[13px] font-medium text-[#64748B]">Export</dt>
+                            <dt className="text-[13px] font-medium text-[#64748B]">Exports</dt>
                             <dd className="mt-0.5 text-[15px] font-bold text-[#14213D]">Color-Marked PDF + Excel/CSV</dd>
                         </div>
                     </dl>
+                </div>
+            </section>
+
+            <section id="done-for-you" className="border-b border-[#E2E8F0] bg-[#ECFDF5]/60">
+                <div className="mx-auto grid max-w-5xl gap-8 px-4 py-12 sm:px-6 lg:grid-cols-12 lg:items-start">
+                    <div className="lg:col-span-6">
+                        <p className="text-[12px] font-bold uppercase tracking-wider text-[#0F766E]">Don&apos;t Want to Click Blueprints Until 10 PM?</p>
+                        <h2 className={`mt-1 text-3xl font-extrabold leading-tight text-[#14213D] ${D}`}>
+                            Hand Us the Plans — Get Your First Done-For-You Takeoff Free
+                        </h2>
+                        <p className="mt-3 text-[16px] leading-relaxed text-[#334155]">
+                            Skip the $10,000+/yr Beam AI contract and skip counting 100-page commercial plan sets yourself. Our commercial takeoff team — trusted by <strong>Empire Plastering Corp</strong> and <strong>Apollo Electrotech</strong> — returns your finished count in 24–48 hours.
+                        </p>
+                        <ul className="mt-4 space-y-2.5 text-[15px] text-[#14213D]">
+                            <li><strong>1. Color-marked blueprint PDFs</strong> — check every count in 5 minutes.</li>
+                            <li><strong>2. Clean Excel count sheet</strong> — ready for your own labor &amp; material prices.</li>
+                            <li><strong>3. 1-page Missing-Detail &amp; RFI List</strong> — plan changes flagged before you bid.</li>
+                            <li><strong>4. No annual contract</strong> — test us free on 1 old job, then pay per job or month-to-month.</li>
+                        </ul>
+                        <div className="mt-6 flex flex-wrap items-center gap-3">
+                            <Link href="/takeoff" className="inline-flex min-h-[44px] items-center rounded-lg border border-[#14213D] bg-white px-4 py-2 text-[14px] font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">See Done-For-You Pricing &amp; Samples →</Link>
+                            <Link href="/book" className="inline-flex min-h-[44px] items-center px-3 py-2 text-[14px] font-semibold text-[#0F766E] underline hover:text-[#14213D]">Or Book a 15-Min Walkthrough →</Link>
+                        </div>
+                    </div>
+                    <div className="lg:col-span-6">
+                        <TakeoffForm trade="electrical" />
+                    </div>
                 </div>
             </section>
 
@@ -166,19 +193,6 @@ export default function FreeTakeoffToolPage() {
                     <p className="mt-2 text-[12px] text-[#64748B]">
                         Competitor figures reflect typical US contractor annual pricing ranges; check each vendor for current seat quotes.
                     </p>
-                </section>
-
-                <section className="mt-12 rounded-2xl border-2 border-[#0F766E] bg-[#ECFDF5] p-6 sm:p-8">
-                    <p className="text-[12px] font-bold uppercase tracking-wider text-[#0F766E]">Want Done-For-You Without a $10,000+/yr Beam AI Contract?</p>
-                    <h2 className={`mt-1 text-2xl font-bold text-[#14213D] sm:text-3xl ${D}`}>Hand Us the Plans — Get Your First Done-For-You Takeoff Free</h2>
-                    <p className="mt-2 max-w-[64ch] text-[16px] leading-relaxed text-[#334155]">
-                        When 4 bids are due the same week, don&apos;t stay up until 10 PM clicking blueprints. Our commercial takeoff team (trusted by <strong>Empire Plastering Corp</strong> and <strong>Apollo Electrotech</strong>) returns color-marked plans, a clean Excel sheet, and a 1-page list of missing details in 24–48 hours — pay per job or month-to-month, with no annual lock-in.
-                    </p>
-                    <div className="mt-5 flex flex-wrap items-center gap-3">
-                        <a href={smsHref} data-offer="free-tool-dfy-sms" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-bold text-white hover:bg-[#0F766E]">Try Done-For-You Free (Text)</a>
-                        <a href={mailHref} data-offer="free-tool-dfy-email" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] hover:border-[#0F766E] hover:text-[#0F766E]">Email 1 Plan Free</a>
-                        <Link href="/takeoff/audit" className="inline-flex min-h-[48px] items-center px-3 py-3 text-[15px] font-semibold text-[#0F766E] underline hover:text-[#14213D]">Or get a Free 2–4h Double-Check →</Link>
-                    </div>
                 </section>
 
                 <section className="mt-12 max-w-[72ch]">
