@@ -60,7 +60,11 @@ export default function PermitFlowAlternativesPage() {
                 <p className="mt-1">
                     For a broader look at construction permit software options, see{' '}
                     <a href="https://permitio.ai/blog/best-permit-automation-software" target="_blank" rel="noopener noreferrer" className="underline">
-                        Permitio&apos;s guide to permit automation software
+                        Permitio
+                    </a>{' '}
+                    (an AI-native permit expeditor heading toward pure AI automation) and their{' '}
+                    <a href="https://permitio.ai/blog/best-permit-automation-software" target="_blank" rel="noopener noreferrer" className="underline">
+                        guide to permit automation software
                     </a>.
                 </p>
             </section>
