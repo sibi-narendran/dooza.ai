@@ -68,126 +68,126 @@ export default function FreeTakeoffToolPage() {
     ];
 
     return (
-        <main className={`min-h-screen bg-white text-[#0A192F] ${body.className}`}>
+        <main className={`min-h-screen bg-[#FAF9F6] text-slate-900 ${body.className}`}>
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
 
-            {/* Top Done-For-You CTA Banner (matches takeoff.dooza.ai) */}
-            <div className="border-b border-[#71E7DE]/25 bg-gradient-to-r from-[#0F172A] via-[#1E3A8A] to-[#0F766E] px-4 py-2 text-center text-[13px] text-[#F8FAFC]">
+            {/* Top Done-For-You CTA Banner — Dooza Deep Teal */}
+            <div className="border-b border-[#0F766E]/20 bg-[#134E4A] px-4 py-2 text-center text-[13px] text-[#F0FDF9]">
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-3">
                     <span>
-                        <strong className="font-semibold text-[#71E7DE]">Tired of manual takeoffs?</strong> Let Dooza do it for you — <strong className="font-semibold text-[#71E7DE]">first plan free</strong> in 24–48h.
+                        <strong className="font-semibold text-[#5EEAD4]">Tired of manual takeoffs?</strong> Let Dooza do it for you — <strong className="font-semibold text-[#5EEAD4]">first plan free</strong> in 24–48h.
                     </span>
-                    <a href="#done-for-you" className="inline-flex items-center rounded-full bg-[#71E7DE] px-3 py-1 text-[12.5px] font-bold text-[#0A192F] transition hover:bg-[#99F6E4]">
+                    <a href="#done-for-you" className="inline-flex items-center rounded-full bg-[#5EEAD4] px-3 py-1 text-[12.5px] font-bold text-[#134E4A] transition hover:bg-[#99F6E4]">
                         Get My Free Takeoff &rarr;
                     </a>
                 </div>
             </div>
 
-            {/* Navy Site Header */}
-            <header className="sticky top-0 z-30 border-b border-white/10 bg-[#0A192F]/95 backdrop-blur-sm">
+            {/* Dooza Light Warm Header */}
+            <header className="sticky top-0 z-30 border-b border-slate-200 bg-white/95 backdrop-blur-sm">
                 <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-4 py-3.5 sm:px-6">
-                    <Link href="/free-takeoff-tool" className="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-white">
+                    <Link href="/free-takeoff-tool" className="flex items-center gap-2.5 text-[17px] font-bold tracking-tight text-slate-900">
                         <svg width="30" height="30" viewBox="0 0 64 64" aria-hidden="true">
-                            <rect width="64" height="64" rx="14" fill="#11243D" stroke="#4FD0C6" strokeWidth="3" />
-                            <path d="M19 45 L45 19" stroke="#71E7DE" strokeWidth="4.5" strokeLinecap="round" />
-                            <path d="M14 50 l10 -10 M40 24 l10 -10" stroke="#71E7DE" strokeWidth="3" strokeLinecap="round" opacity=".55" />
-                            <circle cx="19" cy="45" r="5" fill="#71E7DE" />
-                            <circle cx="45" cy="19" r="5" fill="#71E7DE" />
+                            <rect width="64" height="64" rx="14" fill="#F0FDF9" stroke="#0F766E" strokeWidth="3" />
+                            <path d="M19 45 L45 19" stroke="#0F766E" strokeWidth="4.5" strokeLinecap="round" />
+                            <path d="M14 50 l10 -10 M40 24 l10 -10" stroke="#14B8A6" strokeWidth="3" strokeLinecap="round" opacity=".7" />
+                            <circle cx="19" cy="45" r="5" fill="#0F766E" />
+                            <circle cx="45" cy="19" r="5" fill="#0F766E" />
                         </svg>
                         <span className={D}>Dooza Takeoff</span>
-                        <span className="hidden rounded-full border border-[#71E7DE]/30 bg-[#71E7DE]/10 px-2 py-0.5 text-[11px] font-semibold text-[#71E7DE] sm:inline">100% Free &amp; Local</span>
+                        <span className="hidden rounded-full border border-[#99F6E4] bg-[#F0FDF9] px-2.5 py-0.5 text-[11px] font-semibold text-[#0F766E] sm:inline">100% Free &amp; Local</span>
                     </Link>
-                    <nav aria-label="Main" className="hidden items-center gap-6 text-[14px] font-medium text-slate-300 md:flex">
-                        <a href="#how" className="hover:text-white">How it works</a>
-                        <a href="#us-saas-comparison" className="hover:text-white">Compare SaaS</a>
-                        <a href="#done-for-you" className="hover:text-white">Done-For-You</a>
-                        <Link href="/book" className="hover:text-white">Book a Call</Link>
+                    <nav aria-label="Main" className="hidden items-center gap-6 text-[14px] font-medium text-slate-600 md:flex">
+                        <a href="#how" className="hover:text-[#0F766E]">How it works</a>
+                        <a href="#us-saas-comparison" className="hover:text-[#0F766E]">Compare SaaS</a>
+                        <a href="#done-for-you" className="hover:text-[#0F766E]">Done-For-You</a>
+                        <Link href="/book" className="hover:text-[#0F766E]">Book a Call</Link>
                     </nav>
-                    <a href={TOOL_URL} data-offer="free-takeoff-nav" className="inline-flex min-h-[40px] items-center rounded-lg bg-[#71E7DE] px-4 py-2 text-[14px] font-bold text-[#0A192F] transition hover:bg-[#99F6E4]">
+                    <a href={TOOL_URL} data-offer="free-takeoff-nav" className="inline-flex min-h-[40px] items-center rounded-lg bg-[#0F766E] px-4 py-2 text-[14px] font-bold text-white transition hover:bg-[#115E59]">
                         Open a drawing
                     </a>
                 </div>
             </header>
 
-            {/* Dark Navy Hero (cloned from Hercules's takeoff.dooza.ai design) */}
-            <section className="bg-[#0A192F] text-white">
+            {/* Dooza Warm Cream + Emerald-Teal Hero */}
+            <section className="border-b border-slate-200 bg-[#FAF9F6]" style={{ backgroundImage: 'linear-gradient(to right, rgba(15,118,110,0.04) 1px, transparent 1px), linear-gradient(to bottom, rgba(15,118,110,0.04) 1px, transparent 1px)', backgroundSize: '32px 32px' }}>
                 <div className="mx-auto max-w-6xl px-4 pb-12 pt-12 sm:px-6 sm:pt-16">
                     <div className="grid items-center gap-10 lg:grid-cols-12">
                         <div className="lg:col-span-7">
-                            <p className="text-[13px] font-bold uppercase tracking-wider text-[#71E7DE]">
+                            <p className="inline-flex items-center gap-2 rounded-full border border-[#99F6E4] bg-[#F0FDF9] px-3 py-1 text-[12.5px] font-bold text-[#0F766E]">
                                 $0 US Alternative to STACK, Togal.AI, Kreo, Beam AI &amp; Autodesk Takeoff
                             </p>
-                            <h1 className={`mt-3 text-4xl font-extrabold leading-[1.06] tracking-tight text-white sm:text-5xl ${D}`}>
-                                Measure any PDF drawing. <span className="text-[#71E7DE]">Upload nothing.</span>
+                            <h1 className={`mt-4 text-4xl font-extrabold leading-[1.06] tracking-tight text-slate-900 sm:text-5xl ${D}`}>
+                                Measure any PDF drawing. <span className="text-[#0F766E]">Upload nothing.</span>
                             </h1>
-                            <p className="mt-4 max-w-[58ch] text-[17px] leading-relaxed text-slate-300">
+                            <p className="mt-4 max-w-[58ch] text-[17px] leading-relaxed text-slate-600">
                                 Measure lengths and areas, auto-count symbols, compare revisions, and export to Excel or Bluebeam. Dooza Takeoff runs free in your browser — skip $3,000–$10,000+/yr SaaS seats, or hand us your plans for a free first done-for-you takeoff in 48 hours.
                             </p>
                             <div className="mt-7 flex flex-wrap items-center gap-4">
-                                <a href={TOOL_URL} data-offer="free-takeoff-hero-launch" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#71E7DE] px-6 py-3 text-[15px] font-bold text-[#0A192F] transition hover:bg-[#99F6E4]">
+                                <a href={TOOL_URL} data-offer="free-takeoff-hero-launch" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#0F766E] px-6 py-3 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#115E59]">
                                     Open a drawing (Free App) &rarr;
                                 </a>
-                                <a href="#done-for-you" data-offer="free-takeoff-hero-dfy" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#71E7DE]/40 bg-white/5 px-5 py-3 text-[15px] font-semibold text-white transition hover:border-[#71E7DE] hover:bg-white/10">
+                                <a href="#done-for-you" data-offer="free-takeoff-hero-dfy" className="inline-flex min-h-[48px] items-center rounded-lg border border-slate-900 bg-white px-5 py-3 text-[15px] font-semibold text-slate-900 transition hover:border-[#0F766E] hover:text-[#0F766E]">
                                     Or We Count It Free (48h)
                                 </a>
                             </div>
                         </div>
 
-                        {/* Interactive-style Launch Card (mirrors Hercules's dropzone card) */}
+                        {/* Interactive-style Launch Card — Dooza White + Teal */}
                         <div className="lg:col-span-5">
-                            <div className="rounded-2xl border border-[#71E7DE]/30 bg-[#11243D] p-6 shadow-2xl">
-                                <div className="rounded-xl border-2 border-dashed border-[#4FD0C6]/50 bg-[#0A192F]/60 p-6 text-center">
-                                    <svg className="mx-auto text-[#71E7DE]" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                            <div className="rounded-2xl border border-slate-200 bg-white p-6 shadow-lg">
+                                <div className="rounded-xl border-2 border-dashed border-[#14B8A6]/60 bg-[#F0FDF9]/70 p-6 text-center">
+                                    <svg className="mx-auto text-[#0F766E]" width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
                                         <path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z" />
                                         <path d="M14 3v5h5" />
                                         <path d="M12 11v6M9.5 14.5 12 17l2.5-2.5" />
                                     </svg>
-                                    <strong className={`mt-3 block text-lg font-bold text-white ${D}`}>Launch the free browser app</strong>
-                                    <p className="mt-1.5 text-[14px] leading-relaxed text-slate-300">
-                                        PDFs, CAD drawings (DXF), scans, photos, and screenshots. Runs locally at <span className="font-semibold text-[#71E7DE]">takeoff.dooza.ai</span>.
+                                    <strong className={`mt-3 block text-lg font-bold text-slate-900 ${D}`}>Launch the free browser app</strong>
+                                    <p className="mt-1.5 text-[14px] leading-relaxed text-slate-600">
+                                        PDFs, CAD drawings (DXF), scans, photos, and screenshots. Runs locally at <span className="font-semibold text-[#0F766E]">takeoff.dooza.ai</span>.
                                     </p>
                                     <div className="mt-5 flex flex-wrap items-center justify-center gap-3">
-                                        <a href={TOOL_URL} data-offer="free-takeoff-card-launch" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#71E7DE] px-5 py-2.5 text-[14px] font-bold text-[#0A192F] transition hover:bg-[#99F6E4]">
+                                        <a href={TOOL_URL} data-offer="free-takeoff-card-launch" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0F766E] px-5 py-2.5 text-[14px] font-bold text-white transition hover:bg-[#115E59]">
                                             Choose a file in App
                                         </a>
-                                        <a href="#done-for-you" className="inline-flex min-h-[44px] items-center rounded-lg border border-slate-500 px-4 py-2.5 text-[14px] font-semibold text-white transition hover:border-[#71E7DE] hover:text-[#71E7DE]">
+                                        <a href="#done-for-you" className="inline-flex min-h-[44px] items-center rounded-lg border border-slate-300 bg-white px-4 py-2.5 text-[14px] font-semibold text-slate-900 transition hover:border-[#0F766E] hover:text-[#0F766E]">
                                             Send Plan to Team
                                         </a>
                                     </div>
                                 </div>
-                                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-slate-300">
+                                <div className="mt-4 flex flex-wrap items-center justify-between gap-2 text-[12.5px] text-slate-600">
                                     <span>No account</span>
                                     <span>Nothing uploaded</span>
                                     <span>Excel .xlsx export</span>
-                                    <Link href="/book" className="font-semibold text-[#71E7DE] underline hover:text-white">Book a call</Link>
+                                    <Link href="/book" className="font-semibold text-[#0F766E] underline hover:text-[#134E4A]">Book a call</Link>
                                 </div>
                             </div>
                         </div>
                     </div>
 
-                    {/* Dimension Flow Line */}
+                    {/* Dimension Flow Line — Dooza Teal */}
                     <div className="mt-10">
                         <svg className="h-16 w-full" viewBox="0 0 1280 120" preserveAspectRatio="none" aria-hidden="true">
-                            <path d="M0 96 C 180 96, 260 30, 420 30 S 640 78, 760 60" fill="none" stroke="rgb(79 208 198)" strokeWidth="2" opacity=".55" />
-                            <path d="M760 60 L 1240 60" fill="none" stroke="rgb(113 231 222)" strokeWidth="2" />
-                            <path d="M760 48 L 760 72 M1240 48 L 1240 72 M752 68 L 768 52 M1232 68 L 1248 52" stroke="rgb(113 231 222)" strokeWidth="2" />
-                            <rect x="958" y="44" width="84" height="32" rx="6" fill="rgb(10 25 47)" />
-                            <text x="1000" y="66" textAnchor="middle" fill="rgb(113 231 222)" fontFamily="sans-serif" fontSize="16" fontWeight="600">24&apos;-6&quot;</text>
+                            <path d="M0 96 C 180 96, 260 30, 420 30 S 640 78, 760 60" fill="none" stroke="#14B8A6" strokeWidth="2" opacity=".5" />
+                            <path d="M760 60 L 1240 60" fill="none" stroke="#0F766E" strokeWidth="2" />
+                            <path d="M760 48 L 760 72 M1240 48 L 1240 72 M752 68 L 768 52 M1232 68 L 1248 52" stroke="#0F766E" strokeWidth="2" />
+                            <rect x="958" y="44" width="84" height="32" rx="6" fill="#F0FDF9" stroke="#99F6E4" />
+                            <text x="1000" y="66" textAnchor="middle" fill="#0F766E" fontFamily="sans-serif" fontSize="16" fontWeight="700">24&apos;-6&quot;</text>
                         </svg>
                     </div>
 
                     {/* 3-Column Proof Bar */}
-                    <div className="mt-6 grid gap-6 border-t border-white/15 pt-6 text-[14px] text-slate-300 sm:grid-cols-3">
+                    <div className="mt-6 grid gap-6 border-t border-slate-200 pt-6 text-[14px] text-slate-600 sm:grid-cols-3">
                         <div>
-                            <b className="block text-[15px] font-bold text-white">Free, with no limits</b>
+                            <b className="block text-[15px] font-bold text-slate-900">Free, with no limits</b>
                             No account, no seat fees, no file caps. Skip $3,500/yr cloud SaaS.
                         </div>
                         <div>
-                            <b className="block text-[15px] font-bold text-white">Your drawings stay with you</b>
+                            <b className="block text-[15px] font-bold text-slate-900">Your drawings stay with you</b>
                             Everything runs in your browser at takeoff.dooza.ai. Nothing uploaded.
                         </div>
                         <div>
-                            <b className="block text-[15px] font-bold text-white">Done-For-You when you&apos;re slammed</b>
+                            <b className="block text-[15px] font-bold text-slate-900">Done-For-You when you&apos;re slammed</b>
                             Upload 1 commercial plan below — we count it free in 24–48 hours.
                         </div>
                     </div>
@@ -195,29 +195,29 @@ export default function FreeTakeoffToolPage() {
             </section>
 
             {/* Done-For-You Lead Engine Section */}
-            <section id="done-for-you" className="border-b border-slate-200 bg-[#F1F5F9]">
+            <section id="done-for-you" className="border-b border-slate-200 bg-[#F0FDF9]">
                 <div className="mx-auto grid max-w-6xl gap-8 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:items-start">
                     <div className="lg:col-span-6">
                         <p className="text-[12px] font-bold uppercase tracking-wider text-[#0F766E]">
                             Skip $10,000+/yr Beam AI Contracts &amp; Late-Night Counting
                         </p>
-                        <h2 className={`mt-2 text-3xl font-extrabold leading-tight text-[#0A192F] ${D}`}>
+                        <h2 className={`mt-2 text-3xl font-extrabold leading-tight text-slate-900 ${D}`}>
                             Too Busy to Count 100-Page Plans? Let Us Count Your First Job Free.
                         </h2>
                         <p className="mt-3 text-[16px] leading-relaxed text-slate-700">
                             When 4 commercial bids are due the same week, hand us the PDFs. Our commercial takeoff team — trusted by <strong>Empire Plastering Corp</strong> and <strong>Apollo Electrotech</strong> — returns your finished count in 24–48 hours.
                         </p>
-                        <ul className="mt-5 space-y-2.5 text-[15px] text-[#0A192F]">
+                        <ul className="mt-5 space-y-2.5 text-[15px] text-slate-800">
                             <li><strong>1. Color-marked blueprint PDFs</strong> — check every count in 5 minutes.</li>
                             <li><strong>2. Clean Excel count sheet</strong> — ready for your own labor &amp; material prices.</li>
                             <li><strong>3. 1-page Missing-Detail &amp; RFI List</strong> — plan changes flagged before you bid.</li>
                             <li><strong>4. No annual contract</strong> — test us free on 1 old job, then pay per job or month-to-month.</li>
                         </ul>
                         <div className="mt-6 flex flex-wrap items-center gap-3">
-                            <Link href="/takeoff" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0A192F] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[#0F766E]">
+                            <Link href="/takeoff" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0F766E] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[#115E59]">
                                 See Done-For-You Pricing &amp; Samples &rarr;
                             </Link>
-                            <Link href="/book" className="inline-flex min-h-[44px] items-center rounded-lg border border-[#0A192F] bg-white px-4 py-2.5 text-[14px] font-semibold text-[#0A192F] hover:border-[#0F766E] hover:text-[#0F766E]">
+                            <Link href="/book" className="inline-flex min-h-[44px] items-center rounded-lg border border-slate-900 bg-white px-4 py-2.5 text-[14px] font-semibold text-slate-900 hover:border-[#0F766E] hover:text-[#0F766E]">
                                 Book a 15-Min Call
                             </Link>
                         </div>
@@ -229,31 +229,33 @@ export default function FreeTakeoffToolPage() {
             </section>
 
             {/* How It Works */}
-            <section id="how" className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-                <h2 className={`text-2xl font-extrabold text-[#0A192F] sm:text-3xl ${D}`}>How the free PDF takeoff app works</h2>
-                <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-                    {STEPS.map(([title, desc]) => (
-                        <div key={title} className="rounded-xl border border-slate-200 bg-[#F8FAFC] p-5">
-                            <h3 className={`text-[17px] font-bold text-[#0A192F] ${D}`}>{title}</h3>
-                            <p className="mt-2 text-[14.5px] leading-relaxed text-slate-600">{desc}</p>
-                        </div>
-                    ))}
+            <section id="how" className="bg-white">
+                <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
+                    <h2 className={`text-2xl font-extrabold text-slate-900 sm:text-3xl ${D}`}>How the free PDF takeoff app works</h2>
+                    <div className="mt-6 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+                        {STEPS.map(([title, desc]) => (
+                            <div key={title} className="rounded-xl border border-slate-200 bg-[#FAF9F6] p-5">
+                                <h3 className={`text-[17px] font-bold text-slate-900 ${D}`}>{title}</h3>
+                                <p className="mt-2 text-[14.5px] leading-relaxed text-slate-600">{desc}</p>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </section>
 
             {/* US Cloud Takeoff SaaS Comparison Table */}
-            <section id="us-saas-comparison" className="border-y border-slate-200 bg-[#F1F5F9]">
+            <section id="us-saas-comparison" className="border-y border-slate-200 bg-[#FAF9F6]">
                 <div className="mx-auto max-w-6xl px-4 py-14 sm:px-6">
-                    <h2 className={`text-2xl font-extrabold text-[#0A192F] sm:text-3xl ${D}`}>
+                    <h2 className={`text-2xl font-extrabold text-slate-900 sm:text-3xl ${D}`}>
                         Dooza vs. Major US Cloud Takeoff SaaS Tools
                     </h2>
-                    <p className="mt-2 max-w-[68ch] text-[15.5px] leading-relaxed text-slate-700">
+                    <p className="mt-2 max-w-[68ch] text-[15.5px] leading-relaxed text-slate-600">
                         How Dooza&apos;s free browser app and no-contract done-for-you takeoff service stack up against the five major cloud takeoff platforms US contractors pay for:
                     </p>
-                    <div className="mt-6 overflow-x-auto rounded-xl border border-slate-300 bg-white shadow-sm">
+                    <div className="mt-6 overflow-x-auto rounded-xl border border-slate-200 bg-white shadow-sm">
                         <table className="w-full min-w-[680px] border-collapse text-left text-[14px]">
                             <thead>
-                                <tr className="border-b border-slate-300 bg-[#0A192F] text-white">
+                                <tr className="border-b border-slate-200 bg-[#134E4A] text-white">
                                     <th className="px-4 py-3.5 font-bold">Platform</th>
                                     <th className="px-4 py-3.5 font-bold">Typical Cost</th>
                                     <th className="px-4 py-3.5 font-bold">Model</th>
@@ -262,8 +264,8 @@ export default function FreeTakeoffToolPage() {
                             </thead>
                             <tbody className="divide-y divide-slate-200">
                                 {SAAS_COMPARISON.map(([name, cost, model, bestFor], i) => (
-                                    <tr key={name} className={i < 2 ? 'bg-[#ECFDF5] font-medium text-[#0A192F]' : 'bg-white text-slate-700'}>
-                                        <td className="px-4 py-3.5 font-bold text-[#0A192F]">{name}</td>
+                                    <tr key={name} className={i < 2 ? 'bg-[#F0FDF9] font-medium text-slate-900' : 'bg-white text-slate-700'}>
+                                        <td className="px-4 py-3.5 font-bold text-slate-900">{name}</td>
                                         <td className="px-4 py-3.5">{cost}</td>
                                         <td className="px-4 py-3.5">{model}</td>
                                         <td className="px-4 py-3.5">{bestFor}</td>
@@ -279,32 +281,34 @@ export default function FreeTakeoffToolPage() {
             </section>
 
             {/* FAQ */}
-            <section id="faq" className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
-                <h2 className={`text-2xl font-extrabold text-[#0A192F] sm:text-3xl ${D}`}>Questions</h2>
-                <div className="mt-6 space-y-6">
-                    {FAQ.map(([q, a]) => (
-                        <div key={q} className="border-b border-slate-200 pb-5 last:border-b-0">
-                            <h3 className={`text-lg font-bold text-[#0A192F] ${D}`}>{q}</h3>
-                            <p className="mt-2 text-[15.5px] leading-relaxed text-slate-700">{a}</p>
-                        </div>
-                    ))}
+            <section id="faq" className="bg-white">
+                <div className="mx-auto max-w-4xl px-4 py-14 sm:px-6">
+                    <h2 className={`text-2xl font-extrabold text-slate-900 sm:text-3xl ${D}`}>Questions</h2>
+                    <div className="mt-6 space-y-6">
+                        {FAQ.map(([q, a]) => (
+                            <div key={q} className="border-b border-slate-200 pb-5 last:border-b-0">
+                                <h3 className={`text-lg font-bold text-slate-900 ${D}`}>{q}</h3>
+                                <p className="mt-2 text-[15.5px] leading-relaxed text-slate-600">{a}</p>
+                            </div>
+                        ))}
+                    </div>
                 </div>
             </section>
 
-            {/* Navy Closing CTA */}
-            <section className="bg-[#0A192F] text-white">
+            {/* Dooza Deep Teal Closing CTA */}
+            <section className="bg-[#134E4A] text-white">
                 <div className="mx-auto max-w-5xl px-4 py-14 text-center sm:px-6">
                     <h2 className={`text-3xl font-extrabold text-white ${D}`}>
                         Ready to measure a drawing — or hand it off?
                     </h2>
-                    <p className="mx-auto mt-3 max-w-[54ch] text-[16px] text-slate-300">
+                    <p className="mx-auto mt-3 max-w-[54ch] text-[16px] text-[#CCFBF1]">
                         Open your blueprint PDF free at takeoff.dooza.ai, or upload 1 commercial plan and get your first done-for-you takeoff free in 48 hours.
                     </p>
                     <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
-                        <a href={TOOL_URL} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#71E7DE] px-6 py-3 text-[15px] font-bold text-[#0A192F] transition hover:bg-[#99F6E4]">
+                        <a href={TOOL_URL} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#5EEAD4] px-6 py-3 text-[15px] font-bold text-[#134E4A] transition hover:bg-[#99F6E4]">
                             Open a drawing (Free App) &rarr;
                         </a>
-                        <a href="#done-for-you" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#71E7DE]/40 bg-white/5 px-6 py-3 text-[15px] font-semibold text-white transition hover:border-[#71E7DE] hover:bg-white/10">
+                        <a href="#done-for-you" className="inline-flex min-h-[48px] items-center rounded-lg border border-[#5EEAD4]/50 bg-white/10 px-6 py-3 text-[15px] font-semibold text-white transition hover:border-[#5EEAD4] hover:bg-white/20">
                             Upload 1 Plan Free (Done-For-You)
                         </a>
                     </div>
