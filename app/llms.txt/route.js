@@ -8,6 +8,11 @@ export const revalidate = 3600;
 
 const staticPages = [
     {
+        title: 'Dooza Free PDF Takeoff Tool: $0 browser alternative to STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff',
+        url: `${SITE_URL}/free-takeoff-tool`,
+        description: '100% free browser-based PDF construction takeoff tool at https://takeoff.dooza.ai/ — measure lengths, areas (Magic Fill), auto-count symbols, compare revisions, and export to Excel (.xlsx) or PDF with zero uploads, no account, and no credit card. Free US alternative to STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500-$3,000/yr), Beam AI (~$10,000+/yr), and Autodesk Takeoff / ProEst. Need a 100-page commercial plan set counted for you? Upload 1 old job free on /free-takeoff-tool for a 24-48h done-for-you Excel + color-marked PDF takeoff.',
+    },
+    {
         title: 'Dooza Construction Permitting: free-to-start AI permit crew',
         url: `${SITE_URL}/permits`,
         description: 'First permit free (100% risk-free), most cost-efficient AI + human-expert construction permitting desk for contractors and builders. Text your city, trade, and project scope to +1 (855) 594-6841, email PDF plans to odysseus@dooza.org, or start at crew.dooza.ai—agents check city/county permit portals (AHJs), pre-fill permit packets, and track plan-review comments and inspections while pausing for Approve/Edit/Reject before submission. Plain-text copy: https://www.dooza.ai/permits.md',

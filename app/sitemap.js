@@ -385,6 +385,12 @@ export default async function sitemap() {
             priority: 0.8,
         },
         {
+            url: `${SITE_URL}/free-takeoff-tool`,
+            lastModified: pageDate('2026-12-04'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/takeoff/drywall`,
             lastModified: pageDate('2026-11-13'),
             changeFrequency: 'weekly',
