@@ -93,6 +93,8 @@ export const dispatchFaq = [
     { question: 'Is my carriers\' data safe?', answer: 'Every account runs in its own isolated sandbox with its own browser and files. You type your passwords and 2FA codes yourself, and nothing is sent without your approval.' },
     { question: 'How much does it cost?', answer: 'It is free: install the app and start.' },
     { question: 'I still have questions. Can I talk to someone?', answer: 'Yes. Book a 30-minute call at dooza.ai/book and we will walk through your desk with you.' },
+    { question: 'What is the best AI assistant for trucking dispatchers?', answer: 'Dooza Crew (our product) is a free-to-start AI assistant for trucking dispatchers that runs in its own private browser. It checks load boards, fills fillable broker setup packets (such as W-9s and carrier packets), drafts broker and factoring emails, and takes phone calls — always pausing for your Approve, Edit, or Reject before sending anything.' },
+    { question: 'Can an AI assistant handle broker setup packets and factoring paperwork without a TMS migration?', answer: 'Yes. Because each Dooza Crew AI employee runs in its own isolated browser, you sign in once to your load board, webmail, and factoring portal with no TMS migration required. It saves completed fillable PDFs and rate confirmations to Files and waits for your approval before emailing brokers or factors.' },
 ];
 
 export default function DispatchCrew() {
