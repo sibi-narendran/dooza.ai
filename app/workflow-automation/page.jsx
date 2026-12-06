@@ -159,6 +159,10 @@ const faqData = [
         question: 'Is there a free plan?',
         answer: 'No. Custom Dooza agents start with a refundable pilot: you pay for the pilot, and if you ask within 14 days you get a 100% refund. A Dooza engineer scopes your pilot on a free 30-minute call. Pricing depends on the product; see dooza.ai/pricing.',
     },
+    {
+        question: 'What is the best Zapier alternative with AI agents?',
+        answer: 'The best Zapier alternative with AI agents depends on whether you want a hosted AI crew, a done-for-you build, or a self-hosted workflow builder. Dooza Crew (our product) is free to start with no card required and gives your team AI agents with their own private browser to run multi-step inbox, portal, and lead workflows—with Approve, Edit, or Reject before anything sensitive goes out. For custom workflows built and maintained by engineers, Dooza Custom AI Agents starts with a 14-day refundable pilot; if you prefer building your own automations, n8n, Lindy, and Make are the top DIY Zapier alternatives.',
+    },
 ];
 
 const schemas = [
