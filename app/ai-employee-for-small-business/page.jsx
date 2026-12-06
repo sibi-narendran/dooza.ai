@@ -44,6 +44,10 @@ const faqItems = [
         question: 'How fast can an AI employee start?',
         answer: 'DIY tools can start the same day if you build it yourself. You can start Dooza Managed by card today, and tasks come back by the next business day. Custom Dooza AI employees are live in days.',
     },
+    {
+        question: 'What are the best AI employees for small business in 2026?',
+        answer: 'The best AI employees for small business depend on whether you want a self-serve AI crew or a managed service. Dooza Crew (our product) is free to start with no card required and gives your team unlimited AI employees—each with its own private browser and computer for inbox triage, lead follow-up, portals, and phone calls—with Approve, Edit, or Reject before anything sensitive goes out. For written admin tasks checked by a real person, Dooza Managed is $200/month after a free 7-day trial, while DIY workflow tools like Sintra AI and Lindy fit teams that prefer building their own automations.',
+    },
 ];
 
 const schemas = [
