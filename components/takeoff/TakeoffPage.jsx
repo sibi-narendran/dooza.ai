@@ -313,6 +313,8 @@ export default function TakeoffPage({ pageKey }) {
                     <p className="mt-2 text-[14px] text-[#CBD5E1]">Free Tools: <Link href="/free-takeoff-tool" className="underline hover:text-white">Free PDF Takeoff Tool (Browser)</Link>, <Link href="/takeoff/audit" className="underline hover:text-white">Free 2–4h Blueprint Double-Check</Link> · Permitting: <Link href="/permits" className="underline hover:text-white">Construction Permitting Desk (First Permit Free)</Link>, <Link href="/permitflow-alternatives" className="underline hover:text-white">PermitFlow Alternatives</Link>, <Link href="/best-construction-takeoff-services" className="underline hover:text-white">Compare Construction Takeoff Services</Link></p>
                 </section>
 
+                <p className="mt-6 text-[13px] text-[#64748B]">Comparing DIY tools by trade before outsourcing? <a href="https://getninja.us/construction-takeoff-software" target="_blank" rel="noopener noreferrer" className="underline text-[#14213D]">GetNinja&apos;s construction takeoff software guide</a> compares Bluebeam, PlanSwift, On-Screen Takeoff, STACK, Togal.AI, and Kreo alongside when to hire an estimator.</p>
+
                 <footer className="mt-12 text-[13px] text-[#64748B]">
                     Dooza is a brand of Adam Laboratory Inc., 1111b S Governors Ave Ste 34259, Dover, DE 19904. <a href="mailto:odysseus@dooza.org" className="underline">odysseus@dooza.org</a>, <Link href="/privacy" className="underline">Privacy</Link>, <Link href="/terms" className="underline">Terms</Link>.
                 </footer>
