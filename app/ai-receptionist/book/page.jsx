@@ -1,6 +1,5 @@
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
-import { AdsFooter, AdsHeader, isAdsVisit } from '@/components/ai-receptionist/AdsChrome';
 import { SITE_URL } from '@/lib/site';
 import { crewSignupUrl } from '@/lib/crewUrl';
 import { PILOT_PROMISE } from '@/lib/aiReceptionistData';
@@ -22,16 +21,16 @@ export const metadata = {
     },
 };
 
-export default async function AiReceptionistBookPage(props) {
-    const searchParams = await props.searchParams;
-    const adsMode = isAdsVisit(searchParams);
+export const dynamic = 'force-static';
+
+export default function AiReceptionistBookPage() {
 
     return (
         <>
-            {adsMode ? <AdsHeader /> : <Navbar variant="light" />}
+            <Navbar variant="light" />
 
             <main id="main-content" className="bg-slate-50 text-slate-900">
-                <section className={`px-4 pb-20 sm:px-6 ${adsMode ? 'pt-10 sm:pt-14' : 'pt-28 sm:pt-32'}`}>
+                <section className="px-4 pb-20 pt-28 sm:px-6 sm:pt-32">
                     <div className="mx-auto max-w-3xl text-center">
                         <p className="text-sm font-bold uppercase tracking-[0.2em] text-primary-700">Dooza Crew</p>
                         <h1 className="mt-3 text-3xl font-extrabold tracking-tight text-slate-950 sm:text-4xl md:text-5xl">
@@ -54,7 +53,7 @@ export default async function AiReceptionistBookPage(props) {
                 </section>
             </main>
 
-            {adsMode ? <AdsFooter /> : <Footer variant="light" />}
+            <Footer variant="light" />
         </>
     );
 }
