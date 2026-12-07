@@ -72,12 +72,13 @@ const primaryButton =
 const secondaryButton =
     'inline-flex w-full items-center justify-center rounded-xl border-2 border-slate-300 bg-white px-6 py-4 text-base font-bold text-slate-900 transition hover:border-primary-600 hover:text-primary-800 sm:w-auto';
 
-export default async function AiReceptionistPage(props) {
-    const searchParams = await props.searchParams;
-    const variant = getReceptionistVariant(searchParams?.v);
-    const adsMode = isAdsVisit(searchParams);
-    const bookHref = withSearchParams('/book', searchParams);
-    const payHref = crewSignupUrl(variant.key === 'default' ? 'ai-receptionist-cta' : `ai-receptionist-${variant.key}-cta`);
+export const dynamic = 'force-static';
+
+export default function AiReceptionistPage() {
+    const variant = getReceptionistVariant();
+    const adsMode = false;
+    const bookHref = '/book';
+    const payHref = crewSignupUrl('ai-receptionist-cta');
 
     const serviceSchema = {
         '@context': 'https://schema.org',
