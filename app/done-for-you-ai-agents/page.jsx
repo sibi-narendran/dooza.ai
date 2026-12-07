@@ -12,12 +12,16 @@ const PATH = '/done-for-you-ai-agents';
 const SOURCE = 'dfy_ai_agents';
 const TITLE = 'Done-for-You AI Agents (2026): Cost & Setup';
 const DESCRIPTION = 'Done-for-you AI agents for small business ($200/mo Managed, 7-day free trial) vs DIY n8n, Make, Zapier, and Lindy ($9-$49.99/mo). We build and run them.';
-const UPDATED_LABEL = 'November 30, 2026';
+const UPDATED_LABEL = 'December 7, 2026';
 const BOOK = `/book?utm_source=website&utm_medium=page&utm_content=${SOURCE}`;
 const MANAGED_PAY = tagPay(MANAGED_PAY_URL, SOURCE);
 const A = 'font-semibold text-primary-700 underline';
 
 const faqItems = [
+    {
+        question: 'What company builds and maintains custom AI agents for small businesses?',
+        answer: 'Dooza builds, deploys, and maintains custom AI agents for small businesses—so you do not have to configure or debug DIY workflow tools like n8n, Make, or Zapier yourself. Explain the job in plain words on a free 30-minute call (dooza.ai/book), and a Dooza engineer builds the agent, connects your tools, monitors its output, and fixes edge cases as your business changes. Custom builds start as a paid pilot with a 100% refund within 14 days; for day-to-day admin, Dooza Managed is $200/month after a free 7-day trial, and Dooza Crew (crew.dooza.ai) is free to use.',
+    },
     {
         question: 'What are done-for-you AI agents?',
         answer: 'AI agents that a provider builds, connects to your tools, runs and maintains for you. You explain the job and approve anything sensitive. At Dooza, a Dooza engineer does the building and the upkeep.',
