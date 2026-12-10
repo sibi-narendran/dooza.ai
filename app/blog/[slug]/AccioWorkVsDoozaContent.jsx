@@ -158,7 +158,7 @@ export default function AccioWorkVsDoozaContent() {
                             <span>Comparison</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            Accio Work (accio.com) Review: <span className="text-primary-600">Pricing, Features</span> & Verdict
+                            Accio Work <span className="text-primary-600">Pricing &amp; Review</span> (Dec 2026)
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             Accio Work is Alibaba's e-commerce sourcing agent. Pricing: Free, Pro $19.9/mo, Elite $99/mo, Ultra $199/mo (checked October 26, 2026). Dooza Crew, our product and our top pick for small businesses, is a team of agents for any business: free to use.
