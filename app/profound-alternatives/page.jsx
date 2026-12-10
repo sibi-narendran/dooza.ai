@@ -4,7 +4,7 @@ import ProfoundAlternativesContent from './ProfoundAlternativesContent';
 const PAGE_URL = `${SITE_URL}/profound-alternatives`;
 
 export const metadata = {
-    title: 'Profound Alternatives (Dec 2026): 7 Free & Paid',
+    title: '7 Best Profound Alternatives (Dec 2026)',
     description: 'Compare 7 Profound alternatives on real pricing (Otterly, Peec from $95/mo, Scrunch, Semrush) + Dooza Crew (free to try, no card) for AEO execution.',
     keywords: [
         'profound alternatives', 'profound alternative', 'profound ai alternatives',
@@ -25,7 +25,7 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: 'Profound Alternatives (Dec 2026): 7 Free & Paid',
+        title: '7 Best Profound Alternatives (Dec 2026)',
         description: 'Honest comparison of 7 Profound alternatives — Dooza Crew (our top pick), Otterly.ai, Peec AI, Scrunch AI, Semrush, Ahrefs Brand Radar, and GEO agencies.',
         url: PAGE_URL,
         siteName: 'Dooza',
@@ -90,7 +90,7 @@ const schemas = [
     {
         '@context': 'https://schema.org',
         '@type': 'WebPage',
-        name: 'Profound Alternatives (Dec 2026): 7 Free & Paid',
+        name: '7 Best Profound Alternatives (Dec 2026)',
         description: metadata.description,
         url: PAGE_URL,
         dateModified: '2026-12-01',
