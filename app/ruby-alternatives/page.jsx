@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/ruby-alternatives';
 const PAY_URL = crewSignupUrl('ruby-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Ruby Receptionist Alternatives: 8 Options, 2026 Prices';
+const TITLE = 'Ruby Alternatives: 8 Options (Dec 2026)';
 const DESCRIPTION = 'Ruby starts at $250 a month for 50 minutes. Compare 8 AI and human answering services, with prices read from each vendor’s own page.';
 
 export const metadata = {
