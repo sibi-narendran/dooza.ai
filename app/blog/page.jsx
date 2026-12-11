@@ -12,14 +12,14 @@ import Footer from '@/components/Footer';
 export const revalidate = 3600; // was 60s: regenerating the 1.5 MB blog index every minute burned Vercel Fast Origin Transfer (2026-10-07)
 
 export const metadata = {
-    title: 'AI Employees & Automation Guides (Nov 2026)',
+    title: 'AI Employees & Automation Guides (Dec 2026)',
     description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
     keywords: ['AI employees blog', 'business automation insights', 'AI agents tips', 'productivity automation', 'AI automation guide', 'Sintra AI comparison', 'Marblism alternative'],
     alternates: {
         canonical: `${SITE_URL}/blog`,
     },
     openGraph: {
-        title: 'AI Employees & Automation Guides (Nov 2026)',
+        title: 'AI Employees & Automation Guides (Dec 2026)',
         description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
         url: `${SITE_URL}/blog`,
         type: 'website',
@@ -27,7 +27,7 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'AI Employees & Automation Guides (Nov 2026)',
+        title: 'AI Employees & Automation Guides (Dec 2026)',
         description: 'Guides on AI employees, competitor comparisons with verified prices, AI receptionists, and small-business automation. Updated weekly by Dooza.',
         images: [`${SITE_URL}/logo.png`],
     },
