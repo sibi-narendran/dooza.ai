@@ -144,7 +144,7 @@ export default function MakeugcAlternativeContent() {
                             <span>AI UGC Tool Comparison</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            <span className="text-primary-600">MakeUGC Alternatives</span> (Nov 2026): Free &amp; Paid
+                            <span className="text-primary-600">MakeUGC Alternatives</span> (Dec 2026): Free &amp; Paid
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             MakeUGC is a strong AI UGC ad generator. Here is how it compares with other UGC tools, and when Dooza, a done-for-you AI workforce, is the better fit.

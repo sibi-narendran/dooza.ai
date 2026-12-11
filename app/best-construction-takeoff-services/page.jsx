@@ -4,7 +4,7 @@ import Footer from '@/components/Footer';
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/best-construction-takeoff-services`;
-const TITLE = 'Best Construction Takeoff Services (Nov 2026): Verified Prices';
+const TITLE = 'Best Construction Takeoff Services (Dec 2026): Verified Prices';
 const DESC = 'Compare the best construction takeoff services on published 2026 pricing and turnaround: Dooza ($0 first plan, $100/plan), Construct Estimates, Maverick, and BackOfficePro.';
 
 export const metadata = {

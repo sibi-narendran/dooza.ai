@@ -243,7 +243,7 @@ export default function MarblismAlternativesContent({ faqData }) {
                             </div>
 
                             <h1 className="hero-entrance hero-delay-2 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                                Marblism Pricing &amp; 7 Best <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Marblism Alternatives</span> (Nov 2026)
+                                Marblism Pricing &amp; 7 Best <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Marblism Alternatives</span> (Dec 2026)
                             </h1>
 
                             <p className="hero-entrance hero-delay-3 text-xl sm:text-2xl text-slate-500 font-serif italic mb-4">

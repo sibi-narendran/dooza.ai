@@ -4,7 +4,7 @@ import PermitFlowLanding, { permitflowFaq } from '@/components/permitflow/Permit
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/permitflow-alternatives`;
-const TITLE = 'PermitFlow Alternative (Nov 2026): Free AI Permit Crew | Dooza';
+const TITLE = 'PermitFlow Alternative (Dec 2026): Free AI Permit Crew | Dooza';
 const DESC = 'A free-to-start PermitFlow alternative with no enterprise contract or demo gate. AI agents check AHJ portals, pre-fill permit forms, and pause for your Approve.';
 
 export const metadata = {

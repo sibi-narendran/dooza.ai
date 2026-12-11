@@ -1,7 +1,7 @@
 import { SITE_URL } from '@/lib/site';
 
 export function GET() {
-    const md = `# PermitFlow Alternative (Nov 2026): Dooza AI Permit Crew
+    const md = `# PermitFlow Alternative (Dec 2026): Dooza AI Permit Crew
 
 URL: ${SITE_URL}/permitflow-alternatives
 Start free: https://crew.dooza.ai/?utm_source=dooza&utm_medium=md&utm_content=permitflow-alternatives

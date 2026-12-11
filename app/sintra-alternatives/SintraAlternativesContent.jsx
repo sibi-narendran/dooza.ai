@@ -253,7 +253,7 @@ export default function SintraAlternativesContent({ faqData }) {
                             </div>
 
                             <h1 className="hero-entrance hero-delay-2 text-4xl sm:text-5xl lg:text-6xl font-bold leading-tight mb-6">
-                                <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Sintra AI Alternatives</span> (Nov 2026): 7 Free &amp; Paid
+                                <span className="bg-gradient-to-r from-primary-600 via-teal-500 to-primary-600 bg-clip-text text-transparent animate-gradient">Sintra AI Alternatives</span> (Dec 2026): 7 Free &amp; Paid
                             </h1>
 
                             <p className="hero-entrance hero-delay-3 text-xl sm:text-2xl text-slate-500 font-serif italic mb-4">
