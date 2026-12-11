@@ -173,7 +173,7 @@ export default function BestAiReceptionistContent() {
                             <span>AI Automation</span>
                         </div>
                         <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold text-slate-900 mb-6 tracking-tight leading-tight">
-                            Best <span className="text-primary-600">AI Answering Services</span> for Small Business (20 Compared, Oct 2026)
+                            Best <span className="text-primary-600">AI Answering Services</span> for Small Business (20 Compared, Dec 2026)
                         </h1>
                         <p className="text-lg md:text-xl text-slate-600 max-w-3xl mx-auto mb-8">
                             20 AI receptionists and human answering services side by side: entry price, what it includes, overage and billing unit, from each vendor's own pricing page. Then how to pick one, and what a missed call costs you.

@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import MarblismAlternativesContent from './MarblismAlternativesContent';
 
 export const metadata = {
-    title: '7 Best Marblism Alternatives (Dec 2026): Free & Paid',
+    title: '7 Best Marblism Alternatives (Dec 2026)',
     description: 'Compare 7 best Marblism alternatives on real pricing ($24-$49/mo vs free), ecommerce/CRM workflows & setup. Top pick: Dooza Crew (free to use).',
     keywords: [
         'Marblism alternatives', 'Marblism alternative', 'Marblism AI alternative',
@@ -23,7 +23,7 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: '7 Best Marblism Alternatives (Dec 2026): Free & Paid',
+        title: '7 Best Marblism Alternatives (Dec 2026)',
         description: 'Marblism pricing checked October 7, 2026, plus 7 alternatives compared, with our top pick, our own product Dooza Crew, free to use.',
         url: `${SITE_URL}/marblism-alternatives`,
         siteName: 'Dooza',
@@ -35,7 +35,7 @@ export const metadata = {
         card: 'summary_large_image',
         site: '@sibinarendran',
         creator: '@sibinarendran',
-        title: '7 Best Marblism Alternatives (Dec 2026): Free & Paid',
+        title: '7 Best Marblism Alternatives (Dec 2026)',
         description: 'Marblism pricing (checked October 7, 2026) and 7 alternatives compared, from self-serve apps to AI agent teams. Our top pick is our own product, Dooza Crew.',
         images: [`${SITE_URL}/logo.png`],
     },
