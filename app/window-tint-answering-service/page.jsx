@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 
 const PATH = '/window-tint-answering-service';
 const PAY_URL = crewSignupUrl('window-tint-answering-service-cta');
-const TITLE = 'AI Receptionist for Window Tint Shops: Prices (2026)';
+const TITLE = 'Window Tint Answering Service Prices (Dec 2026)';
 
 // Example window tint shop: 80 calls a month, about 2 minutes each (mostly short price-check calls: vehicle, film type, when).
 // Own scenario on purpose: sibling trade pages use 100x3 (garage door) and 120x4 (HVAC, plumbing), so this table differs.

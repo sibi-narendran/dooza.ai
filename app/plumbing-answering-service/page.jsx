@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 
 const PATH = '/plumbing-answering-service';
 const PAY_URL = crewSignupUrl('plumbing-answering-service-cta');
-const TITLE = 'Plumbing Answering Service: AI vs Human Prices (2026)';
+const TITLE = 'Plumbing Answering Service Prices (Dec 2026)';
 
 // Example plumbing company: 120 calls a month, about 4 minutes each (service calls run longer than "what are your hours").
 const SCENARIO = { calls: 120, avgMinutes: 4, uniqueShare: 1 };

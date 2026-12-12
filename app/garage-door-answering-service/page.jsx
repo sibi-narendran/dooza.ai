@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 
 const PATH = '/garage-door-answering-service';
 const PAY_URL = crewSignupUrl('garage-door-answering-service-cta');
-const TITLE = 'Garage Door Answering Service: AI vs Human Prices (2026)';
+const TITLE = 'Garage Door Answering Service Prices (Dec 2026)';
 
 // Example garage door company: 100 calls a month, about 3 minutes each (stuck door, broken spring, new door quote).
 const SCENARIO = { calls: 100, avgMinutes: 3, uniqueShare: 1 };

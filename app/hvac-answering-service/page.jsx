@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 
 const PATH = '/hvac-answering-service';
 const PAY_URL = crewSignupUrl('hvac-answering-service-cta');
-const TITLE = 'HVAC Answering Service: AI vs Human Prices Compared (2026)';
+const TITLE = 'HVAC Answering Service Prices (Dec 2026)';
 
 // Example HVAC shop: 120 calls a month, about 4 minutes each (service calls run longer than "what are your hours").
 const SCENARIO = { calls: 120, avgMinutes: 4, uniqueShare: 1 };
