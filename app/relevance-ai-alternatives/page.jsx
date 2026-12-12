@@ -16,7 +16,7 @@ import { SITE_URL } from '@/lib/site';
 
 const PATH = '/relevance-ai-alternatives';
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Relevance AI Alternatives: 9 Options, 2026 Prices';
+const TITLE = 'Relevance AI Alternatives: 9 Options (Dec 2026)';
 const DESCRIPTION = 'Relevance AI shows no public price, only an Enterprise plan via sales (checked Oct 21, 2026). Compare 9 alternatives at listed prices, Lindy to n8n.';
 
 export const metadata = {

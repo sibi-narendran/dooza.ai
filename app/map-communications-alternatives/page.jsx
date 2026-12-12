@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/map-communications-alternatives';
 const PAY_URL = crewSignupUrl('map-communications-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'MAP Communications Alternatives: 8 Options, 2026 Prices';
+const TITLE = 'MAP Communications Alternatives (Dec 2026)';
 const DESCRIPTION = 'MAP Communications plans run from $49 a month plus $1.37 a minute to $649 for 500 minutes. Compare 8 alternatives, priced from each vendor’s own page.';
 
 export const metadata = {

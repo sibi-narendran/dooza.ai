@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/patlive-alternatives';
 const PAY_URL = crewSignupUrl('patlive-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'PATLive Alternatives: 9 Answering Services, 2026 Prices';
+const TITLE = 'PATLive Alternatives: 9 Options (Dec 2026)';
 const DESCRIPTION = 'PATLive costs $99 a month for 50 minutes and $759 for 500. Compare 9 AI and human answering services, with prices from each vendor’s own page.';
 
 export const metadata = {

@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/smith-ai-alternatives';
 const PAY_URL = crewSignupUrl('smith-ai-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Smith.ai Alternatives: 8 Answering Services (2026)';
+const TITLE = 'Smith.ai Alternatives: 8 Options (Dec 2026)';
 const DESCRIPTION = 'Smith.ai pricing and 8 alternatives (AI and human) compared on price and billing unit, checked Oct 21, 2026. Dooza Crew: free to use.';
 
 export const metadata = {

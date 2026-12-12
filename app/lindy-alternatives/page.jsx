@@ -20,7 +20,7 @@ import { SITE_URL } from '@/lib/site';
 
 const PATH = '/lindy-alternatives';
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Lindy Alternatives: 8 Options Compared (2026 Prices)';
+const TITLE = 'Lindy Alternatives: 8 Options (Dec 2026)';
 const DESCRIPTION = 'Lindy is from $29.99 or $49.99/mo per active user (its pricing page showed both on Oct 22, 2026). Compare 8 Lindy alternatives, from DIY builders to done-for-you.';
 
 export const metadata = {
