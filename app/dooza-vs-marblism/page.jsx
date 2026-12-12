@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import DoozaVsMarblismContent from './DoozaVsMarblismContent';
 
 export const metadata = {
-    title: 'Dooza vs Marblism (2026): Done-for-You vs Self-Serve AI Employees',
+    title: 'Dooza vs Marblism (Dec 2026): Compared',
     description: 'Dooza vs Marblism compared: Marblism pricing (checked October 7, 2026), setup, AI employees, and when a done-for-you option fits better than self-serve.',
     keywords: [
         'Dooza vs Marblism', 'Marblism alternative', 'Marblism comparison',

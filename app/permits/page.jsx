@@ -4,7 +4,7 @@ import PermitsLanding, { permitsFaq } from '@/components/permits/PermitsLanding'
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/permits`;
-const TITLE = 'Construction Permit Filing & Tracking | Free to Start | Dooza';
+const TITLE = 'Construction Permit Filing & Tracking | Dooza';
 const DESC = 'Send your job address, trade, and PDF plans. Dooza AI agents check city permit offices, pre-fill permit packets, and track reviews—pausing for your Approve.';
 
 export const metadata = {

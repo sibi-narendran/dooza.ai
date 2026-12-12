@@ -1,7 +1,7 @@
 import VsSintraCta from '@/components/crew/VsSintraCta';
 
 export const metadata = {
-    title: 'Dooza Crew: The $49/Mo Sintra & Lindy Alternative | Dooza',
+    title: 'Dooza Crew: Free Sintra & Lindy Alternative',
     description:
         'Flat $49/mo per org for unlimited users and AI agents, $20/mo AI usage included, and a dedicated computer and browser for every agent. Free to try, no card required.',
     robots: { index: false, follow: false },

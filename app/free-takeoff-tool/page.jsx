@@ -11,7 +11,7 @@ const PAGE_URL = `${URL}/free-takeoff-tool`;
 const TOOL_URL = 'https://takeoff.dooza.ai/';
 
 export const metadata = {
-    title: 'Free PDF Takeoff Tool | US Alternative to STACK, Togal & Beam AI | Dooza',
+    title: 'Free PDF Takeoff Tool: STACK & Togal Alt',
     description: 'Measure any PDF drawing in your browser — upload nothing. Free US alternative to STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff. Count it free or upload 1 plan for a free done-for-you takeoff.',
     alternates: { canonical: PAGE_URL },
     openGraph: {

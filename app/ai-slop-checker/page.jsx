@@ -8,7 +8,7 @@ import Link from 'next/link';
 import { SITE_URL } from '@/lib/site';
 
 export const metadata = {
-    title: 'Free AI Slop Checker: Find AI-Sounding Phrases in Your Writing',
+    title: 'Free AI Slop Checker: Spot AI Writing',
     description:
         'Paste your text and instantly flag 20+ patterns that make writing sound AI-generated: binary contrasts, throat-clearing openers, fake-profound endings, and more. Free, private, runs in your browser.',
     keywords: [
