@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/answering-service-care-alternatives';
 const PAY_URL = crewSignupUrl('answering-service-care-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Answering Service Care Alternatives: 8 Options, 2026';
+const TITLE = 'Answering Service Care Alternatives (Dec 2026)';
 const DESCRIPTION = 'Answering Service Care plans run from $40 a month plus $1.75 a minute to $639 for 500 minutes. Compare 8 alternatives, priced from each vendor’s page.';
 
 export const metadata = {

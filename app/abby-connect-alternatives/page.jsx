@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/abby-connect-alternatives';
 const PAY_URL = crewSignupUrl('abby-connect-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Abby Connect Alternatives: 9 Options, 2026 Prices';
+const TITLE = 'Abby Connect Alternatives: 9 Options (Dec 2026)';
 const DESCRIPTION = 'Abby Connect starts at $164 a month for 50 Abby Minutes. Compare 9 AI and human answering services, with prices read from each vendor’s own page.';
 
 export const metadata = {

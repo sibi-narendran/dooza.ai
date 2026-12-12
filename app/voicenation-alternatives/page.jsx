@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/voicenation-alternatives';
 const PAY_URL = crewSignupUrl('voicenation-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'VoiceNation Alternatives: 8 Options, 2026 Prices';
+const TITLE = 'VoiceNation Alternatives: 8 Options (Dec 2026)';
 const DESCRIPTION = 'VoiceNation’s pricing page now redirects to Moneypenny’s US plans: $985 a month for 500 people minutes or $775 for 500 AI calls. Compare 8 alternatives.';
 
 export const metadata = {

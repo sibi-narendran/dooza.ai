@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/moneypenny-alternatives';
 const PAY_URL = crewSignupUrl('moneypenny-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Moneypenny Alternatives: 8 Options, 2026 US Prices';
+const TITLE = 'Moneypenny Alternatives: 8 Options (Dec 2026)';
 const DESCRIPTION = 'Moneypenny’s US plans start at $99 a month for 50 AI calls or $165 for 50 people minutes. Compare 8 alternatives, priced from each vendor’s own page.';
 
 export const metadata = {

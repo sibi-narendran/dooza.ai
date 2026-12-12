@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/ambs-call-center-alternatives';
 const PAY_URL = crewSignupUrl('ambs-call-center-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Ambs Call Center Alternatives: 8 Options, 2026';
+const TITLE = 'Ambs Call Center Alternatives (Dec 2026)';
 const DESCRIPTION = 'Ambs Call Center lists live answering from $149 for 100 minutes to $600 for 500, and AI from $19 a month. Compare 8 alternatives at listed prices.';
 
 export const metadata = {

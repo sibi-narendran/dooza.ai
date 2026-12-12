@@ -9,7 +9,7 @@ import { crewSignupUrl } from '@/lib/crewUrl';
 const PATH = '/posh-alternatives';
 const PAY_URL = crewSignupUrl('posh-alternatives-cta');
 const CHECKED = 'October 21, 2026';
-const TITLE = 'Posh Virtual Receptionist Alternatives (2026)';
+const TITLE = 'Posh Receptionist Alternatives (Dec 2026)';
 const DESCRIPTION = 'Posh Virtual Receptionist costs $65/mo + $2.30/min up to $975 for 500 min. Compare 8 alternatives in 2026, including free-to-use Dooza Crew.';
 
 export const metadata = {
