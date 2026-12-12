@@ -25,7 +25,7 @@ const pageUrl = `${SITE_URL}/customer-support-ai`;
 
 export const metadata = {
     title: {
-        absolute: 'Automate Customer Support with Dooza Custom AI Agents | AI Support Done For You',
+        absolute: 'Customer Support AI Agents, Done for You | Dooza',
     },
     description:
         'Build an AI-powered customer support workflow that replies to customers in seconds. Dooza Custom AI Agents + AI employees handle email, chat, and tickets 24/7, done for you. Start with a refundable pilot: 100% refund within 14 days.',

@@ -34,7 +34,7 @@ const signupUrl = '/book';
 
 export const metadata = {
     title: {
-        absolute: 'AI Customer Support Automation | A Zendesk Alternative | Dooza',
+        absolute: 'AI Customer Support Automation (Dec 2026) | Dooza',
     },
     description:
         'AI customer support built and run by Dooza engineers. Answer routine tickets automatically, route sensitive ones to your team, and respond in seconds. Start with a refundable pilot: 100% refund within 14 days.',

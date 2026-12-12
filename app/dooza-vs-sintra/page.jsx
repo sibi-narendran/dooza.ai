@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import DoozaVsSintraContent from './DoozaVsSintraContent';
 
 export const metadata = {
-    title: 'Sintra AI Alternative — Dooza vs Sintra Compared [2026]',
+    title: { absolute: 'Dooza vs Sintra AI: Compared (Dec 2026) | Dooza' },
     description: 'Compare Dooza vs Sintra AI on tasks, pricing, credits, setup, onboarding, and AI employees before choosing a Sintra alternative.',
     keywords: [
         'Sintra AI alternative', 'Dooza vs Sintra AI', 'Sintra AI review',

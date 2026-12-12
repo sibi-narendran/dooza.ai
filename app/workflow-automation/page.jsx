@@ -29,7 +29,7 @@ const pageUrl = `${SITE_URL}/workflow-automation`;
 
 export const metadata = {
     title: {
-        absolute: 'Zapier Alternative with AI Agents, Done for You | Dooza',
+        absolute: 'AI Workflow Automation, Done for You | Dooza',
     },
     description:
         'Workflow automation is a Dooza Custom AI Agents service: Dooza engineers build and maintain AI-powered workflows across 1,000+ app integrations. Start with a refundable pilot: 100% refund within 14 days.',

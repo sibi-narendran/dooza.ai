@@ -4,7 +4,7 @@ import DoozaVsProfoundContent from './DoozaVsProfoundContent';
 const PAGE_URL = `${SITE_URL}/dooza-vs-profound`;
 
 export const metadata = {
-    title: 'Dooza vs Profound: Best Profound AI Alternative [2026]',
+    title: { absolute: 'Dooza vs Profound AI: Compared (Dec 2026)' },
     description: 'Dooza vs Profound (tryprofound.com): a platform with analytics and agents your team runs, vs GEO done for you by Ranky and Dooza engineers. Compare features, pricing, and fit.',
     keywords: [
         'profound ai', 'tryprofound', 'profound pricing', 'profound alternative',

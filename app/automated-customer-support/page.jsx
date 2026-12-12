@@ -30,7 +30,7 @@ const pageUrl = `${SITE_URL}/automated-customer-support`;
 
 export const metadata = {
     title: {
-        absolute: 'Automated Customer Service & Support Software | Dooza',
+        absolute: 'Automated Customer Support Software | Dooza',
     },
     description:
         'Done-for-you automated customer service from Dooza. We set up your AI support workflows, connect your tools, and handle everything. Start with a refundable pilot: 100% refund within 14 days.',
