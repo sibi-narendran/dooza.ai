@@ -18,7 +18,7 @@ import { SITE_URL } from '@/lib/site';
 const pageUrl = `${SITE_URL}/workforce`;
 
 export const metadata = {
-    title: { absolute: 'Dooza Workforce: AI Workforce App for Small Business | Dooza' },
+    title: { absolute: 'Dooza Workforce: AI Workforce App | Dooza' },
     description: 'Dooza Workforce is the AI workforce app from Dooza: ready-made AI employees for email, social media, SEO, calls, and leads, with approvals on sensitive work. Start with a refundable pilot.',
     keywords: ['AI employees', 'AI agents', 'business automation', 'Sintra AI alternative', 'Marblism alternative', 'AI for small business', 'AI automation platform', 'virtual employees'],
     alternates: {

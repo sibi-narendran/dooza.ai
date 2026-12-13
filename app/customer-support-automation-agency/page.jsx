@@ -11,7 +11,7 @@ const pageUrl = `${SITE_URL}/customer-support-automation-agency`;
 
 export const metadata = {
     title: {
-        absolute: 'AI Customer Support for Online Stores, Live in 48 Hours | Dooza',
+        absolute: 'AI Customer Support Agency: Live in 48h | Dooza',
     },
     description:
         'AI answers your customers first, a Dooza team handles the rest, and you approve before anything sends. Works inside Gmail, Shopify Inbox or Gorgias. 14-day free trial (card at signup), then $300/month. No setup fee, month-to-month.',

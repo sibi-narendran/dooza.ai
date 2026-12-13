@@ -7,7 +7,7 @@ const c = {
     vendorUrl: 'https://www.carrier411.com/',
     checked: 'October 23, 2026',
     sourceNote: <>Carrier411 blocks automated visits, so these details come from archived copies of <a href="https://www.carrier411.com/" rel="nofollow noopener" target="_blank" className="underline">its own homepage</a> (May 2026) and FAQ (July 2024), read on October 23, 2026</>,
-    title: 'Carrier411 Alternative for Trucking Insurance Agents',
+    title: { absolute: 'Carrier411 Alternative for Insurance Agents | Dooza' },
     description: 'Carrier411 is a carrier-monitoring tool for freight brokers and shippers, and it does not accept every business. Insurance agents who want trucking renewals each Monday: compare it here.',
     h1: 'Carrier411 alternative for insurance agents',
     lead: 'Carrier411 is built for freight brokers, shippers and factoring companies who vet and monitor the carriers they hire: authority, insurance, safety ratings and fraud reports, from $99 a month. It is not a lead list for insurance agents. If you write commercial trucking and want the companies in your state that renew soon, a weekly renewal list does that job.',

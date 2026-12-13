@@ -6,7 +6,7 @@ const c = {
     vendor: 'Carrier IQ',
     vendorUrl: 'https://carrieriq.io/pricing',
     checked: 'October 23, 2026',
-    title: 'Carrier IQ Alternative: $129 Monday Trucking Renewals',
+    title: { absolute: 'Carrier IQ Alternative: Monday Trucker Feed | Dooza' },
     description: 'Carrier IQ is a full platform for trucking insurance agencies, $149 to $249 a month by state count. If you only need the renewal list, compare the Monday Trucker Feed at $129 per 4 weeks.',
     h1: 'Carrier IQ alternative for trucking insurance agents',
     lead: 'Carrier IQ is an all-in-one platform for agencies that write motor carriers: carrier data, renewals, new ventures, mid-term cancellations, a CRM, quote applications and book management, priced by how many states you cover. If you already have a CRM and only want the list of who to call, the Monday Trucker Feed is a lighter, cheaper option.',

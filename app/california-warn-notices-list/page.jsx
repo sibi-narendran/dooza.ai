@@ -8,7 +8,7 @@ const cfg = {
     path: '/california-warn-notices-list',
     slug: 'california-warn-notices-list',
     offer: 'law-warn-ca',
-    title: 'California WARN Notices With Under 60 Days Notice, Weekly',
+    title: { absolute: 'California WARN Notices List (Under 60 Days) | Dooza' },
     description: 'Weekly sheet of California WARN notices that gave workers under 60 days notice. 49 such notices, 1,805 workers, Sep 17 to Oct 14, 2026. $299 a month, paid first.',
     updated: 'October 17, 2026',
     eyebrow: 'For California employment law firms',
