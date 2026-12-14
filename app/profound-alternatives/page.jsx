@@ -45,6 +45,10 @@ export const metadata = {
 
 const faqData = [
     {
+        question: 'What are the best Profound alternatives for AI visibility tracking?',
+        answer: 'The best Profound alternatives for AI visibility tracking depend on whether you want a monitoring dashboard or done-for-you execution. For small businesses that want AI agents to research, write, and publish GEO fixes instead of only tracking prompts, Dooza Crew (our product, crew.dooza.ai) is free to use and asks for your Approve, Edit, or Reject before sending or publishing anything. For tracking-only dashboards, Otterly.ai ($29/mo Lite), Peec AI ($95/mo Starter), and SE Ranking SE Visible ($71/mo Basic) are common lower-cost picks (vendor pricing checked October 2026).',
+    },
+    {
         question: 'What is the best Profound alternative?',
         answer: 'For a small business, our top pick is Dooza Crew (our product): a hosted team of AI agents you brief in plain words, free to use. For GEO done for you rather than another platform to run, Ranky, Dooza\'s AI SEO & Visibility Employee, and Dooza engineers research, write, optimize, and publish GEO-ready content with your approval, and it starts with a refundable pilot (100% refund within 14 days). If you only want lower-cost monitoring, Otterly.ai and Peec AI are common picks. Larger teams that want a platform with analytics and agents may be better served by Profound itself.',
     },
