@@ -321,10 +321,10 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center text-[12px] sm:text-[13px]">
                     <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#F59E0B] ${monoClass}`}>
                         <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F59E0B]" />
-                        Open 24/7 · Zero Breaks
+                        Open 24/7 Across Christmas &amp; New Year · Zero Shutdown
                     </span>
                     <span className="text-slate-200">
-                        <strong className="text-white">We work non-stop, 365 days a year:</strong> send plans anytime,{' '}
+                        <strong className="text-white">We work non-stop right through the holidays:</strong> send plans today,{' '}
                         <strong className="text-teal-300">finished takeoff back in 10 hours</strong>.
                     </span>
                 </div>
