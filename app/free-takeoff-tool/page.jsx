@@ -16,7 +16,7 @@ export const metadata = {
     alternates: { canonical: PAGE_URL },
     openGraph: {
         title: 'Free PDF Takeoff Tool | US Alternative to STACK, Togal & Beam AI | Dooza',
-        description: 'Measure lengths and areas, auto-count symbols, compare revisions, and export to Excel — 100% free in your browser. Or let our team count your first commercial plan free in 48h.',
+        description: 'Measure lengths and areas, auto-count symbols, compare revisions, and export to Excel — 100% free in your browser. Or let our 24/7 desk count your first live commercial plan free in 10 hours.',
         url: PAGE_URL,
         type: 'website',
     },
@@ -24,8 +24,8 @@ export const metadata = {
 
 const SAAS_COMPARISON = [
     ['Dooza Free Browser Tool', '$0 forever (no card)', 'Browser DIY (scale, Magic Fill, auto-count, Excel/PDF)', 'US contractors wanting fast self-serve takeoffs without annual seat fees'],
-    ['Dooza Done-For-You', 'First old job $0; pay per job or month-to-month', 'Done-for-you 24–48h counts + color-marked PDFs + Excel + RFI flags', 'Commercial subs who want finished counts without a $10k+/yr contract'],
-    ['STACK', '~$3,500/user/yr', 'Cloud takeoff SaaS', '#1 cloud takeoff SaaS for US contractors with annual seat budgets'],
+    ['Dooza Done-For-You', 'First live job $0; then $499/mo flat (up to 10 jobs/mo)', '24/7 10-hour counts + color-marked PDFs + Excel + RFI flags + $100 penalty guarantee', 'US & AU commercial subs who want finished counts without a $3k–$10k+/yr contract'],
+    ['STACK', 'From $299/user/mo ($3,588/yr)', 'Cloud takeoff SaaS', 'Cloud takeoff SaaS for US contractors with annual seat budgets'],
     ['Togal.AI', '~$3,000/yr', 'AI auto-takeoff SaaS', 'Estimating teams paying for automated AI area and wall detection'],
     ['Kreo', '~$1,500–$3,000/yr', 'AI auto-takeoff SaaS', 'Contractors looking for cloud AI takeoff software'],
     ['Beam AI', '~$10,000+/yr', 'AI + QA done-for-you SaaS', 'Closest direct competitor to Dooza\u2019s done-for-you model (annual contract)'],
@@ -41,9 +41,9 @@ const STEPS = [
 
 const FAQ = [
     ['Is this PDF takeoff tool really free?', 'Yes. Open your blueprint PDF at takeoff.dooza.ai, set the scale, measure lengths and areas, count items, and export your numbers to Excel for $0. No account, no download, and no credit card.'],
-    ['How does Dooza compare to STACK, Togal.AI, Kreo, Beam AI, and Autodesk Takeoff?', 'STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500–$3,000/yr), and Autodesk Takeoff / ProEst (enterprise) lock you into annual software seats. Dooza gives you a $0 browser PDF takeoff tool when you want to count yourself, and a month-to-month done-for-you service (first old job free) as a flexible alternative to Beam AI (~$10k+/yr).'],
+    ['How does Dooza compare to STACK, Togal.AI, Kreo, Beam AI, and Autodesk Takeoff?', 'STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500–$3,000/yr), and Autodesk Takeoff / ProEst (enterprise) lock you into annual software seats. Dooza gives you a $0 browser PDF takeoff tool when you want to count yourself, and a month-to-month 24/7 done-for-you desk (first live job $0 free in 10 hours, then $499/mo flat up to 10 jobs/mo) as a flexible alternative to Beam AI (~$10k+/yr).'],
     ['Are my blueprint PDFs uploaded anywhere?', 'No. When you use the free browser app at takeoff.dooza.ai, your drawings stay on your computer and even work offline once loaded. If you upload a plan to our done-for-you team, we use it only for your takeoff and delete it on request.'],
-    ['What if I have a 100-page commercial plan set and no time to count it myself?', 'Upload your plan right in the form on this page (or at dooza.ai/takeoff). Our commercial takeoff team counts your blueprints in 24–48 hours and sends back color-marked plans, a clean Excel sheet, and a 1-page list of missing details. Your first old job test is free.'],
+    ['What if I have a 100-page commercial plan set and no time to count it myself?', 'Upload your plan right in the form on this page (or at dooza.ai/takeoff). Our 24/7 commercial takeoff desk counts your blueprints in 10 hours and sends back color-marked plans, an unlocked Excel sheet, and a 1-page list of missing details. Your first live takeoff is $0 free (no card), then $499/month flat for up to 10 jobs/month — backed by a 100% refund + $100 accuracy penalty guarantee.'],
     ['What trades can use Dooza Takeoff?', 'Electrical, Drywall & Plastering, Roofing, Painting & Flooring, Concrete & Masonry, Plumbing, HVAC, and General Contractors.'],
 ];
 
@@ -75,7 +75,7 @@ export default function FreeTakeoffToolPage() {
             <div className="border-b border-[#0F766E]/20 bg-[#134E4A] px-4 py-2 text-center text-[13px] text-[#F0FDF9]">
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-3">
                     <span>
-                        <strong className="font-semibold text-[#5EEAD4]">Tired of manual takeoffs?</strong> Let Dooza do it for you — <strong className="font-semibold text-[#5EEAD4]">first plan free</strong> in 24–48h.
+                        <strong className="font-semibold text-[#5EEAD4]">Tired of manual takeoffs?</strong> Let Dooza do it for you — <strong className="font-semibold text-[#5EEAD4]">first live plan $0 free</strong> in 10 hours (open 24/7).
                     </span>
                     <a href="#done-for-you" className="inline-flex items-center rounded-full bg-[#5EEAD4] px-3 py-1 text-[12.5px] font-bold text-[#134E4A] transition hover:bg-[#99F6E4]">
                         Get My Free Takeoff &rarr;
@@ -121,14 +121,14 @@ export default function FreeTakeoffToolPage() {
                                 Measure any PDF drawing. <span className="text-[#0F766E]">Upload nothing.</span>
                             </h1>
                             <p className="mt-4 max-w-[58ch] text-[17px] leading-relaxed text-slate-600">
-                                Measure lengths and areas, auto-count symbols, compare revisions, and export to Excel or Bluebeam. Dooza Takeoff runs free in your browser — skip $3,000–$10,000+/yr SaaS seats, or hand us your plans for a free first done-for-you takeoff in 48 hours.
+                                Measure lengths and areas, auto-count symbols, compare revisions, and export to Excel or Bluebeam. Dooza Takeoff runs free in your browser — skip $3,000–$10,000+/yr SaaS seats, or hand us your plans for a $0 free first done-for-you takeoff in 10 hours (open 24/7).
                             </p>
                             <div className="mt-7 flex flex-wrap items-center gap-4">
                                 <a href={TOOL_URL} data-offer="free-takeoff-hero-launch" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#0F766E] px-6 py-3 text-[15px] font-bold text-white shadow-sm transition hover:bg-[#115E59]">
                                     Open a drawing (Free App) &rarr;
                                 </a>
                                 <a href="#done-for-you" data-offer="free-takeoff-hero-dfy" className="inline-flex min-h-[48px] items-center rounded-lg border border-slate-900 bg-white px-5 py-3 text-[15px] font-semibold text-slate-900 transition hover:border-[#0F766E] hover:text-[#0F766E]">
-                                    Or We Count It Free (48h)
+                                    Or We Count It Free (10h)
                                 </a>
                             </div>
                         </div>
@@ -188,7 +188,7 @@ export default function FreeTakeoffToolPage() {
                         </div>
                         <div>
                             <b className="block text-[15px] font-bold text-slate-900">Done-For-You when you&apos;re slammed</b>
-                            Upload 1 commercial plan below — we count it free in 24–48 hours.
+                            Upload 1 commercial plan below — we count it $0 free in 10 hours (open 24/7).
                         </div>
                     </div>
                 </div>
@@ -205,17 +205,20 @@ export default function FreeTakeoffToolPage() {
                             Too Busy to Count 100-Page Plans? Let Us Count Your First Job Free.
                         </h2>
                         <p className="mt-3 text-[16px] leading-relaxed text-slate-700">
-                            When 4 commercial bids are due the same week, hand us the PDFs. Our commercial takeoff team — trusted by <strong>Empire Plastering Corp</strong> and <strong>Apollo Electrotech</strong> — returns your finished count in 24–48 hours.
+                            When 4 commercial bids are due the same week, hand us the PDFs. Our commercial takeoff team — trusted by <strong>Empire Plastering Corp</strong> and <strong>Apollo Electrotech</strong> — returns your finished count in 10 hours, 24/7 (including nights, weekends, and holidays).
                         </p>
                         <ul className="mt-5 space-y-2.5 text-[15px] text-slate-800">
                             <li><strong>1. Color-marked blueprint PDFs</strong> — check every count in 5 minutes.</li>
                             <li><strong>2. Clean Excel count sheet</strong> — ready for your own labor &amp; material prices.</li>
                             <li><strong>3. 1-page Missing-Detail &amp; RFI List</strong> — plan changes flagged before you bid.</li>
-                            <li><strong>4. No annual contract</strong> — test us free on 1 old job, then pay per job or month-to-month.</li>
+                            <li><strong>4. No annual contract</strong> — first live job $0 free (no card), then $499/mo flat up to 10 jobs/mo with a 100% refund + $100 penalty guarantee.</li>
                         </ul>
                         <div className="mt-6 flex flex-wrap items-center gap-3">
                             <Link href="/takeoff" className="inline-flex min-h-[44px] items-center rounded-lg bg-[#0F766E] px-5 py-2.5 text-[14px] font-bold text-white hover:bg-[#115E59]">
-                                See Done-For-You Pricing &amp; Samples &rarr;
+                                US Takeoff Desk &rarr;
+                            </Link>
+                            <Link href="/takeoff/au" className="inline-flex min-h-[44px] items-center rounded-lg border border-[#0F766E] bg-white px-4 py-2.5 text-[14px] font-semibold text-[#0F766E] hover:bg-[#F0FDF9]">
+                                AU Takeoff Desk &rarr;
                             </Link>
                             <Link href="/book" className="inline-flex min-h-[44px] items-center rounded-lg border border-slate-900 bg-white px-4 py-2.5 text-[14px] font-semibold text-slate-900 hover:border-[#0F766E] hover:text-[#0F766E]">
                                 Book a 15-Min Call
@@ -302,7 +305,7 @@ export default function FreeTakeoffToolPage() {
                         Ready to measure a drawing — or hand it off?
                     </h2>
                     <p className="mx-auto mt-3 max-w-[54ch] text-[16px] text-[#CCFBF1]">
-                        Open your blueprint PDF free at takeoff.dooza.ai, or upload 1 commercial plan and get your first done-for-you takeoff free in 48 hours.
+                        Open your blueprint PDF free at takeoff.dooza.ai, or upload 1 commercial plan and get your first live done-for-you takeoff $0 free in 10 hours (open 24/7).
                     </p>
                     <div className="mt-7 flex flex-wrap items-center justify-center gap-4">
                         <a href={TOOL_URL} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#5EEAD4] px-6 py-3 text-[15px] font-bold text-[#134E4A] transition hover:bg-[#99F6E4]">
