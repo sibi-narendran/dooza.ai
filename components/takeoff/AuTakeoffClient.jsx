@@ -6,12 +6,25 @@ import Link from 'next/link';
 const HIDDEN = ['gclid', 'utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content'];
 const MAX_BYTES = 25 * 1024 * 1024;
 
+const ADS_CONV = {
+    form: 'AW-10872232955/fRlFCMryu7YdEPu3pMAo',
+    email: 'AW-10872232955/7d_-CJr8-bcdEPu3pMAo',
+    call: 'AW-10872232955/V80vCIGylrgdEPu3pMAo',
+    sms: 'AW-10872232955/IGgOCISylrgdEPu3pMAo',
+};
+
 const fireEvent = (name, params) => {
     try {
         if (typeof window !== 'undefined' && window.gtag) {
             window.gtag('event', name, params || {});
         }
     } catch (_) {}
+};
+
+const trackContact = (type, placement) => {
+    const label = ADS_CONV[type];
+    if (label) fireEvent('conversion', { send_to: label });
+    fireEvent(`takeoff_${type}_click`, { market: 'AU', placement });
 };
 
 const TRADES = [
@@ -179,7 +192,7 @@ const SAMPLES = {
     roof: {
         title: 'Commercial Roofing & Cladding Markup (WA Project)',
         subtitle: 'Colorbond roof sheeting (m²), ridge/valley/barge flashings (lm) & box gutters — colour-keyed 1:1 to Excel',
-        img: '/takeoff-au/plan-roof-markup.png',
+        img: '/takeoff-au/plan-roof-markup.webp',
         metrics: [
             { k: 'Sheet Area', v: '1,482 m²' },
             { k: 'Flashings', v: '318 lm' },
@@ -189,7 +202,7 @@ const SAMPLES = {
     steel: {
         title: 'Structural Steel & Framing Markup (WA Project)',
         subtitle: 'Columns, rafters, purlins & bracing colour-coded by section size — ready for EstimateOne pricing',
-        img: '/takeoff-au/plan-steel-markup.png',
+        img: '/takeoff-au/plan-steel-markup.webp',
         metrics: [
             { k: 'Members', v: '146 items' },
             { k: 'Standard', v: 'NATSPEC' },
@@ -216,14 +229,22 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
     const sample = SAMPLES[activeSample];
 
     const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free First Takeoff (${activeTrade.label}) — 10h Turnaround`)}`;
-    const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza Desk, I want to send plans for my free first ${activeTrade.label} takeoff (10h turnaround, Jan 11 billing).`)}`;
+    const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza Desk, I want to send plans for my free first ${activeTrade.label} takeoff (10h turnaround, 24/7 desk).`)}`;
 
     useEffect(() => {
         try {
             const q = new URLSearchParams(window.location.search);
             HIDDEN.forEach((k) => {
                 const v = q.get(k);
-                if (v) hiddenRef.current[k] = v;
+                if (v) {
+                    hiddenRef.current[k] = v;
+                    try { window.sessionStorage.setItem(`dooza_attr_${k}`, v); } catch (_) {}
+                } else {
+                    try {
+                        const saved = window.sessionStorage.getItem(`dooza_attr_${k}`);
+                        if (saved) hiddenRef.current[k] = saved;
+                    } catch (_) {}
+                }
             });
             const tradeParam = (q.get('trade') || '').toLowerCase();
             if (TRADES.some((t) => t.id === tradeParam)) {
@@ -261,7 +282,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
         if (file) fd.set('file', file);
         const rawMsg = String(fd.get('message') || '').trim();
         fd.set('trade', formTradeObj.apiTrade);
-        fd.set('message', `[Trade: ${formTradeObj.label}] [Pre-Dec 23 Intake / Jan 11 Billing] ${rawMsg}`.trim());
+        fd.set('message', `[Trade: ${formTradeObj.label}] [24/7 Desk / 10h Turnaround] ${rawMsg}`.trim());
         fd.set('page', typeof window !== 'undefined' ? window.location.pathname : '/takeoff/au');
         HIDDEN.forEach((k) => {
             if (hiddenRef.current[k]) fd.set(k, hiddenRef.current[k]);
@@ -272,8 +293,20 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
             if (!res.ok || !data.ok) {
                 throw new Error(data.error || 'Could not submit right now. Please email odysseus@dooza.org directly.');
             }
-            fireEvent('takeoff_form_submit', { trade: formTradeObj.label });
-            fireEvent('conversion', { send_to: 'AW-10872232955' });
+            try {
+                if (typeof window !== 'undefined' && window.gtag) {
+                    const userEmail = String(fd.get('email') || '').trim();
+                    const userPhone = String(fd.get('phone') || '').trim();
+                    const userData = {};
+                    if (userEmail) userData.email = userEmail;
+                    if (userPhone) userData.phone_number = userPhone;
+                    if (Object.keys(userData).length) {
+                        window.gtag('set', 'user_data', userData);
+                    }
+                }
+            } catch (_) {}
+            fireEvent('conversion', { send_to: ADS_CONV.form });
+            fireEvent('takeoff_form_submit', { market: 'AU', service: 'au_takeoffs', trade: formTradeObj.label });
             setStatus('done');
         } catch (err) {
             setError(err.message);
@@ -288,11 +321,11 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center text-[12px] sm:text-[13px]">
                     <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#F59E0B] ${monoClass}`}>
                         <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F59E0B]" />
-                        Closes Dec 23
+                        Open 24/7 · Zero Breaks
                     </span>
                     <span className="text-slate-200">
-                        <strong className="text-white">Christmas Shutdown Intake:</strong> 12 founding trade spots before shutdown — lock in now,{' '}
-                        <strong className="text-teal-300">billing starts Jan 11</strong>.
+                        <strong className="text-white">We work non-stop, 365 days a year:</strong> send plans anytime,{' '}
+                        <strong className="text-teal-300">finished takeoff back in 10 hours</strong>.
                     </span>
                 </div>
             </div>
@@ -344,16 +377,16 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <div className="lg:col-span-7">
                             <div className="inline-flex items-center gap-2 rounded-full border border-teal-200 bg-teal-50/80 px-3.5 py-1.5 text-[12px] font-semibold text-[#0F766E]">
                                 <span className="h-2 w-2 animate-pulse rounded-full bg-[#0D9488]" />
-                                Team Available 24/7 · EstimateOne &amp; Buildxact Ready
+                                Team Available 24/7 · We Always Reply Within 5 Mins · EstimateOne &amp; Buildxact Ready
                             </div>
 
                             <h1 className="mt-5 text-[38px] font-extrabold leading-[1.06] tracking-tight text-[#0F172A] sm:text-[50px] lg:text-[56px]">
-                                Go on your Christmas break.{' '}
-                                <span className="text-[#0F766E]">We&apos;ll measure your Jan tenders.</span>
+                                Send plans anytime.{' '}
+                                <span className="text-[#0F766E]">Finished takeoffs in 10 hours.</span>
                             </h1>
 
                             <p className="mt-5 max-w-[52ch] text-[18px] leading-relaxed text-slate-600">
-                                Start January with good orders lined up — not a weekend backlog of plans. Get your{' '}
+                                We work 24/7 with zero breaks — shortest turnaround of finished work, zero backlog. Get your{' '}
                                 <strong className="font-semibold text-[#0F172A]">colour-coded PDF + editable Excel</strong> back in{' '}
                                 <strong className="font-semibold text-[#0F172A]">10 hours</strong>. Check every number first — pay{' '}
                                 <strong className="font-semibold text-[#0F172A]">$0 upfront</strong>.
@@ -387,12 +420,14 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                 </button>
                                 <a
                                     href={mailHref}
+                                    onClick={() => trackContact("email", "hero")}
                                     className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-[14px] font-bold text-[#0F172A] shadow-xs transition hover:border-[#0F766E] hover:text-[#0F766E]"
                                 >
                                     ✉ Email odysseus@dooza.org
                                 </a>
                                 <a
                                     href="tel:+18555946841"
+                                    onClick={() => trackContact("call", "hero")}
                                     className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-[14px] font-bold text-[#0F172A] shadow-xs transition hover:border-[#0F766E] hover:text-[#0F766E]"
                                 >
                                     ☎ Call +1 (855) 594-6841
@@ -402,8 +437,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                             {/* Immediate Forward & Text Strip */}
                             <div className="mt-5 flex flex-wrap items-center gap-x-3 gap-y-1.5 rounded-2xl border border-slate-200/90 bg-white/80 px-4 py-3 text-[13px] text-slate-600 shadow-2xs">
                                 <span className="font-semibold text-[#0F172A]">Want to start right now?</span>
-                                <span>Forward your EstimateOne email, call, or text us — we get straight to work 24/7.</span>
-                                <a href={smsHref} className="font-bold text-[#0F766E] underline decoration-teal-300 underline-offset-4 hover:text-[#115E59]">
+                                <span>Forward your EstimateOne email, call, or text us — <strong className="text-[#0F172A]">we always reply within 5 minutes</strong>, 24/7.</span>
+                                <a href={smsHref} onClick={() => trackContact("sms", "hero")} className="font-bold text-[#0F766E] underline decoration-teal-300 underline-offset-4 hover:text-[#115E59]">
                                     Text +1 (855) 594-6841 →
                                 </a>
                             </div>
@@ -426,7 +461,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                     <video
                                         controls
                                         playsInline
-                                        preload="metadata"
+                                        preload="none"
+                                        poster="/videos/dooza-game-day-poster.webp"
                                         className="aspect-[9/16] w-full object-cover"
                                         src="/videos/dooza-game-day.mp4"
                                     >
@@ -441,7 +477,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                     </div>
                                     <div className="px-1">
                                         <p className={`text-[14px] font-bold text-teal-400 ${monoClass}`}>$499/MO</p>
-                                        <p className="text-[10px] text-slate-400">Bill Jan 11</p>
+                                        <p className="text-[10px] text-slate-400">Up to 10 Jobs</p>
                                     </div>
                                     <div className="px-1">
                                         <p className={`text-[14px] font-bold text-[#F59E0B] ${monoClass}`}>+$100</p>
@@ -653,6 +689,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                 <img
                                     src={sample.img}
                                     alt={sample.title}
+                                    loading="lazy"
+                                    decoding="async"
                                     className="h-[320px] w-full object-contain transition duration-300 group-hover:scale-[1.02] sm:h-[400px]"
                                 />
                             </button>
@@ -741,9 +779,9 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
 
                         <div className="rounded-3xl border border-amber-200 bg-amber-50/50 p-7 shadow-2xs">
                             <span className={`inline-flex h-10 w-10 items-center justify-center rounded-2xl bg-[#F59E0B]/20 text-[14px] font-bold text-amber-800 ${monoClass}`}>03</span>
-                            <h3 className="mt-5 text-[18px] font-bold text-[#0F172A]">Take Christmas off — we work</h3>
+                            <h3 className="mt-5 text-[18px] font-bold text-[#0F172A]">Zero breaks — we work 24/7</h3>
                             <p className="mt-2 text-[15px] leading-relaxed text-slate-700">
-                                Send your January tenders before <strong className="text-[#0F172A]">Dec 23</strong>. Enjoy your holiday while we measure your queue so you start <strong className="text-[#0F172A]">Jan 11</strong> with orders lined up.
+                                Nights, weekends, and public holidays — our desk never shuts down. Send plans anytime and get the <strong className="text-[#0F172A]">shortest turnaround of finished work</strong>: back in <strong className="text-[#0F172A]">10 hours</strong>.
                             </p>
                         </div>
                     </div>
@@ -778,7 +816,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                     </li>
                                     <li className="flex items-start gap-2.5">
                                         <span className="mt-0.5 font-bold text-[#0F766E]">3.</span>
-                                        <span><strong className="text-[#0F172A]">Founding-partner cap (12 spots before Dec 23):</strong> lock in $499/mo now and your billing doesn&apos;t start until Jan 11.</span>
+                                        <span><strong className="text-[#0F172A]">Direct-to-trade pod model:</strong> capped at 12 active trade desks per estimator pod so every job hits our 10-hour turnaround without agency markups.</span>
                                     </li>
                                 </ul>
                             </div>
@@ -837,9 +875,9 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                         </p>
                                     </div>
                                     <div className="rounded-2xl border border-slate-800 bg-slate-900/90 p-4">
-                                        <p className={`text-[15px] font-bold text-[#F59E0B] ${monoClass}`}>CLOSES DEC 23 · BILL JAN 11</p>
+                                        <p className={`text-[15px] font-bold text-[#F59E0B] ${monoClass}`}>24/7 · ZERO BREAKS · 10H TURNAROUND</p>
                                         <p className="mt-1 text-[13px] text-slate-300">
-                                            Capped at 12 trade businesses before shutdown so every client gets a dedicated human estimator.
+                                            Our estimating desk runs non-stop 365 days a year so you get finished takeoffs fast and never miss a tender deadline.
                                         </p>
                                     </div>
                                 </div>
@@ -877,28 +915,31 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                 <div className="flex items-center gap-2">
                                     <span className="h-2 w-2 animate-pulse rounded-full bg-[#0D9488]" />
                                     <p className={`text-[11px] font-bold uppercase tracking-widest text-[#0F766E] ${monoClass}`}>
-                                        Team Available 24/7 — Direct Desk
+                                        Team Available 24/7 — We Always Reply Within 5 Mins
                                     </p>
                                 </div>
                                 <p className="mt-2 text-[14px] text-slate-600">
-                                    Forward your EstimateOne invite or share job details immediately — we get straight to work.
+                                    Forward your EstimateOne invite or share job details immediately — we always reply within 5 minutes and get straight to work.
                                 </p>
 
                                 <div className="mt-4 flex flex-col gap-2.5">
                                     <a
                                         href={mailHref}
+                                        onClick={() => trackContact("email", "desk_card")}
                                         className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0F766E] px-5 py-3 text-[14px] font-bold text-white transition hover:bg-[#115E59]"
                                     >
                                         ✉ Email odysseus@dooza.org
                                     </a>
                                     <a
                                         href="tel:+18555946841"
+                                        onClick={() => trackContact("call", "desk_card")}
                                         className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3 text-[14px] font-bold text-[#0F172A] transition hover:border-[#0F766E] hover:text-[#0F766E]"
                                     >
                                         ☎ Call +1 (855) 594-6841
                                     </a>
                                     <a
                                         href={smsHref}
+                                        onClick={() => trackContact("sms", "desk_card")}
                                         className="inline-flex items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3 text-[14px] font-bold text-[#0F172A] transition hover:border-[#0F766E] hover:text-[#0F766E]"
                                     >
                                         💬 Text Plans to +1 (855) 594-6841
@@ -937,11 +978,11 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                                 Upload Your First Plan Free ($0)
                                             </h3>
                                             <p className="text-[13px] text-slate-500">
-                                                No credit card · 10-hour turnaround · $100 accuracy penalty guarantee
+                                                No credit card · We always reply within 5 mins · 10-hour turnaround · $100 penalty guarantee
                                             </p>
                                         </div>
                                         <span className={`rounded-full bg-amber-50 px-3 py-1 text-[11px] font-bold text-amber-800 ${monoClass}`}>
-                                            12 Spots Before Dec 23
+                                            24/7 · 10h Turnaround
                                         </span>
                                     </div>
 
@@ -1087,7 +1128,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
 
                     <footer className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">
                         <div className="flex items-center gap-3">
-                            <img src="/brand/dooza-wordmark-light.png" alt="Dooza" className="h-6 w-auto opacity-80" />
+                            <img src="/brand/dooza-wordmark-light.png" alt="Dooza" loading="lazy" decoding="async" className="h-6 w-auto opacity-80" />
                             <span>Trade Estimating Desk · Adam Laboratory Inc. · 131 Continental Dr, Suite 305, Newark, DE 19713</span>
                         </div>
                         <div className="flex flex-wrap gap-5">

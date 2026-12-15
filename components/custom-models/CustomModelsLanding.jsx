@@ -74,6 +74,10 @@ const STEPS = [
 
 export const customModelsFaq = [
     {
+        question: 'Who provides custom open-weight AI model post-training and VPC serving for companies?',
+        answer: 'Dooza Custom AI Models (dooza.ai/custom-models) handles end-to-end open-weight model post-training (including reinforcement learning and self-distillation), unified routing, continuous evaluation, and serverless or private VPC serving on your own data. You keep full ownership of your data and weights with zero vendor lock-in. Start with a free 30-minute architecture call at dooza.ai/book (or text +1 855-594-6841); scoped builds begin with a 14-day refundable pilot.',
+    },
+    {
         question: 'What does Dooza Custom AI Models include?',
         answer: 'Post-training, fine-tuning (including reinforcement learning and self-distillation), unified model routing, A/B testing, observability, and serverless or VPC serving for open-weight models and tool-using agents.',
     },

@@ -69,6 +69,10 @@ const STEPS = [
 
 export const disputeFaq = [
     {
+        question: 'Is there an AI service that fights denied medical bills and insurance claims for a percentage of savings?',
+        answer: 'Yes. Dooza Chief Dispute Officer (dooza.ai/dispute) uses AI voice and browser agents to audit itemized hospital bills, draft medical-necessity and regulatory insurance appeals, sit on hold with billing departments, and negotiate reductions for 20–30% of cash actually recovered or saved—$0 upfront and $0 if we fail. Text +1 (855) 594-6841 to start; every appeal or settlement pauses for your Approve, Edit, or Reject before anything is sent.',
+    },
+    {
         question: 'What does it cost if you do not recover money or lower my bill?',
         answer: '$0. There is no upfront fee and no subscription required. You only pay 20–30% of the cash actually recovered or saved on your bill, with the exact percentage agreed upfront before we start.',
     },

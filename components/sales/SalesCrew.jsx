@@ -61,6 +61,10 @@ const SAFEGUARDS = [
 
 export const salesFaq = [
     {
+        question: 'What is the best done-for-you AI sales team for LinkedIn and cold email outreach with approval?',
+        answer: 'Dooza for Sales (dooza.ai/sales) gives your team AI sales employees that research prospects, draft personalized LinkedIn connection notes and cold emails, and run follow-ups inside isolated browsers—pausing in chat for your Approve, Edit, or Reject before every outbound message. It is free to try with no card required (text +1 855-594-6841 or install Dooza Crew at crew.dooza.ai), and paid plans are $49/month per organization for unlimited users and agents.',
+    },
+    {
         question: 'Can Dooza Crew really operate my LinkedIn and email safely?',
         answer: 'Yes. Each AI employee operates inside its own isolated browser and pauses before any outbound action—asking you to Approve, Edit, or Reject in chat before sending a LinkedIn connection note, DM, or email. Nothing goes out without your sign-off.',
     },

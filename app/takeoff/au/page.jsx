@@ -2,12 +2,14 @@ import { Plus_Jakarta_Sans, JetBrains_Mono } from 'next/font/google';
 import { SITE_URL } from '@/lib/site';
 import AuTakeoffClient from '@/components/takeoff/AuTakeoffClient';
 
+export const dynamic = 'force-static';
+
 const sans = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400', '500', '600', '700', '800'], display: 'swap' });
 const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'], display: 'swap' });
 
 const URL = `${SITE_URL}/takeoff/au`;
 const TITLE = 'Trade Estimating Desk | 10-Hour Takeoffs | First Job Free | Dooza';
-const DESC = 'Dedicated commercial trade estimating desk. Take your Christmas break while we measure your Jan tenders in 10 hours. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, billing starts Jan 11.';
+const DESC = 'Dedicated 24/7 commercial trade estimating desk with zero breaks and 10-hour turnaround. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, $499/mo up to 10 jobs.';
 
 export const metadata = {
     title: { absolute: TITLE },
@@ -32,7 +34,7 @@ export const metadata = {
 const FAQS = [
     {
         q: 'Why is it $499/mo when most estimating bureaus charge $1,500–$3,000/mo?',
-        a: 'Three plain reasons: zero CBD office overhead, a quantities-first workflow without bloated QS consulting markups, and founding-partner pricing capped at 12 trade businesses before Dec 23. You still inspect your first full takeoff free ($0 upfront) before paying a cent.',
+        a: 'Three plain reasons: zero CBD office overhead, a quantities-first workflow without bloated QS consulting markups, and tight pod capacity (12 active trade desks per estimator pod) without agency middlemen. You still inspect your first full takeoff free ($0 upfront) before paying a cent.',
     },
     {
         q: 'How does the 100% Refund + $100 Mistake Penalty Guarantee work?',
@@ -43,8 +45,8 @@ const FAQS = [
         a: 'Yes. You are never bounced around a rotating pool. One named human estimator is assigned strictly to your company — they learn your exact waste %, exclusions, and NATSPEC/ANZSMM preferences. Start with raw quantities only so your margins stay private; once you trust your estimator, you can share your supplier codes and labour rates and they will remember and pre-price future jobs for you too.',
     },
     {
-        q: 'What does "Closes Dec 23 — Billing starts Jan 11" mean?',
-        a: 'Because every client gets a dedicated human estimator, we cap intake at 12 trade businesses before December 23. Go on your Christmas break while we measure your January tenders — lock in your $499/mo desk spot (up to 10 jobs/month) now and your paid billing cycle does not start until sites reopen on January 11. Cancel anytime.',
+        q: 'How fast do you deliver finished takeoffs, and do you close on weekends or holidays?',
+        a: 'We never close — we work 24/7, 365 days a year with zero breaks. Send your plans anytime (nights, weekends, or public holidays) and receive your colour-coded PDF and editable Excel quantity sheet back within 10 hours. Your first job is completely free ($0 upfront), then $499/month for up to 10 jobs/month, cancel anytime.',
     },
     {
         q: 'Which trades and software formats do you cover?',
@@ -75,7 +77,7 @@ const schemas = [
         },
         offers: [
             { '@type': 'Offer', name: 'First Live Takeoff Completely Free ($0 Upfront, 10h Turnaround)', price: '0', priceCurrency: 'AUD' },
-            { '@type': 'Offer', name: 'Dedicated Trade Estimating Desk (Up to 10 Jobs/Mo, Close Before Dec 23, Billing Jan 11)', price: '499', priceCurrency: 'AUD' },
+            { '@type': 'Offer', name: 'Dedicated Trade Estimating Desk (24/7 Zero Breaks, 10h Turnaround, Up to 10 Jobs/Mo)', price: '499', priceCurrency: 'AUD' },
         ],
     },
     {
