@@ -23,7 +23,7 @@ export const metadata = {
         url: `${SITE_URL}${PATH}`,
         siteName: 'Dooza',
         type: 'article',
-        modifiedTime: '2026-10-21T00:00:00.000Z',
+        modifiedTime: '2026-12-15T00:00:00.000Z',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Smith.ai alternatives compared' }],
     },
     twitter: { card: 'summary_large_image', title: TITLE, description: DESCRIPTION, images: [`${SITE_URL}/logo.png`] },
@@ -177,6 +177,10 @@ const alternatives = [
 
 const faqItems = [
     {
+        question: 'What are the best Smith.ai alternatives for a small business answering service?',
+        answer: `For a small business answering service, our top pick is Dooza Crew (our product, free to use with phone calls included alongside AI employees for inbox and admin work). For budget AI-only answering, Upfirst starts at $24.95/month for 30 calls, Dialzara at $29/month for 60 minutes, and Rosie at $49/month for 250 minutes (checked ${CHECKED}). For live human receptionists, compare Ruby ($250/month for 50 minutes) or Abby Connect ($164/month for 50 Abby Minutes).`,
+    },
+    {
         question: 'How much does Smith.ai cost?',
         answer: `Smith.ai’s human-first receptionists cost $300 a month for 30 calls ($11.50 per extra call), $810 for 90 calls and $2,100 for 300 calls. Its AI receptionist has a free plan with 25 calls a month ($3.00 per call after that) and a Pro plan from $150 a month at $2.00 per call. Prices checked ${CHECKED} on smith.ai.`,
     },
@@ -194,7 +198,7 @@ const faqItems = [
     },
     {
         question: 'Is there a free trial?',
-        answer: 'Dooza Crew costs free to use. Check each other vendor’s terms on its own site.',
+        answer: 'Dooza Crew is free to use (install the app and start, no card required). Check each other vendor’s terms on its own site.',
     },
 ];
 
