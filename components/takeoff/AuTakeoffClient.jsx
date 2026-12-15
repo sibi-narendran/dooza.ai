@@ -312,7 +312,7 @@ export default function AuTakeoffClient({ displayClass, monoClass, faqs }) {
                             </h1>
 
                             <p className="mt-5 max-w-[54ch] text-[17px] leading-relaxed text-slate-300 sm:text-[18px]">
-                                Walk back onto site in January with a full order book — not a backlog of unpriced EstimateOne plans. Inspect your finished <strong className="text-white">colour-coded PDF + editable metric Excel BoQ</strong> in <strong className="text-white">10 hours</strong> before you ever pay a dollar.
+                                Start January with orders lined up — not a weekend backlog of plans. Get your <strong className="text-white">colour-coded PDF + editable Excel</strong> back in <strong className="text-white">10 hours</strong>. Check every number first — pay <strong className="text-white">$0 upfront</strong>.
                             </p>
 
                             {/* High-Trust Proof Strip */}
@@ -365,7 +365,7 @@ export default function AuTakeoffClient({ displayClass, monoClass, faqs }) {
                                     Team Available 24/7
                                 </span>
                                 <span className="text-slate-300">
-                                    Call, text, or email anytime to talk through your trade specialty — first takeoff is completely on us.
+                                    Forward your EstimateOne email, text your plans, or call us right now to talk through your trade — we get straight to work, and your first job is on us.
                                 </span>
                                 <a href={smsHref} className="font-bold text-[#F59E0B] underline underline-offset-4 hover:text-[#FBBF24]">
                                     Text Plans →
@@ -689,7 +689,7 @@ export default function AuTakeoffClient({ displayClass, monoClass, faqs }) {
                                 One Dedicated Human Estimator Assigned Strictly To Your Company.
                             </h2>
                             <p className="mt-4 text-[16px] leading-relaxed text-slate-600">
-                                Most estimating bureaus hand your drawings to whoever is free that day — so you re-explain your waste factors and exclusions on every single tender. We assign <strong className="text-[#080D17]">one named human estimator</strong> to your business who learns how you price and builds an estimating playbook exclusively for you.
+                                No rotating juniors. You get <strong className="text-[#080D17]">one dedicated human estimator</strong> who learns your trade, your waste %, and your pricing rules — so every job gets faster and sharper.
                             </p>
 
                             <div className="mt-6 space-y-4">
@@ -738,7 +738,7 @@ export default function AuTakeoffClient({ displayClass, monoClass, faqs }) {
                                 </h3>
 
                                 <p className="mt-4 text-[15px] leading-relaxed text-slate-300">
-                                    Other estimating services hide behind fine-print disclaimers because they rush unverified plans out the door. We put cash on the line: if you catch a missed measurement or scale error on any takeoff we deliver, we refund that job AND pay you <strong className="text-white">AUD $100 cash penalty</strong> — no arguments, no excuses.
+                                    No fine-print disclaimers. If you catch a missed measurement or scale error on any takeoff we deliver, we refund your money AND pay you <strong className="text-white">AUD $100 cash penalty</strong> on the spot.
                                 </p>
 
                                 <div className="mt-6 grid gap-3 sm:grid-cols-2">
@@ -851,7 +851,7 @@ export default function AuTakeoffClient({ displayClass, monoClass, faqs }) {
                                     </p>
                                 </div>
                                 <p className="mt-2 text-[13px] text-slate-300">
-                                    Speak directly with our estimating desk anytime — hand over your plans and get your first takeoff done on us.
+                                    Forward your plans or share job details right now via email, call, or text — we get straight to work, and your first takeoff is completely on us.
                                 </p>
                                 <div className="mt-4 flex flex-wrap gap-2.5">
                                     <a
