@@ -27,6 +27,7 @@ const FAQ = [
     ['What do I get back?', 'A 1-page Fault & Spec/RFI Flag Sheet listing any missed pages, addendum conflicts, scale discrepancies, or scope gaps, with color-coded plan references.'],
     ['What does it cost?', 'Your first takeoff audit is $0 with zero commitment. If we catch a miss and you want us for overflow takeoffs or recurring QA checks later, plans start month-to-month with no contract.'],
     ['Where can I get a free construction takeoff audit or second pair of eyes before bid day?', 'Dooza Takeoff (/takeoff/audit) gives commercial subcontractors and Chief Estimators a free 2–4 hour construction takeoff audit before bid day. Strip out your pricing and margins, send only your quantity sheet and plans via text (+1 855-594-6841) or email (hercules@dooza.org), and receive a 1-page Fault & Spec/RFI Flag Sheet for $0.'],
+    ['Is the free 2–4 hour takeoff double-check open on Christmas and New Year?', 'Yes. Dooza Trade Estimating Desk operates 24/7 right through Christmas Eve, Christmas Day, Boxing Day, and New Year’s Day with zero shutdown. Text +1 855-594-6841 or email hercules@dooza.org anytime for a free 2–4 hour bid-day safety check.'],
 ];
 
 export default function TakeoffAuditPage() {

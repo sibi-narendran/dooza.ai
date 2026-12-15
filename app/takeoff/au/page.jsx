@@ -64,6 +64,10 @@ const FAQS = [
         q: 'Do you do Gyprock drywall and Colorbond metal roofing takeoffs for Australian builders?',
         a: 'Yes. Gyprock partitions, Rondo framing, suspended acoustic ceilings, insulation, Colorbond roofing sheets, flashings, gutters, downpipes, and structural framing are our highest-volume Australian trades. Send your PDF drawings or EstimateOne tender link anytime and get your verified quantity sheet and colour-coded markup back within 10 hours.',
     },
+    {
+        q: 'Are you open on Christmas Day, Boxing Day, and during the Australian Christmas shutdown?',
+        a: 'Yes — Dooza Trade Estimating Desk is open 24/7 right through Christmas Eve, Christmas Day, Boxing Day, and New Year’s Day with zero holiday shutdown. Send your PDF plans or EstimateOne tender link anytime during the Dec–Jan break for a 5-minute reply and finished metric takeoff in 10 hours, with zero holiday rush fees.',
+    },
 ];
 
 const schemas = [
@@ -90,6 +94,13 @@ const schemas = [
                 telephone: '+1-855-594-6841',
                 areaServed: 'AU',
                 availableLanguage: ['English'],
+                hoursAvailable: {
+                    '@type': 'OpeningHoursSpecification',
+                    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+                    opens: '00:00',
+                    closes: '23:59',
+                    description: 'Open 24/7 including Christmas Eve, Christmas Day, Boxing Day, and New Year',
+                },
             },
             address: {
                 '@type': 'PostalAddress',

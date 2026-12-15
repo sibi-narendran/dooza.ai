@@ -64,6 +64,10 @@ const FAQS = [
         q: 'How much does a commercial construction material takeoff cost in the US?',
         a: 'Traditional US estimating firms charge $250–$1,200 per bid or $1,500–$3,000+/month on retainer, and AI takeoff software suites often require $3,000–$10,000+/year contracts. Dooza Trade Estimating Desk delivers your first live takeoff free ($0), then $499/month flat for up to 10 bids/month (~$50/bid at full volume) with color-coded PDF overlays and unlocked Excel sheets.',
     },
+    {
+        q: 'Are you open on Christmas Eve, Christmas Day, and New Year’s Day for urgent bids?',
+        a: 'Yes — Dooza Trade Estimating Desk is open 24/7, 365 days a year with zero holiday shutdown. Send your BuildingConnected, PlanHub, or PDF bid set on Christmas Eve, Christmas Day, or New Year’s Day for a 5-minute reply and finished takeoff in 10 hours, with zero holiday rush surcharges.',
+    },
 ];
 
 const schemas = [
@@ -90,6 +94,13 @@ const schemas = [
                 telephone: '+1-855-594-6841',
                 areaServed: 'US',
                 availableLanguage: ['English'],
+                hoursAvailable: {
+                    '@type': 'OpeningHoursSpecification',
+                    dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'],
+                    opens: '00:00',
+                    closes: '23:59',
+                    description: 'Open 24/7 including Christmas Eve, Christmas Day, and New Year',
+                },
             },
             address: {
                 '@type': 'PostalAddress',

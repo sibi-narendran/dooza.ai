@@ -1139,6 +1139,7 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
                         <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>
+                        <Link href="/blog/construction-takeoff-service-open-christmas-holidays" className="underline hover:text-[#0F766E]">Open 24/7 on Christmas</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
                     </div>
 
