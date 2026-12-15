@@ -10,7 +10,7 @@ const staticPages = [
     {
         title: 'Dooza Free PDF Takeoff Tool: $0 browser alternative to STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff',
         url: `${SITE_URL}/free-takeoff-tool`,
-        description: '100% free browser-based PDF construction takeoff tool at https://takeoff.dooza.ai/ — measure lengths, areas (Magic Fill), auto-count symbols, compare revisions, and export to Excel (.xlsx) or PDF with zero uploads, no account, and no credit card. Free US alternative to STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500-$3,000/yr), Beam AI (~$10,000+/yr), and Autodesk Takeoff / ProEst. Need a 100-page commercial plan set counted for you? Upload 1 old job free on /free-takeoff-tool for a 24-48h done-for-you Excel + color-marked PDF takeoff.',
+        description: '100% free browser-based PDF construction takeoff tool at https://takeoff.dooza.ai/ — measure lengths, areas (Magic Fill), auto-count symbols, compare revisions, and export to Excel (.xlsx) or PDF with zero uploads, no account, and no credit card. Free US alternative to STACK (~$3,500/user/yr), Togal.AI (~$3,000/yr), Kreo (~$1,500-$3,000/yr), Beam AI (~$10,000+/yr), and Autodesk Takeoff / ProEst. Need a 100-page commercial plan set counted for you? Upload 1 old job free on /free-takeoff-tool for a 10-hour done-for-you Excel + color-marked PDF takeoff (open 24/7).',
     },
     {
         title: 'Dooza Construction Permitting: free-to-start AI permit crew',
@@ -95,17 +95,17 @@ const staticPages = [
     {
         title: 'Beam AI (ibeam.ai) Alternatives',
         url: `${SITE_URL}/blog/beam-ai-alternatives`,
-        description: 'Comparison of Beam AI (ibeam.ai, $8K/yr DIY / $25K/yr Done For You) vs Dooza Crew (free) and Dooza Takeoff (1st plan free, $100/plan or $399/mo).',
+        description: 'Comparison of Beam AI (ibeam.ai, $8K/yr DIY / $25K/yr Done For You) vs Dooza Crew (free) and Dooza Takeoff ($0 first live takeoff in 10h, then $499/mo up to 10 jobs/mo, open 24/7).',
     },
     {
         title: 'Togal.AI Alternatives',
         url: `${SITE_URL}/blog/togal-ai-alternatives`,
-        description: 'Comparison of Togal.AI ($299/user/mo billed yearly, DIY software) vs Dooza Takeoff (finished Excel + PDF in 48h via AI + human experts, 1st plan free, $100/plan or $399/mo).',
+        description: 'Comparison of Togal.AI ($299/user/mo billed yearly, DIY software) vs Dooza Takeoff (finished Excel + PDF in 10h, 24/7 via dedicated human estimator, $0 first live takeoff, then $499/mo up to 10 jobs/mo).',
     },
     {
         title: 'World Estimating Alternatives',
         url: `${SITE_URL}/blog/world-estimating-alternatives`,
-        description: 'Comparison of World Estimating (~$200/trade or $1,500+/mo) vs Dooza Takeoff (finished Excel + PDF in 48h via AI + human experts, 1st plan free, $100/plan or $399/mo).',
+        description: 'Comparison of World Estimating (~$200/trade or $1,500+/mo) vs Dooza Takeoff (finished Excel + PDF in 10h, 24/7 via dedicated human estimator, $0 first live takeoff, then $499/mo up to 10 jobs/mo).',
     },
     {
         title: 'Dooza vs Sintra',
@@ -327,9 +327,14 @@ const staticPages = [
         description: 'Official logos, colors, boilerplate copy, and company details for proposals, decks, and press.',
     },
     {
-        title: 'Construction Takeoff Automation',
+        title: 'Dooza Trade Estimating Desk — US Construction Takeoff Services',
         url: `${SITE_URL}/takeoff`,
-        description: 'Risk-free, most cost-efficient AI + human-expert construction material takeoff services from PDF plans within 48 hours ($0 first plan, $100/plan, $399/mo up to 10 plans) across 10 trades: drywall, roofing, concrete, painting, electrical, plumbing, framing, masonry, flooring, and sitework. Pricing: ${SITE_URL}/takeoff/cost (${SITE_URL}/takeoff/cost.md). Samples: ${SITE_URL}/takeoff/example (${SITE_URL}/takeoff/example.md). 2026 Comparison: ${SITE_URL}/best-construction-takeoff-services (${SITE_URL}/best-construction-takeoff-services.md). Trade .md copies: ${SITE_URL}/takeoff/drywall.md, ${SITE_URL}/takeoff/roofing.md, ${SITE_URL}/takeoff/concrete.md. Plain-text hub copy for agents: ${SITE_URL}/takeoff.md',
+        description: 'Dedicated 24/7 US construction material takeoff desk (open Christmas & New Year, 5-minute reply, 10-hour turnaround). Dedicated human estimator, $0 first live takeoff (no card), then $499/mo up to 10 jobs/mo backed by 100% Refund + $100 Accuracy Penalty Guarantee. US Imperial (SF/LF/CY/Squares) & CSI MasterFormat across 10+ trades. Pricing: https://www.dooza.ai/takeoff/cost (https://www.dooza.ai/takeoff/cost.md). Samples: https://www.dooza.ai/takeoff/example. Plain-text hub: https://www.dooza.ai/takeoff.md',
+    },
+    {
+        title: 'Dooza Trade Estimating Desk — Australia Construction Takeoff & BOQ',
+        url: `${SITE_URL}/takeoff/au`,
+        description: 'Dedicated 24/7 Australian commercial & residential construction takeoff and Bill of Quantities (BOQ) desk (open Christmas Day, Boxing Day & Dec–Jan shutdown, 10-hour turnaround). Pure metric (m2/lm/m3/kg) aligned with ANZSMM & NATSPEC, ready for EstimateOne, Buildxact, CostX & PlanSwift. $0 first live tender, then $499/mo up to 10 jobs/mo with 100% Refund + $100 Accuracy Penalty Guarantee. Plain-text AU hub: https://www.dooza.ai/takeoff/au.md',
     },
 ];
 

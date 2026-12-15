@@ -26,7 +26,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
 
     const tradeLabel = TRADES.find((t) => t.id === trade)?.label || 'Construction';
     const sizeObj = SIZES.find((s) => s.id === size) || SIZES[0];
-    const turnaround = rush ? 'Same-day rush' : '24–48h standard';
+    const turnaround = rush ? 'Priority 6-hour rush' : '10-hour standard (24/7)';
     const smsBody = encodeURIComponent(
         `Hi Dooza, I want a Free Zero-Risk Shadow Test for ${tradeLabel} (${sizeObj.label}, ${turnaround}).`
     );
@@ -41,7 +41,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                             Instant Takeoff Quote Calculator
                         </h2>
                         <span className="rounded-full bg-[#ECFDF5] px-3 py-1 text-xs font-semibold text-[#0F766E]">
-                            First Old Job Test: $0 (48h)
+                            First Live Takeoff: $0 (10h)
                         </span>
                     </div>
                     <p className="mt-1 text-sm text-[#4B5567]">
@@ -94,7 +94,7 @@ export default function TakeoffQuoteCalculator({ defaultTrade = 'drywall' }) {
                                         : 'border-[#CBD5E1] bg-white text-[#14213D]'
                                 }`}
                             >
-                                {rush ? '⚡ Same-day rush' : '24–48h standard'}
+                                {rush ? '⚡ Priority 6-hour rush' : '10-hour standard (24/7)'}
                             </button>
                         </div>
                     </div>

@@ -95,7 +95,7 @@ export default function TakeoffTurbine({ trade = 'construction' }) {
 
                             <rect x="575" y="155" width="171" height="40" rx="10" fill="#FFFFFF" stroke="#CBD5E1" strokeWidth="1.5" />
                             <circle cx="593" cy="175" r="5" fill="#14213D" />
-                            <text x="607" y="180" fill="#14213D" fontSize="13" fontWeight="600">Bid-Ready in 48h</text>
+                            <text x="607" y="180" fill="#14213D" fontSize="13" fontWeight="600">Bid-Ready in 10h</text>
                         </g>
                     </svg>
                 </div>
