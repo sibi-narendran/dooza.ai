@@ -93,6 +93,9 @@ export default function TakeoffPage({ pageKey }) {
                                     <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Try Free Test (Text)</a>
                                     <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email 1 Old Plan</a>
                                 </div>
+                                <p className="mt-2.5 text-[13px] text-[#475569]">
+                                    Email: <a href={mailHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">odysseus@dooza.org</a> · Text: <a href={smsHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">+1 (855) 594-6841</a>
+                                </p>
                             </div>
 
                             <dl className="mt-7 grid grid-cols-1 gap-4 border-t border-[#CBD5E1] pt-6 sm:grid-cols-3">
