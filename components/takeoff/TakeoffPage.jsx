@@ -45,12 +45,12 @@ export function takeoffMetadata(key) {
 export default function TakeoffPage({ pageKey }) {
     const p = TAKEOFF_PAGES[pageKey];
     const spec = p.trade === 'roofing' ? SPECIMENS.roofing : SPECIMENS.drywall;
-    const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I want to run a Free Zero-Risk Shadow Test on 1 past ${p.trade} plan set.`)}`;
-    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free Zero-Risk Shadow Test — ${p.trade} plan set`)}`;
+    const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I want to claim my free first ${p.trade} takeoff.`)}`;
+    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free First Takeoff — ${p.trade} plan set`)}`;
     const schema = [
         { '@context': 'https://schema.org', '@type': 'Service', name: p.h1.replace(/\. First Plan Free\./, ''), serviceType: 'Construction quantity takeoff', url: `${URL}${p.path}`, description: p.description, areaServed: { '@type': 'Country', name: 'United States' },
             provider: { '@type': 'Organization', name: 'Dooza', url: URL },
-            offers: [{ '@type': 'Offer', name: 'Free Zero-Risk Shadow Test (48h)', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Pay-Per-Bid Overflow (no contract)', price: '250', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Monthly Dedicated Capacity Retainer', price: '2000', priceCurrency: 'USD' }] },
+            offers: [{ '@type': 'Offer', name: 'First Takeoff Completely Free (Any Job, 48h)', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Pay-Per-Bid Overflow (no contract)', price: '250', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Monthly Dedicated Capacity Retainer', price: '2000', priceCurrency: 'USD' }] },
         { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ];
     const others = Object.entries(TAKEOFF_PAGES).filter(([k]) => k !== pageKey);
@@ -85,13 +85,13 @@ export default function TakeoffPage({ pageKey }) {
                             <p className="mt-4 max-w-[54ch] text-[18px] leading-relaxed text-[#334155]">{p.lead}</p>
 
                             <div className="mt-6 rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-4">
-                                <p className="text-[13px] font-bold uppercase tracking-wide text-[#0F766E]">Try Us Free on 1 Old Job ($0 · 48 Hours)</p>
+                                <p className="text-[13px] font-bold uppercase tracking-wide text-[#0F766E]">Your First Takeoff Is Completely Free ($0 · 48 Hours)</p>
                                 <p className="mt-1 text-[15px] leading-relaxed text-[#14213D]">
-                                    Send us 1 old set of plans you already priced last month. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — free. Compare our numbers to yours with zero risk.
+                                    Send us any set of plans — a live upcoming bid or an old job you want to double-check. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — completely free, no card required.
                                 </p>
                                 <div className="mt-4 flex flex-wrap items-center gap-3">
-                                    <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Try Free Test (Text)</a>
-                                    <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email 1 Old Plan</a>
+                                    <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Get First Takeoff Free (Text)</a>
+                                    <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email Your First Plan</a>
                                 </div>
                                 <p className="mt-2.5 text-[13px] text-[#475569]">
                                     Email: <a href={mailHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">odysseus@dooza.org</a> · Text: <a href={smsHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">+1 (855) 594-6841</a>
@@ -197,8 +197,8 @@ export default function TakeoffPage({ pageKey }) {
                 <div className="mx-auto max-w-6xl px-4 py-10 sm:px-6 sm:py-12">
                     <div className="grid gap-8 sm:grid-cols-3 sm:divide-x sm:divide-[#CBD5E1]">
                         <div className="sm:pr-6">
-                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>1. Send 1 old plan ($0)</p>
-                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email odysseus@dooza.org one old job you already priced. No card, no contract.</p>
+                            <p className={`text-lg font-bold text-[#14213D] ${D}`}>1. Send any plan set ($0)</p>
+                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email odysseus@dooza.org any job — a live bid or an old set of plans. Completely free, no card, no contract.</p>
                         </div>
                         <div className="sm:px-6">
                             <p className={`text-lg font-bold text-[#14213D] ${D}`}>2. We count &amp; check for traps</p>
@@ -306,8 +306,8 @@ export default function TakeoffPage({ pageKey }) {
                 </section>
 
                 <section className="mt-14 rounded-xl bg-[#14213D] p-6 text-white sm:p-8">
-                    <h2 className={`text-2xl font-bold text-white sm:text-3xl ${D}`}>Test us free on 1 old job</h2>
-                    <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Send us 1 old set of plans you already priced last month. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — free.</p>
+                    <h2 className={`text-2xl font-bold text-white sm:text-3xl ${D}`}>Your first takeoff is completely free</h2>
+                    <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Send us any set of plans — live bid or past job. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — completely free.</p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                         <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Try Free Test (Text)</a>
                         <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
