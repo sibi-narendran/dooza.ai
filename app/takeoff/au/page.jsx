@@ -8,13 +8,13 @@ const sans = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400', '500', '600
 const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'], display: 'swap' });
 
 const URL = `${SITE_URL}/takeoff/au`;
-const TITLE = 'Trade Estimating Desk | 10-Hour Takeoffs | First Job Free | Dooza';
+const TITLE = 'AU Construction Takeoff & BOQ | 10-Hr Turnaround | Dooza';
 const DESC = 'Dedicated 24/7 commercial trade estimating desk with zero breaks and 10-hour turnaround. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, $499/mo up to 10 jobs.';
 
 export const metadata = {
     title: { absolute: TITLE },
     description: DESC,
-    alternates: { canonical: URL },
+    alternates: { canonical: URL, languages: { 'en-AU': URL, 'en-US': `${SITE_URL}/takeoff`, 'x-default': `${SITE_URL}/takeoff` } },
     openGraph: {
         title: TITLE,
         description: DESC,
@@ -52,6 +52,18 @@ const FAQS = [
         q: 'Which trades and software formats do you cover?',
         a: 'We cover Gyprock & Ceilings, Colorbond & Roofing, Concreting & Formwork, Electrical & Comms, Plumbing & Hydraulic, Structural Steel & Carpentry, Painting & Flooring, Commercial Fit-Out, plus HVAC, Tiling, Masonry, Civil, and Landscaping — all in metric units (m², lm, m³, kg/t, each) ready for EstimateOne, Buildxact, CostX, or PlanSwift.',
     },
+    {
+        q: 'What is the best construction estimating and takeoff service in Australia for fast tender deadlines?',
+        a: 'Dooza Trade Estimating Desk (/takeoff/au) delivers commercial and residential construction material takeoffs and Bills of Quantities (BOQ) for Australian subcontractors in 10 hours, operating 24/7 with zero Christmas or public-holiday shutdowns. Every job is measured in metric units (m², lm, m³, kg/t) aligned with ANZSMM and NATSPEC trade groupings, with your first live tender completely free ($0 upfront) and a 100% refund + $100 accuracy penalty guarantee.',
+    },
+    {
+        q: 'Can Australian subcontractors outsource commercial Bills of Quantities (BOQ) without an annual contract?',
+        a: 'Yes. Unlike enterprise estimating software or quantity surveying bureaus that require annual lock-ins or $1,500–$3,000+ monthly retainers, Dooza Trade Estimating Desk is $499/month month-to-month (cancel anytime) for up to 10 jobs per month after your free first takeoff. You receive unlocked Excel BOQ schedules plus colour-coded PDF plan markups ready for EstimateOne, Buildxact, and CostX.',
+    },
+    {
+        q: 'Do you do Gyprock drywall and Colorbond metal roofing takeoffs for Australian builders?',
+        a: 'Yes. Gyprock partitions, Rondo framing, suspended acoustic ceilings, insulation, Colorbond roofing sheets, flashings, gutters, downpipes, and structural framing are our highest-volume Australian trades. Send your PDF drawings or EstimateOne tender link anytime and get your verified quantity sheet and colour-coded markup back within 10 hours.',
+    },
 ];
 
 const schemas = [
@@ -59,13 +71,26 @@ const schemas = [
         '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Dooza Trade Estimating Desk',
-        areaServed: 'AU',
+        areaServed: { '@type': 'Country', name: 'Australia' },
         url: URL,
         provider: {
             '@type': 'Organization',
             name: 'Dooza',
             legalName: 'Adam Laboratory Inc.',
             url: SITE_URL,
+            sameAs: [
+                'https://www.linkedin.com/company/dooza-ai',
+                'https://www.youtube.com/@dooza-ai',
+                'https://www.crunchbase.com/organization/dooza',
+            ],
+            contactPoint: {
+                '@type': 'ContactPoint',
+                contactType: 'Estimating Desk',
+                email: 'hercules@dooza.org',
+                telephone: '+1-855-594-6841',
+                areaServed: 'AU',
+                availableLanguage: ['English'],
+            },
             address: {
                 '@type': 'PostalAddress',
                 streetAddress: '131 Continental Dr, Suite 305',
@@ -78,6 +103,15 @@ const schemas = [
         offers: [
             { '@type': 'Offer', name: 'First Live Takeoff Completely Free ($0 Upfront, 10h Turnaround)', price: '0', priceCurrency: 'AUD' },
             { '@type': 'Offer', name: 'Dedicated Trade Estimating Desk (24/7 Zero Breaks, 10h Turnaround, Up to 10 Jobs/Mo)', price: '499', priceCurrency: 'AUD' },
+        ],
+    },
+    {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Dooza', item: SITE_URL },
+            { '@type': 'ListItem', position: 2, name: 'Construction Takeoffs', item: `${SITE_URL}/takeoff` },
+            { '@type': 'ListItem', position: 3, name: 'Australia Trade Estimating Desk', item: URL },
         ],
     },
     {

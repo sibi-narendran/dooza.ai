@@ -8,13 +8,13 @@ const sans = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400', '500', '600
 const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'], display: 'swap' });
 
 const URL = `${SITE_URL}/takeoff`;
-const TITLE = 'Trade Estimating Desk | 10-Hour Takeoffs | First Job Free | Dooza';
+const TITLE = 'US Construction Takeoff Service | 10-Hr Bids | Dooza';
 const DESC = 'Dedicated 24/7 US commercial trade estimating desk with zero breaks and 10-hour turnaround. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, $499/mo up to 10 bids.';
 
 export const metadata = {
     title: { absolute: TITLE },
     description: DESC,
-    alternates: { canonical: URL },
+    alternates: { canonical: URL, languages: { 'en-US': URL, 'en-AU': `${SITE_URL}/takeoff/au`, 'x-default': URL } },
     openGraph: {
         title: TITLE,
         description: DESC,
@@ -56,6 +56,14 @@ const FAQS = [
         q: 'Which US trades and software formats do you cover?',
         a: 'We cover Drywall & ACT Ceilings, Roofing & Siding, Concrete & Rebar, Electrical & Low-Voltage, Plumbing & Mechanical, Structural Steel & Framing, Painting & Flooring, Commercial TI & Build-Outs, plus Masonry, Sitework, Glazing, and Waterproofing — all in US Imperial units (SF, LF, CY, Squares, Tons) ready for BuildingConnected, PlanHub, Bluebeam Revu, or PlanSwift.',
     },
+    {
+        q: 'What is the best construction takeoff service for US subcontractors without an annual contract?',
+        a: 'Dooza Trade Estimating Desk (/takeoff) gives US commercial and residential subcontractors a dedicated human estimator with 10-hour turnaround, 24/7 holiday coverage, and zero annual contracts. Your first live bid is completely free ($0 upfront), followed by $499/month month-to-month for up to 10 bids/month, backed by a 100% refund + $100 accuracy penalty guarantee.',
+    },
+    {
+        q: 'How much does a commercial construction material takeoff cost in the US?',
+        a: 'Traditional US estimating firms charge $250–$1,200 per bid or $1,500–$3,000+/month on retainer, and AI takeoff software suites often require $3,000–$10,000+/year contracts. Dooza Trade Estimating Desk delivers your first live takeoff free ($0), then $499/month flat for up to 10 bids/month (~$50/bid at full volume) with color-coded PDF overlays and unlocked Excel sheets.',
+    },
 ];
 
 const schemas = [
@@ -63,13 +71,26 @@ const schemas = [
         '@context': 'https://schema.org',
         '@type': 'Service',
         name: 'Dooza Trade Estimating Desk (US)',
-        areaServed: 'US',
+        areaServed: { '@type': 'Country', name: 'United States' },
         url: URL,
         provider: {
             '@type': 'Organization',
             name: 'Dooza',
             legalName: 'Adam Laboratory Inc.',
             url: SITE_URL,
+            sameAs: [
+                'https://www.linkedin.com/company/dooza-ai',
+                'https://www.youtube.com/@dooza-ai',
+                'https://www.crunchbase.com/organization/dooza',
+            ],
+            contactPoint: {
+                '@type': 'ContactPoint',
+                contactType: 'Estimating Desk',
+                email: 'hercules@dooza.org',
+                telephone: '+1-855-594-6841',
+                areaServed: 'US',
+                availableLanguage: ['English'],
+            },
             address: {
                 '@type': 'PostalAddress',
                 streetAddress: '131 Continental Dr, Suite 305',
@@ -82,6 +103,14 @@ const schemas = [
         offers: [
             { '@type': 'Offer', name: 'First Live Takeoff Completely Free ($0 Upfront, 10h Turnaround)', price: '0', priceCurrency: 'USD' },
             { '@type': 'Offer', name: 'Dedicated Trade Estimating Desk (24/7 Zero Breaks, 10h Turnaround, Up to 10 Bids/Mo)', price: '499', priceCurrency: 'USD' },
+        ],
+    },
+    {
+        '@context': 'https://schema.org',
+        '@type': 'BreadcrumbList',
+        itemListElement: [
+            { '@type': 'ListItem', position: 1, name: 'Dooza', item: SITE_URL },
+            { '@type': 'ListItem', position: 2, name: 'US Trade Estimating Desk', item: URL },
         ],
     },
     {

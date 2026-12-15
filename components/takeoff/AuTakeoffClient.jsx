@@ -319,8 +319,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
             {/* Top Announcement Strip — Ink + Signal Amber */}
             <div className="bg-[#0F172A] text-white">
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center text-[12px] sm:text-[13px]">
-                    <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#F59E0B] ${monoClass}`}>
-                        <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F59E0B]" />
+                    <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B] px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-[#0F172A] shadow-sm ${monoClass}`}>
+                        <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#0F172A]" />
                         Open 24/7 Across Christmas &amp; New Year · Zero Shutdown
                     </span>
                     <span className="text-slate-200">
@@ -1126,7 +1126,15 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         ))}
                     </div>
 
-                    <footer className="mt-14 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">
+                    <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-slate-500">
+                        <span className="font-semibold text-slate-700">More estimating resources:</span>
+                        <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost Guide</Link>
+                        <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
+                        <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>
+                        <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
+                    </div>
+
+                    <footer className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">
                         <div className="flex items-center gap-3">
                             <img src="/brand/dooza-wordmark-light.png" alt="Dooza" loading="lazy" decoding="async" className="h-6 w-auto opacity-80" />
                             <span>Trade Estimating Desk · Adam Laboratory Inc. · 131 Continental Dr, Suite 305, Newark, DE 19713</span>

@@ -323,8 +323,8 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
             {/* Top Announcement Strip — Ink + Signal Amber */}
             <div className="bg-[#0F172A] text-white">
                 <div className="mx-auto flex max-w-6xl flex-wrap items-center justify-center gap-x-3 gap-y-1 px-4 py-2.5 text-center text-[12px] sm:text-[13px]">
-                    <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B]/20 px-2.5 py-0.5 text-[11px] font-bold uppercase tracking-wider text-[#F59E0B] ${monoClass}`}>
-                        <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#F59E0B]" />
+                    <span className={`inline-flex items-center gap-1.5 rounded-full bg-[#F59E0B] px-3 py-0.5 text-[11px] font-extrabold uppercase tracking-wider text-[#0F172A] shadow-sm ${monoClass}`}>
+                        <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-[#0F172A]" />
                         Open 24/7 Across Christmas &amp; New Year · Zero Shutdown
                     </span>
                     <span className="text-slate-200">
@@ -1139,6 +1139,7 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
                         <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>
+                        <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
                     </div>
 
                     <footer className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">
