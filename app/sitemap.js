@@ -380,9 +380,15 @@ export default async function sitemap() {
         },
         {
             url: `${SITE_URL}/takeoff`,
-            lastModified: pageDate('2026-11-13'),
+            lastModified: pageDate('2026-12-15'),
             changeFrequency: 'weekly',
             priority: 0.8,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au`,
+            lastModified: pageDate('2026-12-15'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
         },
         {
             url: `${SITE_URL}/free-takeoff-tool`,
