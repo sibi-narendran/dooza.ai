@@ -228,7 +228,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
     const formTradeObj = TRADES.find((t) => t.id === formTrade) || TRADES[0];
     const sample = SAMPLES[activeSample];
 
-    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free First Takeoff (${activeTrade.label}) — 10h Turnaround`)}`;
+    const mailHref = `mailto:hercules@dooza.org?subject=${encodeURIComponent(`Free First Takeoff (${activeTrade.label}) — 10h Turnaround`)}`;
     const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza Desk, I want to send plans for my free first ${activeTrade.label} takeoff (10h turnaround, 24/7 desk).`)}`;
 
     useEffect(() => {
@@ -291,7 +291,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
             const res = await fetch('/api/takeoff-lead', { method: 'POST', body: fd });
             const data = await res.json().catch(() => ({}));
             if (!res.ok || !data.ok) {
-                throw new Error(data.error || 'Could not submit right now. Please email odysseus@dooza.org directly.');
+                throw new Error(data.error || 'Could not submit right now. Please email hercules@dooza.org directly.');
             }
             try {
                 if (typeof window !== 'undefined' && window.gtag) {
@@ -423,7 +423,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                     onClick={() => trackContact("email", "hero")}
                                     className="inline-flex min-h-[52px] items-center justify-center gap-2 rounded-full border border-slate-300 bg-white px-5 py-3.5 text-[14px] font-bold text-[#0F172A] shadow-xs transition hover:border-[#0F766E] hover:text-[#0F766E]"
                                 >
-                                    ✉ Email odysseus@dooza.org
+                                    ✉ Email hercules@dooza.org
                                 </a>
                                 <a
                                     href="tel:+18555946841"
@@ -928,7 +928,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                         onClick={() => trackContact("email", "desk_card")}
                                         className="inline-flex items-center justify-center gap-2 rounded-full bg-[#0F766E] px-5 py-3 text-[14px] font-bold text-white transition hover:bg-[#115E59]"
                                     >
-                                        ✉ Email odysseus@dooza.org
+                                        ✉ Email hercules@dooza.org
                                     </a>
                                     <a
                                         href="tel:+18555946841"
@@ -961,8 +961,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                                     </p>
                                     <p className="mt-4 text-[14px] text-slate-500">
                                         Need to forward extra addenda? Email{' '}
-                                        <a href="mailto:odysseus@dooza.org" className="font-semibold text-[#0F766E] underline">
-                                            odysseus@dooza.org
+                                        <a href="mailto:hercules@dooza.org" className="font-semibold text-[#0F766E] underline">
+                                            hercules@dooza.org
                                         </a>
                                         .
                                     </p>
@@ -1132,7 +1132,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                             <span>Trade Estimating Desk · Adam Laboratory Inc. · 131 Continental Dr, Suite 305, Newark, DE 19713</span>
                         </div>
                         <div className="flex flex-wrap gap-5">
-                            <a href="mailto:odysseus@dooza.org" className="underline hover:text-[#0F172A]">odysseus@dooza.org</a>
+                            <a href="mailto:hercules@dooza.org" className="underline hover:text-[#0F172A]">hercules@dooza.org</a>
                             <a href="tel:+18555946841" className="underline hover:text-[#0F172A]">+1 (855) 594-6841</a>
                             <Link href="/privacy" className="underline hover:text-[#0F172A]">Privacy</Link>
                             <Link href="/terms" className="underline hover:text-[#0F172A]">Terms</Link>

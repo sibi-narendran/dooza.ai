@@ -46,7 +46,7 @@ export default function TakeoffPage({ pageKey }) {
     const p = TAKEOFF_PAGES[pageKey];
     const spec = p.trade === 'roofing' ? SPECIMENS.roofing : SPECIMENS.drywall;
     const smsHref = `sms:+18555946841?&body=${encodeURIComponent(`Hi Dooza, I want to claim my free first ${p.trade} takeoff.`)}`;
-    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent(`Free First Takeoff — ${p.trade} plan set`)}`;
+    const mailHref = `mailto:hercules@dooza.org?subject=${encodeURIComponent(`Free First Takeoff — ${p.trade} plan set`)}`;
     const schema = [
         { '@context': 'https://schema.org', '@type': 'Service', name: p.h1.replace(/\. First Plan Free\./, ''), serviceType: 'Construction quantity takeoff', url: `${URL}${p.path}`, description: p.description, areaServed: { '@type': 'Country', name: 'United States' },
             provider: { '@type': 'Organization', name: 'Dooza', url: URL },
@@ -96,7 +96,7 @@ export default function TakeoffPage({ pageKey }) {
                                     <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email Your First Plan</a>
                                 </div>
                                 <p className="mt-2.5 text-[13px] text-[#475569]">
-                                    Email: <a href={mailHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">odysseus@dooza.org</a> · Text: <a href={smsHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">+1 (855) 594-6841</a>
+                                    Email: <a href={mailHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">hercules@dooza.org</a> · Text: <a href={smsHref} className="font-semibold text-[#14213D] underline hover:text-[#0F766E]">+1 (855) 594-6841</a>
                                 </p>
                             </div>
 
@@ -200,7 +200,7 @@ export default function TakeoffPage({ pageKey }) {
                     <div className="grid gap-8 sm:grid-cols-3 sm:divide-x sm:divide-[#CBD5E1]">
                         <div className="sm:pr-6">
                             <p className={`text-lg font-bold text-[#14213D] ${D}`}>1. Send any plan set ($0)</p>
-                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email odysseus@dooza.org any job — a live bid or an old set of plans. Completely free, no card, no contract.</p>
+                            <p className="mt-1.5 text-[15px] leading-relaxed text-[#334155]">Text +1 (855) 594-6841 or email hercules@dooza.org any job — a live bid or an old set of plans. Completely free, no card, no contract.</p>
                         </div>
                         <div className="sm:px-6">
                             <p className={`text-lg font-bold text-[#14213D] ${D}`}>2. We count &amp; check for traps</p>
@@ -312,7 +312,7 @@ export default function TakeoffPage({ pageKey }) {
                     <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Send us any set of plans — live bid or past job. In 10 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — completely free.</p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                         <a href={smsHref} data-offer="takeoff-sms" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Try Free Test (Text)</a>
-                        <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
+                        <a href={mailHref} data-offer="takeoff-email" data-source={`${pageKey}-footer`} className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email hercules@dooza.org</a>
                     </div>
                     <p className="mt-6 border-t border-white/15 pt-4 text-[14px] text-[#CBD5E1]">Trades: {others.map(([k, o], i) => <span key={k}>{i ? ', ' : ''}<Link href={o.path} className="underline hover:text-white">{o.h1.replace(/\. First Plan Free\./, '')}</Link></span>)}</p>
                     <p className="mt-2 text-[14px] text-[#CBD5E1]">Free Tools: <Link href="/free-takeoff-tool" className="underline hover:text-white">Free PDF Takeoff Tool (Browser)</Link>, <Link href="/takeoff/audit" className="underline hover:text-white">Free 2–4h Blueprint Double-Check</Link> · Permitting: <Link href="/permits" className="underline hover:text-white">Construction Permitting Desk (First Permit Free)</Link>, <Link href="/permitflow-alternatives" className="underline hover:text-white">PermitFlow Alternatives</Link>, <Link href="/best-construction-takeoff-services" className="underline hover:text-white">Compare Construction Takeoff Services</Link></p>
@@ -321,7 +321,7 @@ export default function TakeoffPage({ pageKey }) {
                 <p className="mt-6 text-[13px] text-[#64748B]">Comparing DIY tools by trade before outsourcing? <a href="https://getninja.us/construction-takeoff-software" target="_blank" rel="noopener noreferrer" className="underline text-[#14213D]">GetNinja&apos;s construction takeoff software guide</a> compares Bluebeam, PlanSwift, On-Screen Takeoff, STACK, Togal.AI, and Kreo alongside when to hire an estimator.</p>
 
                 <footer className="mt-12 text-[13px] text-[#64748B]">
-                    Dooza is a brand of Adam Laboratory Inc., 1111b S Governors Ave Ste 34259, Dover, DE 19904. <a href="mailto:odysseus@dooza.org" className="underline">odysseus@dooza.org</a>, <Link href="/privacy" className="underline">Privacy</Link>, <Link href="/terms" className="underline">Terms</Link>.
+                    Dooza is a brand of Adam Laboratory Inc., 1111b S Governors Ave Ste 34259, Dover, DE 19904. <a href="mailto:hercules@dooza.org" className="underline">hercules@dooza.org</a>, <Link href="/privacy" className="underline">Privacy</Link>, <Link href="/terms" className="underline">Terms</Link>.
                 </footer>
             </section>
         </main>

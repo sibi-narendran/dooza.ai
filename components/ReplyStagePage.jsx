@@ -86,7 +86,7 @@ function Cta({ cfg, start, book }) {
 export default function ReplyStagePage({ cfg }) {
     const start = `mailto:${REPLY_EMAIL}?subject=${encodeURIComponent(cfg.startSubject)}&body=${encodeURIComponent(cfg.startBody || '')}`;
     const book = `/book?utm_source=website&utm_medium=cta&utm_campaign=booking&utm_content=${cfg.slug}`;
-    const fallback = cfg.fallbackEmail || 'odysseus@dooza.org';
+    const fallback = cfg.fallbackEmail || 'hercules@dooza.org';
     return (
         <>
             {schemasFor(cfg).map((s, i) => (

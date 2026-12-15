@@ -15,7 +15,7 @@ const TITLE = 'Certificates of Insurance for Agencies: 5 Free';
 const DESCRIPTION = 'Insurance agencies: email a certificate request with the policy or dec page and get a finished ACORD 25 back the same business day. You check and issue it. First 5 free, then $5 each.';
 const UPDATED_LABEL = 'October 16, 2026';
 const BOOK = '/book?utm_source=website&utm_medium=cta&utm_campaign=booking&utm_content=certificates-for-agencies';
-const FALLBACK_EMAIL = 'odysseus@dooza.org';
+const FALLBACK_EMAIL = 'hercules@dooza.org';
 const START = `mailto:${REPLY_EMAIL}?subject=${encodeURIComponent('Certificate request')}&body=${encodeURIComponent('Certificate holder name and address:\nWhat they need (limits, project or contract):\nAdditional insured / waiver wording (if any):\n\nPlease attach the policy or dec page.')}`;
 
 const SEND = [

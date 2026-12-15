@@ -1,5 +1,5 @@
 // /takeoff form (Sibi 2026-11-13 13:07 via Apollo; offer = Odysseus OFFERS.md T1). Plan upload -> Close lead + note + file.
-// Odysseus works these leads (odysseus@dooza.org). GA4 event takeoff_form_submit fires client side.
+// Odysseus works these leads (hercules@dooza.org). GA4 event takeoff_form_submit fires client side.
 import { closeFetch, STATUS_POTENTIAL, clean } from '../../../lib/agentHire';
 
 export const runtime = 'nodejs';
@@ -28,7 +28,7 @@ async function mailOdysseus(subject, content) {
         const r = await fetch('https://api.zohoagentinbox.in/api/v0.9/agents/Achilles/messages', {
             method: 'POST',
             headers: { Authorization: `Zoho-zapikey ${key}`, 'Content-Type': 'application/json' },
-            body: JSON.stringify({ fromAddress: 'achilles@dooza.org', toAddress: 'odysseus@dooza.org', subject, content, mailFormat: 'plaintext' }),
+            body: JSON.stringify({ fromAddress: 'achilles@dooza.org', toAddress: 'hercules@dooza.org', subject, content, mailFormat: 'plaintext' }),
         });
         if (!r.ok) console.error('takeoff-lead mail', r.status);
     } catch (e) { console.error('takeoff-lead mail', e.message); }

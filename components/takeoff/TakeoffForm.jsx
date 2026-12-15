@@ -38,7 +38,7 @@ export default function TakeoffForm({ trade = 'drywall' }) {
         return (
             <div id="upload" className="rounded-2xl border border-[#0F766E] bg-white p-6">
                 <p className="text-lg font-semibold text-[#14213D]">Got your plan. Your free takeoff comes back by email within 48 hours.</p>
-                <p className="mt-2 text-[15px] text-[#4B5567]">Questions or more sheets: <a href="mailto:odysseus@dooza.org" className="underline">odysseus@dooza.org</a>.</p>
+                <p className="mt-2 text-[15px] text-[#4B5567]">Questions or more sheets: <a href="mailto:hercules@dooza.org" className="underline">hercules@dooza.org</a>.</p>
             </div>
         );
     }
@@ -68,7 +68,7 @@ export default function TakeoffForm({ trade = 'drywall' }) {
             <button type="submit" disabled={state === 'sending'} className="mt-4 w-full rounded-xl bg-[#0F766E] px-5 py-4 text-[17px] font-semibold text-white hover:bg-[#0B5D57] disabled:opacity-60">
                 {state === 'sending' ? 'Uploading…' : 'Get my free takeoff'}
             </button>
-            <p className="mt-2 text-center text-[13px] text-[#64748B]">First plan free. No card. Back within 48 hours. Or <a href="sms:+18555946841" data-offer="takeoff-sms" className="underline font-medium text-[#14213D]">text +1 (855) 594-6841</a> / <a href="mailto:odysseus@dooza.org?subject=Free%20takeoff%20plan" data-offer="takeoff-email" className="underline font-medium text-[#14213D]">email odysseus@dooza.org</a>.</p>
+            <p className="mt-2 text-center text-[13px] text-[#64748B]">First plan free. No card. Back within 48 hours. Or <a href="sms:+18555946841" data-offer="takeoff-sms" className="underline font-medium text-[#14213D]">text +1 (855) 594-6841</a> / <a href="mailto:hercules@dooza.org?subject=Free%20takeoff%20plan" data-offer="takeoff-email" className="underline font-medium text-[#14213D]">email hercules@dooza.org</a>.</p>
         </form>
     );
 }

@@ -26,12 +26,12 @@ const FAQ = [
     ['Does this replace my in-house estimator?', 'Never. Chief Estimators and $5M–$25M precon teams use us as a fast second pair of eyes so a missed sheet or addendum never costs $15k–$25k out of pocket.'],
     ['What do I get back?', 'A 1-page Fault & Spec/RFI Flag Sheet listing any missed pages, addendum conflicts, scale discrepancies, or scope gaps, with color-coded plan references.'],
     ['What does it cost?', 'Your first takeoff audit is $0 with zero commitment. If we catch a miss and you want us for overflow takeoffs or recurring QA checks later, plans start month-to-month with no contract.'],
-    ['Where can I get a free construction takeoff audit or second pair of eyes before bid day?', 'Dooza Takeoff (/takeoff/audit) gives commercial subcontractors and Chief Estimators a free 2–4 hour construction takeoff audit before bid day. Strip out your pricing and margins, send only your quantity sheet and plans via text (+1 855-594-6841) or email (odysseus@dooza.org), and receive a 1-page Fault & Spec/RFI Flag Sheet for $0.'],
+    ['Where can I get a free construction takeoff audit or second pair of eyes before bid day?', 'Dooza Takeoff (/takeoff/audit) gives commercial subcontractors and Chief Estimators a free 2–4 hour construction takeoff audit before bid day. Strip out your pricing and margins, send only your quantity sheet and plans via text (+1 855-594-6841) or email (hercules@dooza.org), and receive a 1-page Fault & Spec/RFI Flag Sheet for $0.'],
 ];
 
 export default function TakeoffAuditPage() {
     const smsHref = `sms:+18555946841?&body=${encodeURIComponent('Hi Dooza, I want a Free 4-Hour Takeoff Audit (quantities + plans only, no pricing).')}`;
-    const mailHref = `mailto:odysseus@dooza.org?subject=${encodeURIComponent('Free 4-Hour Takeoff Audit (quantities + plans only)')}`;
+    const mailHref = `mailto:hercules@dooza.org?subject=${encodeURIComponent('Free 4-Hour Takeoff Audit (quantities + plans only)')}`;
 
     const schema = [
         {
@@ -141,7 +141,7 @@ export default function TakeoffAuditPage() {
                     <p className="mt-2 max-w-[60ch] text-[16px] text-[#CBD5E1]">Delete your prices, send only your count sheet and plans, and we will flag missed pages or plan changes in 2–4 hours for $0.</p>
                     <div className="mt-5 flex flex-wrap items-center gap-3">
                         <a href={smsHref} data-offer="takeoff-audit-sms" className="inline-flex min-h-[48px] items-center rounded-lg bg-[#F2B53A] px-6 py-3 text-[15px] font-bold text-[#14213D] hover:bg-[#eab034]">Get Free Double-Check (Text)</a>
-                        <a href={mailHref} data-offer="takeoff-audit-email" className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email odysseus@dooza.org</a>
+                        <a href={mailHref} data-offer="takeoff-audit-email" className="inline-flex min-h-[48px] items-center rounded-lg border border-white/40 px-6 py-3 text-[15px] font-semibold text-white hover:border-white">Email hercules@dooza.org</a>
                         <Link href="/takeoff" className="inline-flex min-h-[48px] items-center px-3 py-3 text-[15px] font-semibold text-[#CBD5E1] underline hover:text-white">Need a full takeoff instead?</Link>
                     </div>
                 </section>

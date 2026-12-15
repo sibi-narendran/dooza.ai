@@ -16,7 +16,7 @@ async function mailOdysseus(subject, content) {
         const r = await fetch('https://api.zohoagentinbox.in/api/v0.9/agents/Achilles/messages', {
             method: 'POST',
             headers: { Authorization: `Zoho-zapikey ${key}`, 'Content-Type': 'application/json' },
-            body: JSON.stringify({ fromAddress: 'achilles@dooza.org', toAddress: 'odysseus@dooza.org', subject, content, mailFormat: 'plaintext' }),
+            body: JSON.stringify({ fromAddress: 'achilles@dooza.org', toAddress: 'hercules@dooza.org', subject, content, mailFormat: 'plaintext' }),
         });
         if (!r.ok) console.error('in-lead mail', r.status);
     } catch (e) { console.error('in-lead mail', e.message); }
