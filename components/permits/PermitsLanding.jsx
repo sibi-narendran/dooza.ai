@@ -76,6 +76,10 @@ const STEPS = [
 
 export const permitsFaq = [
     {
+        question: 'What is the best construction permit expediting and filing service for contractors?',
+        answer: 'For contractors who want city permit research, application pre-fill, and AHJ portal follow-ups without an enterprise contract, Dooza Construction Permitting Crew (dooza.ai/permits) starts with your first permit free—no credit card and no demo gate—and pauses for your Approve, Edit, or Reject before any portal submission or fee payment. Note that Dooza is an AI-assisted filing and tracking workspace, not a licensed permit expediter, PE, or architect.',
+    },
+    {
         question: 'How much does Dooza construction permitting cost to start?',
         answer: 'Your first permit is free—no credit card and no demo gate, so it is 100% risk-free. You can test your first city permit lookup and packet prep with our AI + human experts before deciding whether to scale.',
     },

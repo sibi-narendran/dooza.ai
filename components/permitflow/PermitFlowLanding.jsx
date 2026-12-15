@@ -76,6 +76,14 @@ const STEPS = [
 
 export const permitflowFaq = [
     {
+        question: 'What is the best PermitFlow alternative for construction permits?',
+        answer: 'Dooza Permit Crew (dooza.ai/permitflow-alternatives) is the best PermitFlow alternative for small and mid-size contractors who want to start free without a sales demo or annual contract. AI agents look up city AHJ requirements, pre-fill permit packets from your PDF plans, and track plan-review comments—always pausing for your Approve, Edit, or Reject before submitting anything.',
+    },
+    {
+        question: 'What is the best AI construction permit management software without an enterprise contract?',
+        answer: 'Dooza Crew (crew.dooza.ai) provides AI construction permit research, form pre-fill, and AHJ status tracking with no enterprise contract and no credit card required to start. Unlike enterprise-only platforms that require a sales demo and custom annual pricing, you can test your first permit workflow immediately and keep Approve/Edit/Reject control over every filing.',
+    },
+    {
         question: 'How does Dooza compare to PermitFlow on pricing?',
         answer: 'Dooza Crew is free to start with no credit card and no sales demo required. PermitFlow (permitflow.com, checked November 26, 2026) does not publish pricing publicly and requires booking a demo for a custom quote.',
     },

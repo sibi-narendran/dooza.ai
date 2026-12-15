@@ -43,6 +43,14 @@ export const metadata = {
 
 const faqData = [
     {
+        question: 'What are the best Sintra AI alternatives in 2026?',
+        answer: 'The best Sintra AI alternatives in 2026 are Dooza Crew (our product, free to start with no credit card and Approve/Edit/Reject before sending or paying), Marblism (from $24/month billed yearly), Lindy AI (workflow-based AI teammate with 1,500+ integrations), Motion (AI scheduling and tasks), Cubeo AI (free tier with 100 credits/month), NoimosAI, and Relevance AI (enterprise). If you want a done-for-you AI admin assistant checked by a real person, Dooza Managed is free for 7 days, then $200/month.',
+    },
+    {
+        question: 'What is the best free alternative to Sintra AI?',
+        answer: 'Dooza Crew (our product, crew.dooza.ai) is the best free alternative to Sintra AI for small businesses: it is free to start with no credit card required, has no monthly credit cap like Sintra\'s 250-credit limit, and pauses for your Approve, Edit, or Reject before sending emails, submitting forms, or making payments. Cubeo AI also offers a free tier with 100 credits per month.',
+    },
+    {
         question: 'What is the best alternative to Sintra AI?',
         answer: 'For a small business, our top pick is Dooza Crew (our product): free to use, and before it clicks Send or Pay it asks you to Approve, Edit or Reject in chat. If you want it done for you, Dooza Managed is an AI admin assistant checked by a real person: first 7 days free, then $200/month. Marblism starts at $24/mo on a yearly plan. Lindy AI is a Slack-based AI teammate that lists 1,500+ integrations on its pricing page (checked October 7, 2026). If you want the lowest price and are happy to run the AI yourself, Sintra\'s own 12-month plan ($15.60/mo) is hard to beat.',
     },
