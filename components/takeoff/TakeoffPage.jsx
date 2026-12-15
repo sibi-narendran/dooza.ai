@@ -86,9 +86,11 @@ export default function TakeoffPage({ pageKey }) {
 
                             <div className="mt-6 rounded-xl border border-[#CBD5E1] bg-[#F8FAFC] p-4">
                                 <p className="text-[13px] font-bold uppercase tracking-wide text-[#0F766E]">Your First Takeoff Is Completely Free ($0 · 48 Hours)</p>
-                                <p className="mt-1 text-[15px] leading-relaxed text-[#14213D]">
-                                    Send us any set of plans — a live upcoming bid or an old job you want to double-check. In 48 hours, we send back the color-marked plans, Excel count sheet, and a list of anything missing — completely free, no card required.
-                                </p>
+                                <ul className="mt-2 space-y-1 text-[15px] text-[#14213D]">
+                                    <li>✓ <strong>Any job</strong> — live bid or past job</li>
+                                    <li>✓ <strong>Back in 48 hours</strong> — marked plans + Excel count + missing items</li>
+                                    <li>✓ <strong>$0</strong> — no card, no contract</li>
+                                </ul>
                                 <div className="mt-4 flex flex-wrap items-center gap-3">
                                     <a href={smsHref} data-offer="takeoff-sms" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg bg-[#14213D] px-6 py-3 text-[15px] font-semibold text-white transition-colors hover:bg-[#0F766E]">Get First Takeoff Free (Text)</a>
                                     <a href={mailHref} data-offer="takeoff-email" data-source={pageKey} className="inline-flex min-h-[48px] items-center rounded-lg border border-[#14213D] bg-white px-6 py-3 text-[15px] font-semibold text-[#14213D] transition-colors hover:border-[#0F766E] hover:text-[#0F766E]">Email Your First Plan</a>
