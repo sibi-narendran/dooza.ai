@@ -1140,6 +1140,9 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
                         <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>
                         <Link href="/blog/construction-takeoff-service-open-christmas-holidays" className="underline hover:text-[#0F766E]">Open 24/7 on Christmas</Link>
+                        <Link href="/blog/bluebeam-vs-planswift-vs-outsourced-takeoffs-2026" className="underline hover:text-[#0F766E]">Bluebeam vs. PlanSwift</Link>
+                        <Link href="/blog/stack-vs-on-screen-takeoff-vs-outsourced-takeoffs-2026" className="underline hover:text-[#0F766E]">STACK vs. OST</Link>
+                        <Link href="/free-takeoff-tool" className="underline hover:text-[#0F766E]">Free PDF Tool</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
                     </div>
 

@@ -1133,6 +1133,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>
                         <Link href="/blog/construction-takeoff-service-open-christmas-holidays" className="underline hover:text-[#0F766E]">Open 24/7 on Christmas</Link>
                         <Link href="/blog/construction-estimating-boq-services-australia-2026" className="underline hover:text-[#0F766E]">AU BOQ Guide</Link>
+                        <Link href="/blog/buildxact-vs-costx-vs-outsourced-takeoffs-australia-2026" className="underline hover:text-[#0F766E]">Buildxact vs. CostX</Link>
+                        <Link href="/blog/quantity-surveyor-cost-vs-outsourced-estimating-australia-2026" className="underline hover:text-[#0F766E]">QS Cost vs. Desk</Link>
                         <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
                     </div>
 
