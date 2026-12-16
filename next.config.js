@@ -123,6 +123,18 @@ const nextConfig = {
         ],
       },
       {
+        source: '/takeoff',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400' },
+        ],
+      },
+      {
+        source: '/takeoff/:path*',
+        headers: [
+          { key: 'Cache-Control', value: 'public, max-age=300, s-maxage=3600, stale-while-revalidate=86400' },
+        ],
+      },
+      {
         source: '/demo/:path*',
         headers: [
           { key: 'Content-Security-Policy', value: demoCspHeader },

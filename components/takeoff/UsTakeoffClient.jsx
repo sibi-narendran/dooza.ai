@@ -385,8 +385,8 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                             </div>
 
                             <h1 className="mt-5 text-[38px] font-extrabold leading-[1.06] tracking-tight text-[#0F172A] sm:text-[50px] lg:text-[56px]">
-                                Send plans anytime.{' '}
-                                <span className="text-[#0F766E]">Finished takeoffs in 10 hours.</span>
+                                Construction Takeoff Service:{' '}
+                                <span className="text-[#0F766E]">Finished bids in 10 hours.</span>
                             </h1>
 
                             <p className="mt-5 max-w-[52ch] text-[18px] leading-relaxed text-slate-600">
@@ -1149,7 +1149,9 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/kreo-takeoff-alternatives-2026" className="underline hover:text-[#0F766E]">Kreo Alternatives</Link>
                         <Link href="/blog/procore-estimating-alternatives-2026" className="underline hover:text-[#0F766E]">Procore Estimating Alternatives</Link>
                         <Link href="/free-takeoff-tool" className="underline hover:text-[#0F766E]">Free PDF Tool</Link>
+                        <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free BoQ Templates</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
+                        <Link href="/takeoff/uk" className="underline hover:text-[#0F766E]">UK Desk (£399/mo)</Link>
                     </div>
 
                     <footer className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">

@@ -385,6 +385,18 @@ export default async function sitemap() {
             priority: 0.8,
         },
         {
+            url: `${SITE_URL}/takeoff/uk`,
+            lastModified: new Date('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/templates`,
+            lastModified: new Date('2026-12-16'),
+            changeFrequency: 'monthly',
+            priority: 0.85,
+        },
+        {
             url: `${SITE_URL}/takeoff/au`,
             lastModified: pageDate('2026-12-16'),
             changeFrequency: 'weekly',

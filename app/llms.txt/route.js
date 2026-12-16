@@ -337,6 +337,16 @@ const staticPages = [
         description: 'Dedicated 24/7 Australian commercial & residential construction takeoff and Bill of Quantities (BOQ) desk (open Christmas Day, Boxing Day & Dec–Jan shutdown, 10-hour turnaround). Pure metric (m2/lm/m3/kg) aligned with ANZSMM & NATSPEC, ready for EstimateOne, Buildxact, CostX & PlanSwift. $0 first live tender, then $499/mo up to 10 jobs/mo with 100% Refund + $100 Accuracy Penalty Guarantee. Plain-text AU hub: https://www.dooza.ai/takeoff/au.md',
     },
     {
+        title: 'Dooza Trade Estimating Desk — UK Construction Takeoff & BOQ',
+        url: `${SITE_URL}/takeoff/uk`,
+        description: 'Dedicated 24/7 UK subcontractor construction takeoff and RICS NRM2 / SMM7 Bill of Quantities (BOQ) desk (open Christmas & New Year, 10-hour turnaround). Pure metric (m2/lm/m3/kg/nr) aligned with NRM2 & NBS. £0 first live tender, then £399/mo flat up to 10 jobs/mo with 100% Refund + £80 Accuracy Penalty Guarantee. Plain-text UK hub: https://www.dooza.ai/takeoff/uk.md',
+    },
+    {
+        title: 'Free Construction Takeoff & Excel BoQ Templates (US CSI, UK NRM2, AU ANZSMM)',
+        url: `${SITE_URL}/takeoff/templates`,
+        description: 'Free unlocked Excel Bill of Quantities (BoQ) takeoff templates with blank pricing columns + real marked-up PDF samples for US CSI MasterFormat, UK RICS NRM2, and Australian ANZSMM/NATSPEC — zero email gate.',
+    },
+    {
         title: 'AU Gyprock & Ceilings Takeoff',
         url: `${SITE_URL}/takeoff/au/gyprock-ceilings`,
         description: 'Metric m2/lm Gyprock plasterboard, Aquachek, Soundchek, FRL partitions & Rondo ceiling takeoffs for Australian subbies in 10h ($0 first job, $499/mo, 24/7).',

@@ -381,8 +381,8 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                             </div>
 
                             <h1 className="mt-5 text-[38px] font-extrabold leading-[1.06] tracking-tight text-[#0F172A] sm:text-[50px] lg:text-[56px]">
-                                Send plans anytime.{' '}
-                                <span className="text-[#0F766E]">Finished takeoffs in 10 hours.</span>
+                                Australian Construction Takeoff &amp; BOQ Service{' '}
+                                <span className="text-[#0F766E]">in 10 hours.</span>
                             </h1>
 
                             <p className="mt-5 max-w-[52ch] text-[18px] leading-relaxed text-slate-600">
@@ -1151,7 +1151,9 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/buildxact-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Buildxact Alternatives</Link>
                         <Link href="/blog/buildsoft-cubit-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Cubit Alternatives</Link>
                         <Link href="/blog/groundplan-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Groundplan Alternatives</Link>
+                        <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free BoQ Templates</Link>
                         <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
+                        <Link href="/takeoff/uk" className="underline hover:text-[#0F766E]">UK Estimating Desk (£399/mo)</Link>
                     </div>
 
                     <footer className="mt-10 flex flex-wrap items-center justify-between gap-4 border-t border-slate-200 pt-6 text-[13px] text-slate-500">

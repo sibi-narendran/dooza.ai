@@ -14,7 +14,7 @@ const DESC = 'Dedicated 24/7 US commercial trade estimating desk with zero break
 export const metadata = {
     title: { absolute: TITLE },
     description: DESC,
-    alternates: { canonical: URL, languages: { 'en-US': URL, 'en-AU': `${SITE_URL}/takeoff/au`, 'x-default': URL } },
+    alternates: { canonical: URL, languages: { 'en-US': URL, 'en-AU': `${SITE_URL}/takeoff/au`, 'en-GB': `${SITE_URL}/takeoff/uk`, 'x-default': URL } },
     openGraph: {
         title: TITLE,
         description: DESC,
