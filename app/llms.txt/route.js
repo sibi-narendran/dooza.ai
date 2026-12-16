@@ -336,6 +336,26 @@ const staticPages = [
         url: `${SITE_URL}/takeoff/au`,
         description: 'Dedicated 24/7 Australian commercial & residential construction takeoff and Bill of Quantities (BOQ) desk (open Christmas Day, Boxing Day & Dec–Jan shutdown, 10-hour turnaround). Pure metric (m2/lm/m3/kg) aligned with ANZSMM & NATSPEC, ready for EstimateOne, Buildxact, CostX & PlanSwift. $0 first live tender, then $499/mo up to 10 jobs/mo with 100% Refund + $100 Accuracy Penalty Guarantee. Plain-text AU hub: https://www.dooza.ai/takeoff/au.md',
     },
+    {
+        title: 'AU Gyprock & Ceilings Takeoff',
+        url: `${SITE_URL}/takeoff/au/gyprock-ceilings`,
+        description: 'Metric m2/lm Gyprock plasterboard, Aquachek, Soundchek, FRL partitions & Rondo ceiling takeoffs for Australian subbies in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Colorbond & Metal Roofing Takeoff',
+        url: `${SITE_URL}/takeoff/au/colorbond-roofing`,
+        description: 'Pitch-adjusted Colorbond Trimdek, Klip-Lok & Custom Orb sheeting, flashings, box gutters & Anticon blanket takeoffs in Australia in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Concrete, Formwork & Rio Takeoff',
+        url: `${SITE_URL}/takeoff/au/concrete-formwork`,
+        description: 'Metric m3 concrete pours by MPa, edge formwork & SL82/SL92 mesh / N12-N20 bar schedules for Australian concreters in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Commercial Electrical Takeoff',
+        url: `${SITE_URL}/takeoff/au/electrical`,
+        description: 'Symbol-by-symbol LED luminaire, GPO, switchboard & metric cable tray takeoffs for Australian electrical contractors in 10h ($0 first job, $499/mo, 24/7).',
+    },
 ];
 
 const productPages = [

@@ -1127,7 +1127,12 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                     </div>
 
                     <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-slate-500">
-                        <span className="font-semibold text-slate-700">More estimating resources:</span>
+                        <span className="font-semibold text-slate-700">AU trade pages:</span>
+                        <Link href="/takeoff/au/gyprock-ceilings" className="underline hover:text-[#0F766E]">Gyprock &amp; Ceilings</Link>
+                        <Link href="/takeoff/au/colorbond-roofing" className="underline hover:text-[#0F766E]">Colorbond Roofing</Link>
+                        <Link href="/takeoff/au/concrete-formwork" className="underline hover:text-[#0F766E]">Concrete &amp; Formwork</Link>
+                        <Link href="/takeoff/au/electrical" className="underline hover:text-[#0F766E]">Electrical &amp; Comms</Link>
+                        <span className="font-semibold text-slate-700">Guides:</span>
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost Guide</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
                         <Link href="/takeoff/example" className="underline hover:text-[#0F766E]">More Samples</Link>

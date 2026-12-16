@@ -386,7 +386,31 @@ export default async function sitemap() {
         },
         {
             url: `${SITE_URL}/takeoff/au`,
-            lastModified: pageDate('2026-12-15'),
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/gyprock-ceilings`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/colorbond-roofing`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/concrete-formwork`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/electrical`,
+            lastModified: pageDate('2026-12-16'),
             changeFrequency: 'weekly',
             priority: 0.9,
         },

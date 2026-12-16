@@ -37,9 +37,20 @@ const SPECIMENS = {
     },
 };
 
+const AU_EQUIV = {
+    drywall: '/takeoff/au/gyprock-ceilings',
+    roofing: '/takeoff/au/colorbond-roofing',
+    concrete: '/takeoff/au/concrete-formwork',
+    electrical: '/takeoff/au/electrical',
+};
+
 export function takeoffMetadata(key) {
     const p = TAKEOFF_PAGES[key];
-    return { title: p.title, description: p.description, alternates: { canonical: `${URL}${p.path}` }, openGraph: { title: p.title, description: p.description, url: `${URL}${p.path}`, type: 'website' } };
+    const auPath = AU_EQUIV[key];
+    const alternates = auPath
+        ? { canonical: `${URL}${p.path}`, languages: { 'en-US': `${URL}${p.path}`, 'en-AU': `${URL}${auPath}`, 'x-default': `${URL}${p.path}` } }
+        : { canonical: `${URL}${p.path}` };
+    return { title: p.title, description: p.description, alternates, openGraph: { title: p.title, description: p.description, url: `${URL}${p.path}`, type: 'website' } };
 }
 
 export default function TakeoffPage({ pageKey }) {
@@ -50,7 +61,7 @@ export default function TakeoffPage({ pageKey }) {
     const schema = [
         { '@context': 'https://schema.org', '@type': 'Service', name: p.h1.replace(/\. First Plan Free\./, ''), serviceType: 'Construction quantity takeoff', url: `${URL}${p.path}`, description: p.description, areaServed: { '@type': 'Country', name: 'United States' },
             provider: { '@type': 'Organization', name: 'Dooza', url: URL },
-            offers: [{ '@type': 'Offer', name: 'First Takeoff Completely Free (Any Job, 10h)', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Pay-Per-Bid Overflow (no contract)', price: '250', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Monthly Dedicated Capacity Retainer', price: '2000', priceCurrency: 'USD' }] },
+            offers: [{ '@type': 'Offer', name: 'First Live Takeoff Completely Free ($0 Upfront, 10h Turnaround)', price: '0', priceCurrency: 'USD' }, { '@type': 'Offer', name: 'Dedicated Trade Estimating Desk (24/7 Zero Breaks, 10h Turnaround, Up to 10 Jobs/Mo)', price: '499', priceCurrency: 'USD' }] },
         { '@context': 'https://schema.org', '@type': 'FAQPage', mainEntity: p.faq.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ];
     const others = Object.entries(TAKEOFF_PAGES).filter(([k]) => k !== pageKey);
