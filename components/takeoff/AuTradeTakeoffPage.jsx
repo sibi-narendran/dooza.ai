@@ -342,6 +342,8 @@ export default function AuTradeTakeoffPage({ slug }) {
                         {' · '}
                         <Link href="/blog/groundplan-vs-buildxact-vs-outsourced-takeoffs-australia-2026" className="underline hover:text-white">Groundplan vs. Buildxact</Link>
                         {' · '}
+                        <Link href="/blog/buildxact-alternatives-australia-2026" className="underline hover:text-white">Buildxact Alternatives</Link>
+                        {' · '}
                         <Link href="/blog/quantity-surveyor-cost-vs-outsourced-estimating-australia-2026" className="underline hover:text-white">QS Cost vs. Desk</Link>
                         {' · '}
                         <Link href={p.usPath} className="underline hover:text-white">US Imperial Version</Link>
