@@ -1150,6 +1150,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/groundplan-vs-buildxact-vs-outsourced-takeoffs-australia-2026" className="underline hover:text-[#0F766E]">Groundplan vs. Buildxact</Link>
                         <Link href="/blog/buildxact-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Buildxact Alternatives</Link>
                         <Link href="/blog/buildsoft-cubit-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Cubit Alternatives</Link>
+                        <Link href="/blog/groundplan-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Groundplan Alternatives</Link>
                         <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
                     </div>
 

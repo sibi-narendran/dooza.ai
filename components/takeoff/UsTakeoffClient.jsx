@@ -1146,6 +1146,8 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/stack-vs-on-screen-takeoff-vs-outsourced-takeoffs-2026" className="underline hover:text-[#0F766E]">STACK vs. OST</Link>
                         <Link href="/blog/stack-takeoff-alternatives-2026" className="underline hover:text-[#0F766E]">STACK Alternatives</Link>
                         <Link href="/blog/on-screen-takeoff-alternatives-2026" className="underline hover:text-[#0F766E]">OST Alternatives</Link>
+                        <Link href="/blog/kreo-takeoff-alternatives-2026" className="underline hover:text-[#0F766E]">Kreo Alternatives</Link>
+                        <Link href="/blog/procore-estimating-alternatives-2026" className="underline hover:text-[#0F766E]">Procore Estimating Alternatives</Link>
                         <Link href="/free-takeoff-tool" className="underline hover:text-[#0F766E]">Free PDF Tool</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
                     </div>
