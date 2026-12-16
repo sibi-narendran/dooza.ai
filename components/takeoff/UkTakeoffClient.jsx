@@ -1136,6 +1136,9 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/uk/brickwork-masonry" className="underline hover:text-[#0F766E]">Brickwork &amp; Masonry</Link>
                         <Link href="/takeoff/uk/painting-decorating" className="underline hover:text-[#0F766E]">Painting &amp; Decorating</Link>
                         <Link href="/takeoff/uk/flooring" className="underline hover:text-[#0F766E]">Flooring &amp; Tiling</Link>
+                        <Link href="/takeoff/uk/carpentry-joinery" className="underline hover:text-[#0F766E]">Carpentry &amp; Joinery</Link>
+                        <Link href="/takeoff/uk/groundworks-civils" className="underline hover:text-[#0F766E]">Groundworks &amp; Civils</Link>
+                        <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free NRM2 Templates (.xlsx)</Link>
                         <span className="font-semibold text-slate-700">Guides:</span>
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost Guide</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>

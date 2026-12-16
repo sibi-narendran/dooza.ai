@@ -56,9 +56,11 @@ const UK_EQUIV = {
     concrete: '/takeoff/uk/concrete-groundworks',
     electrical: '/takeoff/uk/electrical',
     plumbing: '/takeoff/uk/plumbing-mechanical',
+    framing: '/takeoff/uk/carpentry-joinery',
     painting: '/takeoff/uk/painting-decorating',
     flooring: '/takeoff/uk/flooring',
     masonry: '/takeoff/uk/brickwork-masonry',
+    sitework: '/takeoff/uk/groundworks-civils',
 };
 
 export function takeoffMetadata(key) {

@@ -439,6 +439,18 @@ export default async function sitemap() {
             priority: 0.9,
         },
         {
+            url: `${SITE_URL}/takeoff/uk/carpentry-joinery`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/uk/groundworks-civils`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/takeoff/templates`,
             lastModified: new Date('2026-12-16'),
             changeFrequency: 'monthly',
