@@ -31,27 +31,27 @@ import {
 const faqData = [
     {
         question: "What is the best Revid AI alternative?",
-        answer: "It depends on what you need. If you want a self-serve tool that turns prompts, links, and social posts into short-form videos and auto-publishes them to YouTube, TikTok, and Instagram, Revid itself is hard to beat, and Fliki, OpusClip, and Predis.ai are close alternatives. Dooza is the alternative for businesses that want the work done for them: Dooza engineers set up AI employees for social video, SEO, email and sales, and nothing goes out without your approval."
+        answer: "It depends on what you need. For pure self-serve short-form video generation and auto-publishing, Fliki, OpusClip, InVideo, and Predis.ai are the closest alternatives. For small businesses that want AI agents handling the wider content workflow (research, video scripts, social scheduling, SEO, and follow-up) with approval before anything sends, our top pick is Dooza Crew (our product, crew.dooza.ai), which is free to use."
     },
     {
-        question: "Is Dooza better than Revid AI?",
-        answer: "Not for pure video. Revid is the better pick if video is your main job: it generates, edits, captions, and voices videos, schedules and auto-publishes them, and its Auto-Mode can publish a fresh video every day. Dooza is the better pick if you want video to be one part of a done-for-you setup that also covers SEO, email and sales follow-up, starting with a refundable pilot (100% refund within 14 days)."
+        question: "Is Dooza Crew better than Revid AI?",
+        answer: "Not for pure video editing. Revid is the better pick if you only want a dedicated short-form video generator with Auto-Mode. Dooza Crew (free to use—install the app and start) is the better pick if you want a team of AI agents handling research, scripts, content ops, email, and sales follow-up in one workspace, asking you to Approve, Edit, or Reject before anything goes out."
     },
     {
         question: "Why do people look for Revid AI alternatives?",
-        answer: "Usually because of fit, not missing features. Some teams want a different video style or editor, some want long-form repurposing (OpusClip), narrated explainers (Fliki), or a social calendar (Predis.ai), and some want someone else to run the work across video, SEO, email, and sales instead of operating another tool themselves."
+        answer: "Usually because of workflow fit or cost: some teams want long-form clip repurposing (OpusClip), narrated explainers (Fliki), a social calendar (Predis.ai), or a free AI agent workspace (Dooza Crew) that connects content work to SEO, email, and lead follow-up."
     },
     {
-        question: "Can Dooza automatically post AI videos?",
-        answer: "Yes. Dooza's UGC Reel Creator makes short-form video and Somi, Dooza's social media employee, handles social planning and posting, with your approval. Ranky, Stan, and Maily connect that content to SEO, sales, and email. Revid, Fliki, OpusClip, and Predis.ai can also publish or schedule posts, so posting alone is not the difference; having it done for you is."
+        question: "Is there a free Revid AI alternative?",
+        answer: "Yes. CapCut offers a free tier for manual editing and captions, OpusClip and Fliki offer limited free tiers for testing clips, and Dooza Crew (crew.dooza.ai) is free to use for running AI agents that research topics, write video scripts, and manage outreach and follow-up with your approval."
     },
     {
         question: "Which Revid competitors should I compare?",
-        answer: "Common Revid AI competitors include AutoFaceless, invideo, Fliki, Pictory, OpusClip, HeyGen, Synthesia, Predis.ai, and CapCut. Most compete on generation quality, avatars, stock media, repurposing, or scheduling. Dooza is a different kind of alternative: a done-for-you setup where Dooza engineers run AI employees across video, social, SEO, email and sales."
+        answer: "Common Revid AI competitors include OpusClip, Fliki, InVideo, Pictory, Predis.ai, HeyGen, Synthesia, CapCut, and Dooza Crew. Most focus on video templates, avatars, or clip cutting, while Dooza Crew focuses on multi-agent business workflows around your content."
     },
     {
         question: "Who should still use Revid AI?",
-        answer: "Revid AI is a strong fit if your main need is turning prompts, articles, URLs, YouTube uploads, or social posts into short-form videos and publishing them automatically, and you are happy to run the tool yourself. If you want that work done for you alongside SEO, email and sales, Dooza is the better choice."
+        answer: "Revid AI is a strong fit if your main goal is turning prompts, articles, URLs, or social posts into short-form videos with automated posting, and you only need a video tool. If you want AI agents running content ops alongside SEO, email, and sales, try Dooza Crew."
     }
 ];
 
