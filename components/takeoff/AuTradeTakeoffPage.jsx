@@ -137,6 +137,7 @@ export default function AuTradeTakeoffPage({ slug }) {
                     </Link>
                     <nav aria-label="AU Takeoff navigation" className="flex items-center gap-4 text-[14px]">
                         <Link href="/takeoff/au" className="hidden font-medium text-slate-600 hover:text-[#0F766E] sm:inline">All AU Trades</Link>
+                        <Link href="/takeoff/templates" className="hidden font-medium text-slate-600 hover:text-[#0F766E] sm:inline">ANZSMM Templates</Link>
                         <Link href="/blog/construction-estimating-boq-services-australia-2026" className="hidden font-medium text-slate-600 hover:text-[#0F766E] sm:inline">AU BOQ Guide</Link>
                         <Link href="/takeoff/au#get-started" className="inline-flex min-h-[40px] items-center rounded-full bg-[#0F766E] px-4 py-2 font-bold text-white transition hover:bg-[#115E59]">
                             Free 1st Takeoff ($0)
@@ -228,6 +229,9 @@ export default function AuTradeTakeoffPage({ slug }) {
                                         </a>
                                         <a href="/takeoff-au/AU_Metric_BoQ_Sample_WA-10-2026.xlsx" className="underline hover:text-[#0F172A]">
                                             Download Metric Excel (.xlsx)
+                                        </a>
+                                        <a href="/takeoff/templates/AU_ANZSMM_Metric_BoQ_Template_Dooza.xlsx" download className="underline hover:text-[#0F172A]">
+                                            Blank ANZSMM Template (.xlsx)
                                         </a>
                                     </div>
                                 </div>
@@ -332,6 +336,8 @@ export default function AuTradeTakeoffPage({ slug }) {
                         ))}
                         {' · '}
                         <Link href="/takeoff/au" className="underline hover:text-white">All AU Trades</Link>
+                        {' · '}
+                        <Link href="/takeoff/templates" className="underline hover:text-white">Free ANZSMM BoQ Templates</Link>
                     </p>
                     <p className="mt-2 text-[13px] text-slate-300">
                         AU Guides:{' '}

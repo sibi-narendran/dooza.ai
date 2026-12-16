@@ -396,6 +396,56 @@ const staticPages = [
         url: `${SITE_URL}/takeoff/au/earthworks-civil`,
         description: 'AS 3798 bulk cut/fill m3, detail trenching, DGB20 sub-base, pavements & civil stormwater takeoffs for Australian contractors in 10h ($0 first job, $499/mo, 24/7).',
     },
+    {
+        title: 'UK Drylining & MF Ceilings Takeoff',
+        url: `${SITE_URL}/takeoff/uk/drywall`,
+        description: 'RICS NRM2 British Gypsum Gyproc, Gypframe, MF5/MF6/MF7 ceilings & fire-stopping takeoffs for UK subbies in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Commercial Roofing & Cladding Takeoff',
+        url: `${SITE_URL}/takeoff/uk/roofing`,
+        description: 'BS 5534/BS 6229 Kingspan cladding, single-ply/felt flat roofs, PIR insulation, leadwork & copings takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Electrical & Comms Takeoff',
+        url: `${SITE_URL}/takeoff/uk/electrical`,
+        description: 'BS 7671 18th Ed lighting, small power, distribution boards, SWA sub-mains, containment & BS 5839 fire alarm takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Plumbing & Mechanical (M&E) Takeoff',
+        url: `${SITE_URL}/takeoff/uk/plumbing-mechanical`,
+        description: 'BS EN 806/CIBSE Mapress/copper pipework, LTHW, ductwork, VCDs, fire dampers & sanitaryware takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Concrete & Groundworks Takeoff',
+        url: `${SITE_URL}/takeoff/uk/concrete-groundworks`,
+        description: 'BS 8500 concrete m3, BRC A142/A252/A393 mesh, B500B rebar, formwork, MOT Type 1 & Visqueen DPM takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Brickwork & Masonry Takeoff',
+        url: `${SITE_URL}/takeoff/uk/brickwork-masonry`,
+        description: 'RICS NRM2 facing brickwork (60 bricks/m2), Celcon/Thermalite blockwork, DriTherm cavity insulation & Catnic/IG lintel takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Painting & Decorating Takeoff',
+        url: `${SITE_URL}/takeoff/uk/painting-decorating`,
+        description: 'BS 6150 net m2 Dulux Trade/Crown mist + 2 coats, woodwork, intumescent steel & external masonry coatings takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Flooring & Tiling Takeoff',
+        url: `${SITE_URL}/takeoff/uk/flooring`,
+        description: 'BS 8203/BS 5385 Altro/Polyflor sheet vinyl, coved skirting, carpet tiles, LVT, latex screed, wall/floor tiling & Gradus nosings takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Carpentry, Framing & Joinery Takeoff',
+        url: `${SITE_URL}/takeoff/uk/carpentry-joinery`,
+        description: 'RICS NRM2 Sections 16 & 22 C16/C24 structural timber, trussed rafters, FD30S/FD60S fire doorsets, ironmongery & 2nd-fix joinery takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
+    {
+        title: 'UK Groundworks, Drainage & Civils Takeoff',
+        url: `${SITE_URL}/takeoff/uk/groundworks-civils`,
+        description: 'RICS NRM2/CESMM4 bulk cut/fill, muck-away m3, foul/stormwater drainage by depth band, manholes, attenuation crates, MOT Type 1 & paving takeoffs in the UK in 10h (£0 first job, £399/mo, 24/7).',
+    },
 ];
 
 const productPages = [
