@@ -415,6 +415,42 @@ export default async function sitemap() {
             priority: 0.9,
         },
         {
+            url: `${SITE_URL}/takeoff/au/plumbing-hydraulics`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/carpentry-framing`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/painting-finishes`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/flooring-tiling`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/brickwork-masonry`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/au/earthworks-civil`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/free-takeoff-tool`,
             lastModified: pageDate('2026-12-04'),
             changeFrequency: 'weekly',

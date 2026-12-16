@@ -356,6 +356,36 @@ const staticPages = [
         url: `${SITE_URL}/takeoff/au/electrical`,
         description: 'Symbol-by-symbol LED luminaire, GPO, switchboard & metric cable tray takeoffs for Australian electrical contractors in 10h ($0 first job, $499/mo, 24/7).',
     },
+    {
+        title: 'AU Plumbing & Hydraulics Takeoff',
+        url: `${SITE_URL}/takeoff/au/plumbing-hydraulics`,
+        description: 'AS/NZS 3500 copper/PEX water, uPVC DWV, stormwater & fixture takeoffs for Australian plumbers in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Carpentry & Timber Framing Takeoff',
+        url: `${SITE_URL}/takeoff/au/carpentry-framing`,
+        description: 'AS 1684 MGP10/MGP12 timber wall frames, LVL beams, cladding, decking & fix-out carpentry takeoffs in Australia in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Commercial Painting & Finishes Takeoff',
+        url: `${SITE_URL}/takeoff/au/painting-finishes`,
+        description: 'AS/NZS 2311 net substrate m2 wall, ceiling, render, door & trim painting takeoffs for Australian subbies in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Flooring & Tiling Takeoff',
+        url: `${SITE_URL}/takeoff/au/flooring-tiling`,
+        description: 'AS 3958 porcelain tiling, AS 3740 wet-area waterproofing, hybrid/timber flooring, sheet vinyl & carpet tile takeoffs in Australia in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Brickwork & Blockwork Masonry Takeoff',
+        url: `${SITE_URL}/takeoff/au/brickwork-masonry`,
+        description: 'AS 3700 face brickwork, 190mm Besser blockwork, Dincel/AFS walls, core-fill concrete & lintel takeoffs in Australia in 10h ($0 first job, $499/mo, 24/7).',
+    },
+    {
+        title: 'AU Earthworks, Excavation & Civil Takeoff',
+        url: `${SITE_URL}/takeoff/au/earthworks-civil`,
+        description: 'AS 3798 bulk cut/fill m3, detail trenching, DGB20 sub-base, pavements & civil stormwater takeoffs for Australian contractors in 10h ($0 first job, $499/mo, 24/7).',
+    },
 ];
 
 const productPages = [

@@ -42,6 +42,12 @@ const AU_EQUIV = {
     roofing: '/takeoff/au/colorbond-roofing',
     concrete: '/takeoff/au/concrete-formwork',
     electrical: '/takeoff/au/electrical',
+    plumbing: '/takeoff/au/plumbing-hydraulics',
+    framing: '/takeoff/au/carpentry-framing',
+    painting: '/takeoff/au/painting-finishes',
+    flooring: '/takeoff/au/flooring-tiling',
+    masonry: '/takeoff/au/brickwork-masonry',
+    sitework: '/takeoff/au/earthworks-civil',
 };
 
 export function takeoffMetadata(key) {

@@ -3,7 +3,7 @@ import { NextResponse } from 'next/server';
 const MD = `# Dooza Trade Estimating Desk — Australia (Construction Takeoff & BOQ)
 
 Page: https://www.dooza.ai/takeoff/au
-- AU Trade Pages: /takeoff/au/gyprock-ceilings | /takeoff/au/colorbond-roofing | /takeoff/au/concrete-formwork | /takeoff/au/electrical
+- AU Trade Pages: /takeoff/au/gyprock-ceilings | /takeoff/au/colorbond-roofing | /takeoff/au/concrete-formwork | /takeoff/au/electrical | /takeoff/au/plumbing-hydraulics | /takeoff/au/carpentry-framing | /takeoff/au/painting-finishes | /takeoff/au/flooring-tiling | /takeoff/au/brickwork-masonry | /takeoff/au/earthworks-civil
 US Desk: https://www.dooza.ai/takeoff
 AU BOQ Pillar Guide: https://www.dooza.ai/blog/construction-estimating-boq-services-australia-2026
 Holiday 24/7 Guide: https://www.dooza.ai/blog/construction-takeoff-service-open-christmas-holidays

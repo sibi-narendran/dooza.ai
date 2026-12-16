@@ -1132,6 +1132,12 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <Link href="/takeoff/au/colorbond-roofing" className="underline hover:text-[#0F766E]">Colorbond Roofing</Link>
                         <Link href="/takeoff/au/concrete-formwork" className="underline hover:text-[#0F766E]">Concrete &amp; Formwork</Link>
                         <Link href="/takeoff/au/electrical" className="underline hover:text-[#0F766E]">Electrical &amp; Comms</Link>
+                        <Link href="/takeoff/au/plumbing-hydraulics" className="underline hover:text-[#0F766E]">Plumbing &amp; Hydraulics</Link>
+                        <Link href="/takeoff/au/carpentry-framing" className="underline hover:text-[#0F766E]">Carpentry &amp; Framing</Link>
+                        <Link href="/takeoff/au/painting-finishes" className="underline hover:text-[#0F766E]">Painting &amp; Finishes</Link>
+                        <Link href="/takeoff/au/flooring-tiling" className="underline hover:text-[#0F766E]">Flooring &amp; Tiling</Link>
+                        <Link href="/takeoff/au/brickwork-masonry" className="underline hover:text-[#0F766E]">Brickwork &amp; Masonry</Link>
+                        <Link href="/takeoff/au/earthworks-civil" className="underline hover:text-[#0F766E]">Earthworks &amp; Civil</Link>
                         <span className="font-semibold text-slate-700">Guides:</span>
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost Guide</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>
