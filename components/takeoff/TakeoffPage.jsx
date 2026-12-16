@@ -53,8 +53,12 @@ const AU_EQUIV = {
 const UK_EQUIV = {
     drywall: '/takeoff/uk/drywall',
     roofing: '/takeoff/uk/roofing',
+    concrete: '/takeoff/uk/concrete-groundworks',
     electrical: '/takeoff/uk/electrical',
     plumbing: '/takeoff/uk/plumbing-mechanical',
+    painting: '/takeoff/uk/painting-decorating',
+    flooring: '/takeoff/uk/flooring',
+    masonry: '/takeoff/uk/brickwork-masonry',
 };
 
 export function takeoffMetadata(key) {

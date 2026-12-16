@@ -415,6 +415,30 @@ export default async function sitemap() {
             priority: 0.9,
         },
         {
+            url: `${SITE_URL}/takeoff/uk/concrete-groundworks`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/uk/brickwork-masonry`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/uk/painting-decorating`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
+            url: `${SITE_URL}/takeoff/uk/flooring`,
+            lastModified: pageDate('2026-12-16'),
+            changeFrequency: 'weekly',
+            priority: 0.9,
+        },
+        {
             url: `${SITE_URL}/takeoff/templates`,
             lastModified: new Date('2026-12-16'),
             changeFrequency: 'monthly',
