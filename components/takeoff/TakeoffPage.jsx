@@ -50,11 +50,22 @@ const AU_EQUIV = {
     sitework: '/takeoff/au/earthworks-civil',
 };
 
+const UK_EQUIV = {
+    drywall: '/takeoff/uk/drywall',
+    roofing: '/takeoff/uk/roofing',
+    electrical: '/takeoff/uk/electrical',
+    plumbing: '/takeoff/uk/plumbing-mechanical',
+};
+
 export function takeoffMetadata(key) {
     const p = TAKEOFF_PAGES[key];
     const auPath = AU_EQUIV[key];
-    const alternates = auPath
-        ? { canonical: `${URL}${p.path}`, languages: { 'en-US': `${URL}${p.path}`, 'en-AU': `${URL}${auPath}`, 'x-default': `${URL}${p.path}` } }
+    const ukPath = UK_EQUIV[key];
+    const languages = { 'en-US': `${URL}${p.path}`, 'x-default': `${URL}${p.path}` };
+    if (auPath) languages['en-AU'] = `${URL}${auPath}`;
+    if (ukPath) languages['en-GB'] = `${URL}${ukPath}`;
+    const alternates = (auPath || ukPath)
+        ? { canonical: `${URL}${p.path}`, languages }
         : { canonical: `${URL}${p.path}` };
     return { title: p.title, description: p.description, alternates, openGraph: { title: p.title, description: p.description, url: `${URL}${p.path}`, type: 'website' } };
 }

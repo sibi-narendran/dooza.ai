@@ -24,7 +24,7 @@ const fireEvent = (name, params) => {
 const trackContact = (type, placement) => {
     const label = ADS_CONV[type];
     if (label) fireEvent('conversion', { send_to: label });
-    fireEvent(`takeoff_${type}_click`, { market: 'AU', placement });
+    fireEvent(`takeoff_${type}_click`, { market: 'UK', placement });
 };
 
 const TRADES = [
@@ -34,7 +34,7 @@ const TRADES = [
         apiTrade: 'drywall',
         standard: 'NBS · Metric m² & lm',
         headline: 'Plasterboard, Steel Studs, Acoustic & Metsec / MF Ceilings',
-        summary: 'Every wall type, fire-rated FRL partition, wet-area board, and ceiling grid measured in metric m² and linear metres — ready for Builders’ Conference &amp; Glenigan or Buildxact.',
+        summary: 'Every wall type, fire-rated FRL partition, wet-area board, and ceiling grid measured in metric m² and linear metres — ready for Builders’ Conference &amp; Glenigan or Causeway / Conquest.',
         units: ['m² Linings', 'lm Stud & Track', 'lm Cornice', 'each Bulkheads'],
         items: [
             '10mm / 13mm standard, Aquachek wet-area, Soundchek & FRL fire-rated plasterboard (m²)',
@@ -48,7 +48,7 @@ const TRADES = [
         id: 'roofing',
         label: 'Kingspan / Metal Roofing & Roofing',
         apiTrade: 'roofing',
-        standard: 'AS 1562 · Pitch-Adjusted m²',
+        standard: 'BS 5534 / BS 6229 · Pitch-Adjusted m²',
         headline: 'Kingspan / Metal Roofing Sheeting, Flashings, Gutters & Sarking',
         summary: 'True pitch-adjusted roof area (never flat-plan guesses), full flashing schedules in linear metres, and waste % matched to your supplier sheet lengths.',
         units: ['m² Sheeting', 'lm Flashings', 'lm Gutters', 'each Penetrations'],
@@ -64,7 +64,7 @@ const TRADES = [
         id: 'concreting',
         label: 'Concreting & Formwork',
         apiTrade: 'other',
-        standard: 'AS 3600 · Metric m³ & Tonnes',
+        standard: 'BS EN 1992 · Metric m³ & Tonnes',
         headline: 'Slabs, Footings, Edge Formwork & Rio Mesh / Bar',
         summary: 'Clean cubic metre pours split by MPa strength, linear metre edge boards, and full SL82/SL92 mesh sheets + N12/N16 bar tonnage with lap allowances.',
         units: ['m³ Concrete', 'm² Formwork', 'Sheets Mesh', 'kg / t Rio Bar'],
@@ -80,7 +80,7 @@ const TRADES = [
         id: 'electrical',
         label: 'Electrical & Comms',
         apiTrade: 'other',
-        standard: 'AS/NZS 3000 · Point & Run Counts',
+        standard: 'BS 7671 (18th Ed) · Point & Run Counts',
         headline: 'Luminaires, GPOs, Switchboards & Cable Tray Runs',
         summary: 'Every light fitting, double GPO, data outlet, exit sign, and sub-main run colour-coded by circuit type so you verify every floor in 2 minutes.',
         units: ['each Fixtures', 'lm Cable Tray', 'lm Conduit', 'each Boards'],
@@ -96,7 +96,7 @@ const TRADES = [
         id: 'plumbing',
         label: 'Plumbing & Hydraulic',
         apiTrade: 'other',
-        standard: 'AS/NZS 3500 · Fixtures & Pipework',
+        standard: 'BS EN 806 / CIBSE · Fixtures & Pipework',
         headline: 'Sanitary Fixtures, Hot/Cold Runs, Drainage & Stormwater',
         summary: 'Full hydraulic takeoffs split by pipe diameter and material (copper, PEX, PVC, HDPE), fixture schedules, valves, and civil stormwater runs.',
         units: ['each Fixtures', 'lm Pipe Runs', 'each Valves/Pits', 'lm Drainage'],
@@ -112,7 +112,7 @@ const TRADES = [
         id: 'steel',
         label: 'Steel & Carpentry',
         apiTrade: 'other',
-        standard: 'AS 4100 · Tonnage & Linear Metres',
+        standard: 'BS EN 1993 · Tonnage & Linear Metres',
         headline: 'Structural Steel, Purlins, Timber Framing & Fix-Out',
         summary: 'Columns, UB/UC beams, RHS posts, purlins, timber wall frames, roof trusses, decking, and skirting measured cleanly by section size and tonnage.',
         units: ['kg / t Steel', 'lm Beams/Purlins', 'm² Decking', 'each Connections'],
@@ -175,8 +175,8 @@ const TRADES = [
 ];
 
 const COMPARE = [
-    { label: 'In-House Estimator', sub: '$90k–$130k/yr + super + software seats', price: '$9,200/mo', pct: '100%', tone: 'bg-slate-300' },
-    { label: 'Ad-Hoc Estimating Bureaus (10 jobs)', sub: '$195–$400/job · 48–72h wait · rotating juniors', price: '$3,000/mo', pct: '36%', tone: 'bg-slate-400' },
+    { label: 'In-House Estimator', sub: '£55k–£80k/yr + NI + pension + software seats', price: '£6,500/mo', pct: '100%', tone: 'bg-slate-300' },
+    { label: 'Ad-Hoc Estimating Bureaus (10 jobs)', sub: '£250–£500/job · 48–72h wait · rotating juniors', price: '£2,500/mo', pct: '36%', tone: 'bg-slate-400' },
     { label: 'Typical Estimating Retainers', sub: '10–15 jobs/mo · lock-in terms · upfront deposit', price: '£1,500–£3,000/mo', pct: '26%', tone: 'bg-slate-500' },
     {
         label: 'Dooza Trade Estimating Desk',
@@ -283,7 +283,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
         const rawMsg = String(fd.get('message') || '').trim();
         fd.set('trade', formTradeObj.apiTrade);
         fd.set('message', `[Trade: ${formTradeObj.label}] [24/7 Desk / 10h Turnaround] ${rawMsg}`.trim());
-        fd.set('page', typeof window !== 'undefined' ? window.location.pathname : '/takeoff/au');
+        fd.set('page', typeof window !== 'undefined' ? window.location.pathname : '/takeoff/uk');
         HIDDEN.forEach((k) => {
             if (hiddenRef.current[k]) fd.set(k, hiddenRef.current[k]);
         });
@@ -306,7 +306,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                 }
             } catch (_) {}
             fireEvent('conversion', { send_to: ADS_CONV.form });
-            fireEvent('takeoff_form_submit', { market: 'AU', service: 'au_takeoffs', trade: formTradeObj.label });
+            fireEvent('takeoff_form_submit', { market: 'UK', service: 'uk_takeoffs', trade: formTradeObj.label });
             setStatus('done');
         } catch (err) {
             setError(err.message);
@@ -333,7 +333,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
             {/* Sticky Light Brand Header (Official Dooza Wordmark) */}
             <header className="sticky top-0 z-40 border-b border-slate-200/80 bg-[#FAF9F7]/95 backdrop-blur-md">
                 <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-3.5 sm:px-6">
-                    <Link href="/takeoff/au" className="flex items-center gap-3">
+                    <Link href="/takeoff/uk" className="flex items-center gap-3">
                         <img
                             src="/brand/dooza-wordmark-light.png"
                             alt="Dooza"
@@ -498,7 +498,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                     </span>
                     <div className="flex flex-wrap items-center gap-x-7 gap-y-2 text-[14px] font-semibold text-slate-700">
                         <span>Builders’ Conference &amp; Glenigan</span>
-                        <span>Buildxact</span>
+                        <span>Causeway &amp; Conquest</span>
                         <span>CostX</span>
                         <span>PlanSwift</span>
                         <span>Editable Excel (.xlsx)</span>
@@ -714,7 +714,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                                     <div className="rounded-2xl border border-slate-200/90 bg-white p-4">
                                         <p className="text-[14px] font-bold text-[#0F172A]">1. Editable Metric Excel (.xlsx)</p>
                                         <p className="mt-1 text-[13px] leading-relaxed text-slate-600">
-                                            Unlocked formulas in m², lm, m³ — paste straight into Builders’ Conference &amp; Glenigan or Buildxact.
+                                            Unlocked formulas in m², lm, m³ — paste straight into Builders’ Conference &amp; Glenigan or Causeway / Conquest.
                                         </p>
                                     </div>
                                     <div className="rounded-2xl border border-slate-200/90 bg-white p-4">
@@ -799,7 +799,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                                     04 · Honest Pricing
                                 </p>
                                 <h2 className="mt-2 text-3xl font-extrabold tracking-tight text-[#0F172A]">
-                                    &ldquo;Why is it £399/mo instead of $3,000/mo?&rdquo;
+                                    &ldquo;Why is it £399/mo instead of £2,500/mo?&rdquo;
                                 </h2>
                                 <p className="mt-3 text-[15px] leading-relaxed text-slate-600">
                                     Fair question — most builders get burned by cheap estimating spam. Here is the straight reason our price is 70–83% lower without cutting corners:
@@ -1024,7 +1024,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                                                 type="email"
                                                 required
                                                 autoComplete="email"
-                                                placeholder="you@yourcompany.com.au"
+                                                placeholder="you@yourcompany.co.uk"
                                                 className="mt-1.5 block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-[15px] text-[#0F172A] focus:border-[#0F766E] focus:outline-none"
                                             />
                                         </label>
@@ -1046,7 +1046,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                                                 name="phone"
                                                 type="tel"
                                                 autoComplete="tel"
-                                                placeholder="04XX XXX XXX"
+                                                placeholder="07XXX XXXXXX"
                                                 className="mt-1.5 block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-[15px] text-[#0F172A] focus:border-[#0F766E] focus:outline-none"
                                             />
                                         </label>
@@ -1056,7 +1056,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                                             <input
                                                 name="company"
                                                 autoComplete="organization"
-                                                placeholder="e.g. Apex Ceilings Pty Ltd"
+                                                placeholder="e.g. Apex Drylining Ltd"
                                                 className="mt-1.5 block w-full rounded-xl border border-slate-300 bg-white px-3.5 py-3 text-[15px] text-[#0F172A] focus:border-[#0F766E] focus:outline-none"
                                             />
                                         </label>
@@ -1127,17 +1127,11 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                     </div>
 
                     <div className="mt-10 flex flex-wrap items-center gap-x-5 gap-y-2 text-[13px] text-slate-500">
-                        <span className="font-semibold text-slate-700">AU trade pages:</span>
-                        <Link href="/takeoff/au/gyprock-ceilings" className="underline hover:text-[#0F766E]">Drylining &amp; Ceilings</Link>
-                        <Link href="/takeoff/au/colorbond-roofing" className="underline hover:text-[#0F766E]">Kingspan / Metal Roofing Roofing</Link>
-                        <Link href="/takeoff/au/concrete-formwork" className="underline hover:text-[#0F766E]">Concrete &amp; Formwork</Link>
-                        <Link href="/takeoff/au/electrical" className="underline hover:text-[#0F766E]">Electrical &amp; Comms</Link>
-                        <Link href="/takeoff/au/plumbing-hydraulics" className="underline hover:text-[#0F766E]">Plumbing &amp; Hydraulics</Link>
-                        <Link href="/takeoff/au/carpentry-framing" className="underline hover:text-[#0F766E]">Carpentry &amp; Framing</Link>
-                        <Link href="/takeoff/au/painting-finishes" className="underline hover:text-[#0F766E]">Painting &amp; Finishes</Link>
-                        <Link href="/takeoff/au/flooring-tiling" className="underline hover:text-[#0F766E]">Flooring &amp; Tiling</Link>
-                        <Link href="/takeoff/au/brickwork-masonry" className="underline hover:text-[#0F766E]">Brickwork &amp; Masonry</Link>
-                        <Link href="/takeoff/au/earthworks-civil" className="underline hover:text-[#0F766E]">Earthworks &amp; Civil</Link>
+                        <span className="font-semibold text-slate-700">UK trade pages:</span>
+                        <Link href="/takeoff/uk/drywall" className="underline hover:text-[#0F766E]">Drylining &amp; MF Ceilings</Link>
+                        <Link href="/takeoff/uk/roofing" className="underline hover:text-[#0F766E]">Roofing &amp; Cladding</Link>
+                        <Link href="/takeoff/uk/electrical" className="underline hover:text-[#0F766E]">Electrical &amp; Comms</Link>
+                        <Link href="/takeoff/uk/plumbing-mechanical" className="underline hover:text-[#0F766E]">Plumbing &amp; Mechanical (M&amp;E)</Link>
                         <span className="font-semibold text-slate-700">Guides:</span>
                         <Link href="/takeoff/cost" className="underline hover:text-[#0F766E]">Takeoff Cost Guide</Link>
                         <Link href="/takeoff/audit" className="underline hover:text-[#0F766E]">Free 2–4h Audit</Link>

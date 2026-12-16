@@ -19,6 +19,7 @@ export function auTakeoffMetadata(slug) {
             languages: {
                 'en-AU': url,
                 'en-US': usUrl,
+                ...(p.ukPath ? { 'en-GB': `${SITE_URL}${p.ukPath}` } : {}),
                 'x-default': usUrl,
             },
         },
@@ -355,6 +356,12 @@ export default function AuTradeTakeoffPage({ slug }) {
                         <Link href="/blog/quantity-surveyor-cost-vs-outsourced-estimating-australia-2026" className="underline hover:text-white">QS Cost vs. Desk</Link>
                         {' · '}
                         <Link href={p.usPath} className="underline hover:text-white">US Imperial Version</Link>
+                        {p.ukPath && (
+                            <>
+                                {' · '}
+                                <Link href={p.ukPath} className="underline hover:text-white">UK NRM2 Version</Link>
+                            </>
+                        )}
                     </p>
                 </section>
 
