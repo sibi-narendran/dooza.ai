@@ -1152,6 +1152,7 @@ export default function UkTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/buildsoft-cubit-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Cubit Alternatives</Link>
                         <Link href="/blog/groundplan-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Groundplan Alternatives</Link>
                         <Link href="/blog/rib-costx-alternatives-australia-uk-2026" className="underline hover:text-[#0F766E]">RIB CostX Alternatives (AU &amp; UK)</Link>
+                        <Link href="/blog/livecosts-alternatives-uk-australia-2026" className="underline hover:text-[#0F766E]">LiveCosts Alternatives (UK &amp; AU)</Link>
                         <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free BoQ Templates</Link>
                         <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk ($499/mo)</Link>

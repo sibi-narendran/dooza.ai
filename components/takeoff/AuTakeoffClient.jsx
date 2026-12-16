@@ -1152,6 +1152,7 @@ export default function AuTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/buildsoft-cubit-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Cubit Alternatives</Link>
                         <Link href="/blog/groundplan-alternatives-australia-2026" className="underline hover:text-[#0F766E]">Groundplan Alternatives</Link>
                         <Link href="/blog/rib-costx-alternatives-australia-uk-2026" className="underline hover:text-[#0F766E]">RIB CostX Alternatives</Link>
+                        <Link href="/blog/livecosts-alternatives-uk-australia-2026" className="underline hover:text-[#0F766E]">LiveCosts Alternatives</Link>
                         <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free BoQ Templates</Link>
                         <Link href="/takeoff" className="underline hover:text-[#0F766E]">US Estimating Desk</Link>
                         <Link href="/takeoff/uk" className="underline hover:text-[#0F766E]">UK Estimating Desk (£399/mo)</Link>

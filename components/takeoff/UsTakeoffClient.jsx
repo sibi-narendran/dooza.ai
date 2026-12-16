@@ -1150,6 +1150,8 @@ export default function UsTakeoffClient({ monoClass, faqs }) {
                         <Link href="/blog/procore-estimating-alternatives-2026" className="underline hover:text-[#0F766E]">Procore Estimating Alternatives</Link>
                         <Link href="/blog/bobyard-alternatives-2026" className="underline hover:text-[#0F766E]">Bobyard Alternatives</Link>
                         <Link href="/blog/square-takeoff-alternatives-2026" className="underline hover:text-[#0F766E]">Square Takeoff Alternatives</Link>
+                        <Link href="/blog/planhub-alternatives-2026" className="underline hover:text-[#0F766E]">PlanHub Alternatives</Link>
+                        <Link href="/blog/takeoff-monkey-alternatives-2026" className="underline hover:text-[#0F766E]">Takeoff Monkey Alternatives</Link>
                         <Link href="/free-takeoff-tool" className="underline hover:text-[#0F766E]">Free PDF Tool</Link>
                         <Link href="/takeoff/templates" className="underline hover:text-[#0F766E]">Free BoQ Templates</Link>
                         <Link href="/takeoff/au" className="underline hover:text-[#0F766E]">Australia Desk</Link>
