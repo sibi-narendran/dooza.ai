@@ -5,7 +5,7 @@ import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/best-construction-takeoff-services`;
 const TITLE = 'Best Construction Takeoff Services (Dec 2026)';
-const DESC = 'Compare the best construction takeoff services on published 2026 pricing and turnaround: Dooza ($0 first plan, $100/plan), Construct Estimates, Maverick, and BackOfficePro.';
+const DESC = 'Compare construction takeoff services on 2026 pricing & speed: Dooza ($0 1st plan in 10h, $499/mo flat), Construct Estimates, Maverick & BackOfficePro.';
 
 export const metadata = {
     title: { absolute: TITLE },
@@ -15,7 +15,7 @@ export const metadata = {
 };
 
 const rows = [
-    ['Dooza', 'Flat per plan (no quote wait)', 'First plan free, then $100/plan or $399/mo (up to 10 plans)', 'Within 48 hours', 'https://www.dooza.ai/takeoff'],
+    ['Dooza', 'Flat monthly (no contract, no quote wait)', '1st live plan $0 free, then $499/mo flat (up to 10 jobs/mo, ~$50/job)', '10 hours (24/7)', 'https://www.dooza.ai/takeoff'],
     ['Construct Estimates', 'Quote per project', '$50 small, $199–$500 mid-sized, $800+ larger projects', 'Varies by scope', 'https://constructestimates.com/faqs/'],
     ['Maverick Takeoff Solutions', 'Per SF + minimum (flooring)', 'Commercial flooring $0.0125/SF ($125 project min)', 'By project', 'https://mavericktakeoffsolutions.com/pricing/'],
     ['BackOfficePro', 'Hourly after estimate', 'From $7/hour', 'Varies by scope', 'https://www.backofficepro.com/engineering/construction-quantity-takeoff.php'],
@@ -26,8 +26,8 @@ const rows = [
 ];
 
 const faqs = [
-    ['What is the best construction takeoff service for small contractors?', 'For contractors who want flat, predictable pricing without waiting on a custom quote, Dooza offers the first plan free (no card), then $100 per plan or $399/month for up to 10 plans, delivered within 48 hours as an Excel quantity sheet and marked-up PDF.'],
-    ['How much does an outsourced construction takeoff cost?', 'Published rates range from $50–$100 for small or flat-rate plans up to $500–$800+ for larger multi-trade commercial sets, or from $7/hour for hourly offshore teams. Dooza charges a flat $100/plan ($40/plan on the $399/mo 10-plan tier) with the first plan free.'],
+    ['What is the best construction takeoff service for small contractors?', 'For contractors who want flat, predictable pricing without waiting on a custom quote, Dooza offers the first live plan $0 free (no card), then $499/month flat for up to 10 jobs/month (~$50/job), delivered in 10 hours (24/7) as an Excel quantity sheet and marked-up PDF, backed by a 100% refund + $100 accuracy penalty guarantee.'],
+    ['How much does an outsourced construction takeoff cost?', 'Published rates range from $50–$200 for small single-trade plans up to $500–$800+ for larger multi-trade commercial sets, or from $7/hour for hourly offshore teams. Dooza charges a flat $499/month for up to 10 jobs/month (~$50/job; £399/mo in the UK) with the first live plan $0 free and zero annual contract.'],
     ['What deliverables should a construction takeoff include?', 'An editable Excel quantity workbook grouped by trade/sheet plus a colour-coded marked-up PDF plan showing every measured area, length, and assumption so your estimator can spot-check numbers before bidding.'],
 ];
 
@@ -51,17 +51,17 @@ export default function BestConstructionTakeoffServicesPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />
             <Navbar />
             <main className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
-                <p className="text-sm font-semibold uppercase tracking-wider text-[#0F766E]">Comparison · Updated November 2026</p>
+                <p className="text-sm font-semibold uppercase tracking-wider text-[#0F766E]">Comparison · Updated December 2026</p>
                 <h1 className="mt-2 text-3xl font-bold leading-tight sm:text-5xl">Best Construction Takeoff Services (2026)</h1>
                 <p className="mt-5 rounded-2xl border border-[#CBD5E1] bg-white p-5 text-[17px] leading-relaxed text-[#1E293B]">
                     <strong>Quick answer:</strong> For subcontractors and estimators who want flat, published pricing without waiting on a quote,{' '}
                     <Link href="/takeoff" className="font-semibold text-[#0F766E] underline">Dooza</Link> is the most predictable option: your{' '}
-                    <strong>first plan is free</strong> (no card), then <strong>$100 per plan</strong> or <strong>$399/month for up to 10 plans</strong>, delivered in <strong>48 hours</strong> as an Excel quantity sheet plus a colour-coded marked-up PDF.
+                    <strong>first live plan is $0 free</strong> (no card), then <strong>$499/month flat for up to 10 jobs/month (~$50/job)</strong>, delivered in <strong>10 hours (24/7)</strong> as an unlocked Excel quantity sheet plus a colour-coded marked-up PDF, backed by a <strong>100% refund + $100 accuracy penalty guarantee</strong>.
                 </p>
 
                 <section className="mt-10">
                     <h2 className="text-2xl font-bold">2026 Construction Takeoff Pricing Comparison</h2>
-                    <p className="mt-2 text-[15px] text-[#4B5567]">Prices read directly from each vendor&apos;s published pages (checked November 2026).</p>
+                    <p className="mt-2 text-[15px] text-[#4B5567]">Prices read directly from each vendor&apos;s published pages (Dooza updated December 2026; third-party rates checked November 2026).</p>
                     <div className="mt-4 overflow-x-auto rounded-2xl border border-[#CBD5E1] bg-white">
                         <table className="w-full min-w-[680px] text-left text-[15px]">
                             <thead>
@@ -102,7 +102,7 @@ export default function BestConstructionTakeoffServicesPage() {
                                 <Link href={`/takeoff/${t}`} className="font-medium text-[#0F766E] underline capitalize">{t}</Link>
                             </span>
                         ))}
-                        . Download real public-plan benchmarks on <Link href="/takeoff/example" className="font-medium text-[#0F766E] underline">takeoff examples</Link> or check <Link href="/takeoff/cost" className="font-medium text-[#0F766E] underline">takeoff pricing</Link>.
+                        . Download real public-plan benchmarks on <Link href="/takeoff/example" className="font-medium text-[#0F766E] underline">takeoff examples</Link>, grab unlocked regional Excel workbooks on our <Link href="/takeoff/templates" className="font-medium text-[#0F766E] underline">free BoQ templates hub</Link>, or check <Link href="/takeoff/cost" className="font-medium text-[#0F766E] underline">takeoff pricing</Link>. Bidding metric tenders outside the US? Use our <Link href="/takeoff/au" className="font-medium text-[#0F766E] underline">Australia ANZSMM desk</Link> ($499/mo flat) or <Link href="/takeoff/uk" className="font-medium text-[#0F766E] underline">UK RICS NRM2 desk</Link> (£399/mo flat).
                     </p>
                 </section>
 

@@ -51,8 +51,8 @@ const TASKS = [
     },
     {
         tag: 'Takeoffs',
-        title: 'Pair with 48-Hour Plan Takeoffs',
-        detail: 'Need material counts alongside your permit packet? Our construction takeoff team delivers PDF plan takeoffs in 48 hours.',
+        title: 'Pair with 10-Hour Plan Takeoffs',
+        detail: 'Need material counts alongside your permit packet? Our construction takeoff desk delivers Excel + marked-up PDF plan takeoffs in 10 hours (first plan $0 free).',
     },
 ];
 
