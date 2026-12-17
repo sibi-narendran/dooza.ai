@@ -51,7 +51,7 @@ const alternatives = [
         cons: [
             'No ready-made library like Sintra\'s 12+ helpers: you brief the lead agent and it builds the helpers',
             'Newer platform with a smaller user base',
-            'No free tier after the 7-day trial, and the trial needs a card',
+            'No pre-built 12-helper template gallery: you brief the master agent and it creates helpers per job',
             'Not the lowest-priced option: self-serve apps like Sintra cost less if you are happy to run the AI yourself',
         ],
     },
@@ -204,7 +204,7 @@ const listedAlternatives = [...alternatives].sort((a, b) => a.rank - b.rank);
 
 // Sintra X pricing checked on sintra.ai/pricing, October 7, 2026. Sintra no longer sells single-helper plans.
 const sintraCostRows = [
-    { plan: 'Dooza Crew (ours, top pick)', shown: 'Free: install the app and start', upfront: '$5', credits: 'Free: install the app and start', dooza: true },
+    { plan: 'Dooza Crew (ours, top pick)', shown: 'Free: install the app and start', upfront: '$0 (Free)', credits: 'Free: install the app and start', dooza: true },
     { plan: 'Sintra X, 1-month plan', shown: '$48.50/mo (list $97)', upfront: '$48.50', credits: '250 per month' },
     { plan: 'Sintra X, 3-month plan', shown: '$23.60/mo', upfront: '$70.80', credits: '250 per month' },
     { plan: 'Sintra X, 12-month plan', shown: '$15.60/mo', upfront: '$187.20', credits: '250 per month' },
@@ -248,7 +248,7 @@ export default function SintraAlternativesContent({ faqData }) {
                             <div className="hero-entrance hero-delay-1">
                                 <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-primary-100 text-primary-700 text-sm font-semibold mb-6">
                                     <Sparkles className="w-4 h-4" />
-                                    Updated October 7, 2026
+                                    Updated December 18, 2026
                                 </div>
                             </div>
 

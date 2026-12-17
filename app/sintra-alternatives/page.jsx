@@ -28,7 +28,7 @@ export const metadata = {
         url: `${SITE_URL}/sintra-alternatives`,
         siteName: 'Dooza',
         type: 'article',
-        modifiedTime: '2026-11-30T00:00:00.000Z',
+        modifiedTime: '2026-12-18T00:00:00.000Z',
         images: [{ url: `${SITE_URL}/logo.png`, width: 512, height: 512, alt: 'Sintra AI Alternatives — Dooza' }],
     },
     twitter: {
@@ -103,7 +103,7 @@ const schemas = [
         name: '7 Best Sintra AI Alternatives in 2026',
         description: metadata.description,
         url: `${SITE_URL}/sintra-alternatives`,
-        dateModified: '2026-12-04',
+        dateModified: '2026-12-18',
         publisher: { '@type': 'Organization', name: 'Dooza', url: SITE_URL },
     },
     {

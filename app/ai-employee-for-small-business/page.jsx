@@ -12,9 +12,9 @@ import { SITE_URL } from '@/lib/site';
 
 const PATH = '/ai-employee-for-small-business';
 const SOURCE = 'ai_employee_smb';
-const TITLE = 'Hire an AI Employee for Your Small Business';
+const TITLE = 'Best AI Employees for Small Business (Dec 2026)';
 const DESCRIPTION = 'An AI employee does one real job in your tools. See what it costs (Dooza $200/mo, first 7 days free, vs Sintra, Lindy, a VA) and how to hire one.';
-const UPDATED_LABEL = 'October 22, 2026';
+const UPDATED_LABEL = 'December 18, 2026';
 const book = (placement) => `/book?utm_source=website&utm_medium=page&utm_content=${SOURCE}_${placement}`;
 const LINK = 'font-semibold text-primary-700 underline';
 const H2 = 'font-serif text-2xl font-bold text-slate-900';
@@ -86,6 +86,13 @@ export const metadata = {
 };
 
 const ROWS = [
+    {
+        who: 'Dooza Crew',
+        href: 'https://crew.dooza.ai',
+        price: 'Free to use (no card required)',
+        unit: 'AI employees with own computer, browser & phone calls; Approve/Edit/Reject in chat',
+        fixes: 'Master agent builds helpers; you approve',
+    },
     {
         who: 'Dooza Managed',
         href: '/pricing',
