@@ -9,7 +9,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'],
 
 const URL = `${SITE_URL}/takeoff`;
 const TITLE = 'US Construction Takeoff Service | 10-Hr Bids | Dooza';
-const DESC = 'Dedicated 24/7 US commercial trade estimating desk with zero breaks and 10-hour turnaround. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, $499/mo up to 10 bids.';
+const DESC = '24/7 US commercial takeoff desk with 10-hour turnaround. First live takeoff $0 free (no card), then $499/mo for up to 10 bids. Color PDF + Excel + RFIs.';
 
 export const metadata = {
     title: { absolute: TITLE },

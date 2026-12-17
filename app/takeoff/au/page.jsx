@@ -9,7 +9,7 @@ const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'],
 
 const URL = `${SITE_URL}/takeoff/au`;
 const TITLE = 'AU Construction Takeoff & BOQ | 10-Hr Turnaround | Dooza';
-const DESC = 'Dedicated 24/7 commercial trade estimating desk with zero breaks and 10-hour turnaround. Dedicated human estimator, $0 upfront first live takeoff, 100% refund + $100 accuracy penalty guarantee, $499/mo up to 10 jobs.';
+const DESC = '24/7 Australian commercial takeoff & ANZSMM BOQ desk (10-hour turnaround). First live takeoff $0 free (no card), then $499/mo for up to 10 jobs. PDF+XLS.';
 
 export const metadata = {
     title: { absolute: TITLE },

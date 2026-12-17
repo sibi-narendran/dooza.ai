@@ -8,8 +8,8 @@ const sans = Plus_Jakarta_Sans({ subsets: ['latin'], weight: ['400', '500', '600
 const mono = JetBrains_Mono({ subsets: ['latin'], weight: ['500', '600', '700'], display: 'swap' });
 
 const URL = `${SITE_URL}/takeoff/uk`;
-const TITLE = 'UK Construction Takeoff & BOQ Service | 10-Hr Turnaround | Dooza';
-const DESC = 'Dedicated 24/7 UK subcontractor estimating desk with 10-hour turnaround. RICS NRM2 / SMM7 metric BOQs, £0 upfront first live takeoff, 100% refund + £80 penalty guarantee, £399/mo up to 10 jobs.';
+const TITLE = 'UK Construction Takeoff & BOQ | 10-Hr Turnaround | Dooza';
+const DESC = '24/7 UK subcontractor takeoff & RICS NRM2 BOQ desk (10-hour turnaround). First live takeoff £0 free, then £399/mo for up to 10 jobs. Color PDF + Excel.';
 
 export const metadata = {
     title: { absolute: TITLE },
