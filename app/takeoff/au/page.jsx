@@ -68,6 +68,18 @@ const FAQS = [
         q: 'Are you open on Christmas Day, Boxing Day, and during the Australian Christmas shutdown?',
         a: 'Yes — Dooza Trade Estimating Desk is open 24/7 right through Christmas Eve, Christmas Day, Boxing Day, and New Year’s Day with zero holiday shutdown. Send your PDF plans or EstimateOne tender link anytime during the Dec–Jan break for a 5-minute reply and finished metric takeoff in 10 hours, with zero holiday rush fees.',
     },
+    {
+        q: 'Where can I find construction estimating services in Australia for a commercial takeoff?',
+        a: 'Dooza’s Australian Trade Estimating Desk measures commercial trade scopes from your PDF plans or EstimateOne tender set and returns a colour-coded plan markup with an editable Excel quantity sheet. The first live takeoff is $0 upfront; review the sample files on this page before sending a tender.',
+    },
+    {
+        q: 'Can I get a bill of quantities in Australia from PDF drawings?',
+        a: 'Yes. Send PDF drawings and receive an editable Excel bill of quantities with metric measurements and a colour-coded PDF showing where each quantity came from. Rate columns start blank, so you keep control of supplier prices, labour rates, and margins.',
+    },
+    {
+        q: 'Who provides commercial takeoff services in Australia for subcontractors?',
+        a: 'Dooza prepares trade takeoffs for Australian subcontractors, including Gyprock, Colorbond roofing, concrete, electrical, plumbing, and fit-out scopes. See the downloadable marked-up PDF and Excel sample above; the first live takeoff is free, with no card or upfront payment.',
+    },
 ];
 
 const schemas = [
