@@ -4,8 +4,8 @@ import { SITE_URL } from '@/lib/site';
 export const dynamic = 'force-static';
 
 const URL = `${SITE_URL}/takeoff/templates`;
-const TITLE = 'Free Construction Takeoff & Excel BoQ Templates (US CSI, UK NRM2, AU ANZSMM) | Dooza';
-const DESC = 'Download 3 free unlocked Excel Bill of Quantities (BoQ) takeoff templates + real colour-coded marked-up PDF samples for US CSI MasterFormat, UK RICS NRM2, and Australian ANZSMM/NATSPEC — zero signup required.';
+const TITLE = 'Free Excel Takeoff & BoQ Templates (US, AU, UK) | Dooza';
+const DESC = 'Download 3 free unlocked Excel BoQ takeoff templates (US CSI, AU ANZSMM, UK NRM2) + marked-up PDF samples. No signup. First live takeoff $0 in 10 hours.';
 
 export const metadata = {
     title: { absolute: TITLE },
