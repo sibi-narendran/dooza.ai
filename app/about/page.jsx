@@ -178,6 +178,16 @@ export default function AboutPage() {
                     </div>
                 </section>
 
+                {/* Independent Listings */}
+                <section className="mb-16">
+                    <h2 className="text-2xl font-semibold text-slate-900 mb-6">Independent Listings</h2>
+                    <div className="flex flex-wrap items-center gap-4">
+                        <a href="https://scoredsaas.com/product/dooza" target="_blank" rel="noopener">
+                            <img src="https://scoredsaas.com/badge/dooza.svg?type=listed&sub=29" alt="Dooza is listed on ScoredSaaS" height="54" />
+                        </a>
+                    </div>
+                </section>
+
                 {/* Contact */}
                 <section>
                     <h2 className="text-2xl font-semibold text-slate-900 mb-6">Get in Touch</h2>
