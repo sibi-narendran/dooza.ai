@@ -242,7 +242,7 @@ export default function PermitFlowLanding() {
                                     <p className={`mt-2 text-[15px] leading-relaxed ${MUTED}`}>{c.detail}</p>
                                     {c.tag === 'Takeoffs' && (
                                         <p className="mt-3 text-sm">
-                                            <Link href="/takeoff" className={LINK}>See 48-hour plan takeoffs &rarr;</Link>
+                                            <Link href="/takeoff" className={LINK}>See 10-hour plan takeoffs &rarr;</Link>
                                         </p>
                                     )}
                                 </div>
