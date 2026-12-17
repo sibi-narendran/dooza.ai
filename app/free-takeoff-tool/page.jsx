@@ -12,7 +12,7 @@ const TOOL_URL = 'https://takeoff.dooza.ai/';
 
 export const metadata = {
     title: 'Free PDF Takeoff Tool: STACK & Togal Alt',
-    description: 'Measure any PDF drawing in your browser — upload nothing. Free US alternative to STACK, Togal.AI, Kreo, Beam AI & Autodesk Takeoff. Count it free or upload 1 plan for a free done-for-you takeoff.',
+    description: 'Measure any PDF drawing free in your browser — upload nothing. Or hand off 1 commercial plan for a $0 free done-for-you takeoff in 10 hours (US, AU, UK).',
     alternates: { canonical: PAGE_URL },
     openGraph: {
         title: 'Free PDF Takeoff Tool | US Alternative to STACK, Togal & Beam AI | Dooza',
@@ -101,6 +101,7 @@ export default function FreeTakeoffToolPage() {
                         <a href="#how" className="hover:text-[#0F766E]">How it works</a>
                         <a href="#us-saas-comparison" className="hover:text-[#0F766E]">Compare SaaS</a>
                         <a href="#done-for-you" className="hover:text-[#0F766E]">Done-For-You</a>
+                        <Link href="/takeoff/templates" className="hover:text-[#0F766E]">Excel Templates</Link>
                         <Link href="/book" className="hover:text-[#0F766E]">Book a Call</Link>
                     </nav>
                     <a href={TOOL_URL} data-offer="free-takeoff-nav" className="inline-flex min-h-[40px] items-center rounded-lg bg-[#0F766E] px-4 py-2 text-[14px] font-bold text-white transition hover:bg-[#115E59]">
@@ -315,6 +316,16 @@ export default function FreeTakeoffToolPage() {
                             Upload 1 Plan Free (Done-For-You)
                         </a>
                     </div>
+                    <p className="mt-6 text-[13px] text-[#99F6E4]">
+                        Done-for-you desks:{' '}
+                        <Link href="/takeoff" className="underline hover:text-white">US CSI ($499/mo)</Link>
+                        {' · '}
+                        <Link href="/takeoff/au" className="underline hover:text-white">Australia ANZSMM ($499/mo)</Link>
+                        {' · '}
+                        <Link href="/takeoff/uk" className="underline hover:text-white">UK NRM2 (£399/mo)</Link>
+                        {' · '}
+                        <Link href="/takeoff/templates" className="underline hover:text-white">Free Excel BoQ Templates</Link>
+                    </p>
                 </div>
             </section>
         </main>
