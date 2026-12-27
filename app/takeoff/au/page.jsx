@@ -80,6 +80,10 @@ const FAQS = [
         q: 'Who provides commercial takeoff services in Australia for subcontractors?',
         a: 'Dooza prepares trade takeoffs for Australian subcontractors, including Gyprock, Colorbond roofing, concrete, electrical, plumbing, and fit-out scopes. See the downloadable marked-up PDF and Excel sample above; the first live takeoff is free, with no card or upfront payment.',
     },
+    {
+        q: 'Do you handle timber takeoffs and quantity takeoff outsourcing in Australia?',
+        a: 'Yes. Australian builders and chippies outsource timber takeoffs (MGP10/MGP12 wall frames, LVL beams, roof trusses, decking, and fix-out schedules) and full commercial quantity takeoffs to our dedicated AU estimating desk. Send your PDF plans anytime for a colour-coded markup and unlocked metric Excel sheet in 10 hours — first live job $0 free.',
+    },
 ];
 
 const schemas = [
