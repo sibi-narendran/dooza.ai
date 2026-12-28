@@ -2,8 +2,8 @@ import { SITE_URL } from '../../lib/site';
 import MarblismAlternativesContent from './MarblismAlternativesContent';
 
 export const metadata = {
-    title: '7 Best Marblism Alternatives (Dec 2026)',
-    description: 'Compare 7 best Marblism alternatives on real pricing ($24-$49/mo vs free), ecommerce/CRM workflows & setup. Top pick: Dooza Crew (free to use).',
+    title: '7 Best Marblism Alternatives (Free & Paid Compared)',
+    description: 'Compare 7 Marblism alternatives & competitors on real pricing ($0 vs $24–$49/mo), social/email/CRM workflows, and limits. Top free pick: Dooza Crew.',
     keywords: [
         'Marblism alternatives', 'Marblism alternative', 'Marblism AI alternative',
         'Marblism AI alternatives', 'best Marblism alternative 2026',
