@@ -2,8 +2,8 @@ import { SITE_URL } from '../../lib/site';
 import SintraAlternativesContent from './SintraAlternativesContent';
 
 export const metadata = {
-    title: '7 Best Sintra AI Alternatives (Dec 2026)',
-    description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
+    title: '7 Best Sintra AI Alternatives: Free & Paid Compared',
+    description: 'Compare 7 Sintra AI alternatives on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
     keywords: [
         'sintra ai alternatives', 'best sintra alternative 2026', 'sintra ai competitors',
         'sintra alternative', 'sintra ai replacement', 'AI employee platforms',
@@ -23,8 +23,8 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: '7 Best Sintra AI Alternatives (Dec 2026)',
-        description: 'Compare 7 Sintra AI alternatives (2026) on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
+        title: '7 Best Sintra AI Alternatives: Free & Paid Compared',
+        description: 'Compare 7 Sintra AI alternatives on real pricing, AI employees & limits — including free-to-try Dooza Crew, Lindy & Marblism.',
         url: `${SITE_URL}/sintra-alternatives`,
         siteName: 'Dooza',
         type: 'article',
@@ -35,7 +35,7 @@ export const metadata = {
         card: 'summary_large_image',
         site: '@sibinarendran',
         creator: '@sibinarendran',
-        title: '7 Best Sintra AI Alternatives [2026], Honestly Compared',
+        title: '7 Best Sintra AI Alternatives: Free & Paid Compared',
         description: 'Sintra is a low-cost self-serve app. 7 alternatives compared, including done-for-you options. Our top pick is our own product, Dooza Crew.',
         images: [`${SITE_URL}/logo.png`],
     },

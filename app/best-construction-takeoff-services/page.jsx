@@ -4,8 +4,8 @@ import Footer from '@/components/Footer';
 import { SITE_URL } from '@/lib/site';
 
 const URL = `${SITE_URL}/best-construction-takeoff-services`;
-const TITLE = 'Best Construction Takeoff Services (Dec 2026)';
-const DESC = 'Compare construction takeoff services on 2026 pricing & speed: Dooza ($0 1st plan in 10h, $499/mo flat), Construct Estimates, Maverick & BackOfficePro.';
+const TITLE = 'Best Construction Takeoff Services: Priced & Compared';
+const DESC = 'Compare construction takeoff services on real pricing & speed: Dooza ($0 1st plan in 10h, $499/mo flat), Construct Estimates, Maverick & BackOfficePro.';
 
 export const metadata = {
     title: { absolute: TITLE },
@@ -35,7 +35,7 @@ const schemas = [
     {
         '@context': 'https://schema.org',
         '@type': 'ItemList',
-        name: 'Best Construction Takeoff Services (2026)',
+        name: 'Best Construction Takeoff Services',
         itemListElement: rows.map((r, i) => ({ '@type': 'ListItem', position: i + 1, name: r[0], url: r[4] })),
     },
     {
@@ -51,8 +51,8 @@ export default function BestConstructionTakeoffServicesPage() {
             <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schemas) }} />
             <Navbar />
             <main className="mx-auto max-w-4xl px-4 py-12 sm:py-16">
-                <p className="text-sm font-semibold uppercase tracking-wider text-[#0F766E]">Comparison · Updated December 2026</p>
-                <h1 className="mt-2 text-3xl font-bold leading-tight sm:text-5xl">Best Construction Takeoff Services (2026)</h1>
+                <p className="text-sm font-semibold uppercase tracking-wider text-[#0F766E]">Comparison · Updated January 2027</p>
+                <h1 className="mt-2 text-3xl font-bold leading-tight sm:text-5xl">Best Construction Takeoff Services</h1>
                 <p className="mt-5 rounded-2xl border border-[#CBD5E1] bg-white p-5 text-[17px] leading-relaxed text-[#1E293B]">
                     <strong>Quick answer:</strong> For subcontractors and estimators who want flat, published pricing without waiting on a quote,{' '}
                     <Link href="/takeoff" className="font-semibold text-[#0F766E] underline">Dooza</Link> is the most predictable option: your{' '}
