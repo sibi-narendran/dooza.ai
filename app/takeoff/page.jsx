@@ -65,6 +65,10 @@ const FAQS = [
         a: 'Traditional US estimating firms charge $250–$1,200 per bid or $1,500–$3,000+/month on retainer, and AI takeoff software suites often require $3,000–$10,000+/year contracts. Dooza Trade Estimating Desk delivers your first live takeoff free ($0), then $499/month flat for up to 10 bids/month (~$50/bid at full volume) with color-coded PDF overlays and unlocked Excel sheets.',
     },
     {
+        q: 'Do you provide electrical takeoff services and material counts from PDF plans?',
+        a: 'Yes. Our US estimating desk measures commercial and residential electrical takeoffs from PDF plans — lighting fixtures, receptacles, switches, panels, feeders, conduit runs (LF), wire pulls, and low-voltage counts — delivered in 10 hours as a color-coded PDF overlay and unlocked Excel takeoff sheet. First live takeoff is $0 free, then $499/month for up to 10 bids.',
+    },
+    {
         q: 'Are you open on Christmas Eve, Christmas Day, and New Year’s Day for urgent bids?',
         a: 'Yes — Dooza Trade Estimating Desk is open 24/7, 365 days a year with zero holiday shutdown. Send your BuildingConnected, PlanHub, or PDF bid set on Christmas Eve, Christmas Day, or New Year’s Day for a 5-minute reply and finished takeoff in 10 hours, with zero holiday rush surcharges.',
     },

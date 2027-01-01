@@ -65,6 +65,10 @@ const FAQS = [
         a: 'Yes. Gyprock partitions, Rondo framing, suspended acoustic ceilings, insulation, Colorbond roofing sheets, flashings, gutters, downpipes, and structural framing are our highest-volume Australian trades. Send your PDF drawings or EstimateOne tender link anytime and get your verified quantity sheet and colour-coded markup back within 10 hours.',
     },
     {
+        q: 'Do you cover timber framing, electrical, and concreting quantity takeoffs in Australia?',
+        a: 'Yes. We measure Australian timber takeoffs (studs, plates, noggings, joists, rafters, trusses in lm/m²), electrical takeoffs (fixtures, GPOs, switchboards, cable trays, sub-mains), and concreting/formwork takeoffs (m³ concrete, m² formwork, rebar tonnage) in metric ANZSMM/NATSPEC format. First live tender is $0 free in 10 hours, then $499/month for up to 10 jobs.',
+    },
+    {
         q: 'Are you open on Christmas Day, Boxing Day, and during the Australian Christmas shutdown?',
         a: 'Yes — Dooza Trade Estimating Desk is open 24/7 right through Christmas Eve, Christmas Day, Boxing Day, and New Year’s Day with zero holiday shutdown. Send your PDF plans or EstimateOne tender link anytime during the Dec–Jan break for a 5-minute reply and finished metric takeoff in 10 hours, with zero holiday rush fees.',
     },
