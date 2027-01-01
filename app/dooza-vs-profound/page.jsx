@@ -4,7 +4,7 @@ import DoozaVsProfoundContent from './DoozaVsProfoundContent';
 const PAGE_URL = `${SITE_URL}/dooza-vs-profound`;
 
 export const metadata = {
-    title: { absolute: 'Dooza vs Profound AI: Compared (Dec 2026)' },
+    title: { absolute: 'Dooza vs Profound AI: Pricing, GEO & Fit | Dooza' },
     description: 'Dooza vs Profound (tryprofound.com): a platform with analytics and agents your team runs, vs GEO done for you by Ranky and Dooza engineers. Compare features, pricing, and fit.',
     keywords: [
         'profound ai', 'tryprofound', 'profound pricing', 'profound alternative',
@@ -25,7 +25,7 @@ export const metadata = {
         },
     },
     openGraph: {
-        title: 'Profound AI Alternative — Dooza vs Profound Compared [2026]',
+        title: 'Dooza vs Profound AI: Pricing, GEO & Fit | Dooza',
         description: 'Profound is an AI visibility platform with analytics and agents. Dooza is done for you — Ranky and Dooza engineers do the GEO work with your approval, starting with a refundable pilot.',
         url: PAGE_URL,
         siteName: 'Dooza',

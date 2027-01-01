@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import DoozaVsMarblismContent from './DoozaVsMarblismContent';
 
 export const metadata = {
-    title: 'Dooza vs Marblism (Dec 2026): Compared',
+    title: 'Dooza vs Marblism: Pricing, Setup & Fit Compared',
     description: 'Dooza vs Marblism compared: Marblism pricing (checked October 7, 2026), setup, AI employees, and when a done-for-you option fits better than self-serve.',
     keywords: [
         'Dooza vs Marblism', 'Marblism alternative', 'Marblism comparison',
@@ -22,7 +22,7 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Dooza vs Marblism — 2026 Comparison',
+        title: 'Dooza vs Marblism: Pricing, Setup & Fit Compared',
         description: 'Done-for-you vs self-serve AI employees. Engineer-led setup and a refundable pilot vs the lowest-cost DIY option. See the full comparison.',
         images: [`${SITE_URL}/logo.png`],
     },

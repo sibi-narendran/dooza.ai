@@ -2,7 +2,7 @@ import { SITE_URL } from '../../lib/site';
 import DoozaVsSintraContent from './DoozaVsSintraContent';
 
 export const metadata = {
-    title: { absolute: 'Dooza vs Sintra AI: Compared (Dec 2026) | Dooza' },
+    title: { absolute: 'Dooza vs Sintra AI: Pricing, Credits & Fit | Dooza' },
     description: 'Compare Dooza vs Sintra AI on tasks, pricing, credits, setup, onboarding, and AI employees before choosing a Sintra alternative.',
     keywords: [
         'Sintra AI alternative', 'Dooza vs Sintra AI', 'Sintra AI review',
@@ -13,7 +13,7 @@ export const metadata = {
     ],
     alternates: { canonical: `${SITE_URL}/dooza-vs-sintra` },
     openGraph: {
-        title: 'Sintra AI Alternative — Dooza vs Sintra Compared [2026]',
+        title: 'Dooza vs Sintra AI: Pricing, Credits & Fit | Dooza',
         description: 'A done-for-you Sintra AI alternative with no credit meter. A Dooza engineer scopes your refundable pilot on a free 30-minute call — 100% refund within 14 days.',
         url: `${SITE_URL}/dooza-vs-sintra`,
         siteName: 'Dooza',
@@ -22,7 +22,7 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Sintra AI Alternative — Dooza vs Sintra [2026]',
+        title: 'Dooza vs Sintra AI: Pricing, Credits & Fit | Dooza',
         description: 'Looking for a Sintra AI alternative? Dooza gives you AI employees with no credits, set up with a Dooza engineer, and a refundable pilot.',
         images: [`${SITE_URL}/logo.png`],
     },
