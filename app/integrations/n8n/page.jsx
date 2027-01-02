@@ -105,10 +105,10 @@ const schemas = [
 ];
 
 export const metadata = {
-    title: `${TITLE} (2026)`,
+    title: TITLE,
     description: DESCRIPTION,
     alternates: { canonical: `${SITE_URL}${PATH}` },
-    openGraph: { title: `${TITLE} (2026)`, description: DESCRIPTION, url: `${SITE_URL}${PATH}`, type: 'article' },
+    openGraph: { title: TITLE, description: DESCRIPTION, url: `${SITE_URL}${PATH}`, type: 'article' },
 };
 
 export default function N8nIntegrationPage() {

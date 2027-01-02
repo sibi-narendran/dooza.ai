@@ -37,7 +37,7 @@ export const metadata = {
         card: 'summary_large_image',
         site: '@sibinarendran',
         creator: '@sibinarendran',
-        title: '7 Best Profound Alternatives [2026] — AI Visibility & GEO',
+        title: '7 Best Profound Alternatives — AI Visibility & GEO',
         description: 'Profound is an AI visibility platform with analytics and agents. 7 alternatives compared. Our top pick is our own product, Dooza Crew.',
         images: [`${SITE_URL}/logo.png`],
     },

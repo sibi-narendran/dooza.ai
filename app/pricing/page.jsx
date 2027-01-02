@@ -10,14 +10,14 @@ import FinalCTASection from '@/components/sections/FinalCTASection';
 import { faqSchema } from '@/lib/homeData';
 
 export const metadata = {
-    title: 'Dooza Pricing (2026): Free AI Crew, $200/mo Managed',
+    title: 'Dooza Pricing: Free AI Crew, $200/mo Managed',
     description: 'Dooza pricing (2026): Dooza Crew AI agents free to use (calls included), Dooza Managed $200/mo (7 days free), and Dooza Takeoff ($0 first plan, $499/mo).',
     keywords: ['AI employees pricing', 'AI automation pricing', 'Dooza pricing', 'AI agents cost', 'business automation plans'],
     alternates: {
         canonical: 'https://www.dooza.ai/pricing',
     },
     openGraph: {
-        title: 'Dooza Pricing (2026): Free AI Crew, $200/mo Managed',
+        title: 'Dooza Pricing: Free AI Crew, $200/mo Managed',
         description: 'Dooza pricing (2026): Dooza Crew AI agents free to use (calls included), Dooza Managed $200/mo (7 days free), and Dooza Takeoff ($0 first plan, $499/mo).',
         url: 'https://www.dooza.ai/pricing',
         type: 'website',
@@ -25,7 +25,7 @@ export const metadata = {
     },
     twitter: {
         card: 'summary_large_image',
-        title: 'Dooza Pricing (2026): Free AI Crew, $200/mo Managed',
+        title: 'Dooza Pricing: Free AI Crew, $200/mo Managed',
         description: 'Dooza pricing (2026): Dooza Crew AI agents free to use (calls included), Dooza Managed $200/mo (7 days free), and Dooza Takeoff ($0 first plan, $499/mo).',
         images: ['https://www.dooza.ai/logo.png'],
     },

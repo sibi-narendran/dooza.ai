@@ -37,7 +37,7 @@ export const metadata = {
         card: 'summary_large_image',
         site: '@sibinarendran',
         creator: '@sibinarendran',
-        title: 'Dooza vs Profound AI [2026] — Platform vs Done for You',
+        title: 'Dooza vs Profound AI — Platform vs Done for You',
         description: 'Profound gives your team an AI visibility platform with agents. Dooza does the GEO work for you. Honest comparison of features, pricing, and fit.',
         images: [`${SITE_URL}/logo.png`],
     },
